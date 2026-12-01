@@ -199,6 +199,11 @@
     .stepper .reveal:nth-child(3) { transition-delay: .2s; }
     .stepper .reveal:nth-child(4) { transition-delay: .3s; }
     .stepper .reveal:nth-child(5) { transition-delay: .4s; }
+    .num.boost { animation: glow 2.4s ease-in-out infinite; }
+    @keyframes glow {
+      0%,100% { box-shadow: 0 8px 20px rgba(246,184,75,.4), 0 0 0 6px var(--bg); }
+      50%     { box-shadow: 0 8px 28px rgba(246,184,75,.75), 0 0 0 6px var(--bg); }
+    }
     .step:nth-child(5) .num { background: linear-gradient(135deg, #f6b84b, var(--coral)); box-shadow: 0 8px 20px rgba(246,184,75,.4), 0 0 0 6px var(--bg); }
 
     /* ---------- feature graphic ---------- */
@@ -247,8 +252,10 @@
       .lead { margin: 0 auto; }
       .cta { justify-content: center; }
       .stepper { grid-template-columns: 1fr; gap: 0; max-width: 420px; margin: 0 auto; }
-      .stepper::before { left: 22px; right: auto; top: 22px; bottom: 22px; width: 2px; height: auto;
-        background: linear-gradient(180deg, var(--violet), var(--coral), var(--mint)); }
+      .stepper::before { display: none; }
+      .step::after { content: ""; position: absolute; left: 22px; top: 52px; bottom: 6px; width: 2px;
+        background: linear-gradient(180deg, var(--violet), var(--coral)); opacity: .3; }
+      .step:last-child::after { display: none; }
       .step { display: flex; gap: 16px; text-align: left; padding: 0 0 18px; }
       .num { flex: none; margin: 0; }
       .step h3 { margin-top: 10px; }
@@ -317,15 +324,15 @@
     <!-- HOW IT WORKS -->
     <section>
       <div class="section-title reveal">
-        <h2>Post like a pro in 5 easy steps</h2>
+        <h2>Post like a pro in 4 easy steps</h2>
         <p>No design skills needed.</p>
       </div>
       <ol class="stepper">
-        <li class="step reveal"><span class="num">1</span><div><h3>Pick a template</h3><p>Product ads, sales, quotes and announcements, ready to edit.</p></div></li>
-        <li class="step reveal"><span class="num">2</span><div><h3>Add your photo &amp; brand</h3><p>Your product shot, logo, handle and website, added by your Brand Kit.</p></div></li>
-        <li class="step reveal"><span class="num">3</span><div><h3>Fill with colour</h3><p>Recolour the whole design in one tap to match your brand.</p></div></li>
-        <li class="step reveal"><span class="num">4</span><div><h3>Save &amp; share</h3><p>Export a high-quality image to your gallery or any app.</p></div></li>
-        <li class="step reveal"><span class="num">5</span><div><h3>Get more sales &amp; a bigger audience</h3><p>Eye-catching posts that reach more people and turn followers into customers.</p></div></li>
+        <li class="step reveal"><span class="num">1</span><div><h3>Pick a template</h3><p>Choose from 100,000+ professionally designed templates.</p></div></li>
+        <li class="step reveal"><span class="num">2</span><div><h3>Add photos &amp; set up your Brand Kit</h3><p>Fill in your details once and reuse them anytime.</p></div></li>
+        <li class="step reveal"><span class="num">3</span><div><h3>Change colours &amp; theme</h3><p>Recolour the whole design in one tap to match your brand.</p></div></li>
+        <li class="step reveal"><span class="num">4</span><div><h3>Export in high quality</h3><p>Save crisp, high-quality images to your gallery or share to any app.</p></div></li>
+        <li class="step reveal"><span class="num boost" aria-label="Bonus"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><div><h3>Get more sales &amp; a bigger audience</h3><p>Eye-catching posts that reach more people and turn followers into customers.</p></div></li>
       </ol>
     </section>
 
