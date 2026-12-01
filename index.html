@@ -86,12 +86,24 @@
   .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
   .hero-figure{position:relative}
   .hero-figure img{width:100%;border-radius:26px;box-shadow:var(--shadow)}
-  .hero-logo{display:grid;place-items:center;padding:10px}
-  .hero-logo::before{content:"";position:absolute;width:74%;aspect-ratio:1;border-radius:50%;
-    background:var(--grad);filter:blur(58px);opacity:.30;z-index:0}
-  .hero-logo img{position:relative;z-index:1;width:min(430px,82%);border-radius:50%;box-shadow:0 30px 70px rgba(123,47,247,.28);
-    animation:float 6s ease-in-out infinite}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  .hero-art svg{width:100%;height:auto;display:block;overflow:visible}
+  .hero-art g{transform-box:fill-box}
+  .fl-slow{animation:flo 9s ease-in-out infinite}
+  .fl-a{animation:flo 7s ease-in-out infinite -1s}
+  .fl-b{animation:flo 6s ease-in-out infinite -2s}
+  .fl-b2{animation:flo 6.5s ease-in-out infinite -3.5s}
+  .fl-c{animation:flo 8s ease-in-out infinite -4s}
+  @keyframes flo{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.2s ease .5s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .areaf{opacity:0;animation:fadein .9s ease 1.6s forwards}
+  @keyframes fadein{to{opacity:1}}
+  .prog{transform-box:fill-box;transform-origin:left center;animation:prog 3.6s ease-in-out infinite}
+  @keyframes prog{0%{transform:scaleX(.08)}60%,100%{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){
+    .hero-art *{animation:none!important}
+    .draw{stroke-dashoffset:0}.areaf{opacity:1}
+  }
   .badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px}
   .badges div{display:flex;flex-direction:column}
   .badges b{font-size:26px;font-weight:900;color:var(--ink)}
@@ -218,7 +230,7 @@
     <a class="brand" href="#home"><img src="assets/img/logo.webp" alt="RD Projects logo" /> RD&nbsp;Projects</a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#services">Services</a></li>
-      <li><a href="#games">Games</a></li>
+      <li hidden><a href="#games">Games</a></li>
       <li><a href="#why">Why Us</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -239,7 +251,7 @@
       <p class="lead">RD Projects designs and develops fast, scalable and reliable software — from web and mobile apps to AI, cloud and custom solutions — plus fun, relaxing mobile games. <b>Code. Solve. Grow.</b></p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#contact">Start a Project →</a>
-        <a class="btn btn-ghost" href="#games">Explore Our Games</a>
+        <a class="btn btn-ghost" href="#services">Explore Our Services</a>
       </div>
       <div class="badges">
         <div><b>7</b><span>Games Published</span></div>
@@ -247,8 +259,109 @@
         <div><b>100%</b><span>Client Focused</span></div>
       </div>
     </div>
-    <div class="hero-figure hero-logo reveal">
-      <img src="assets/img/logo.webp" alt="RD Projects — Software Developments" loading="eager" />
+    <div class="hero-figure hero-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 600 500" role="img">
+        <defs>
+          <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7B2FF7"/><stop offset=".55" stop-color="#F72585"/><stop offset="1" stop-color="#FF7A18"/>
+          </linearGradient>
+          <linearGradient id="ha" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7B2FF7" stop-opacity=".28"/><stop offset="1" stop-color="#F72585" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="hs" x="-40%" y="-40%" width="180%" height="200%" filterUnits="objectBoundingBox">
+            <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1f1140" flood-opacity=".13"/>
+          </filter>
+          <pattern id="hd" width="14" height="14" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.6" fill="#7B2FF7" opacity=".22"/>
+          </pattern>
+          <clipPath id="hscr"><rect x="428" y="178" width="134" height="274" rx="20"/></clipPath>
+        </defs>
+
+        <!-- backdrop -->
+        <circle cx="320" cy="260" r="215" fill="url(#hg)" opacity=".07"/>
+        <rect x="460" y="0" width="140" height="64" fill="url(#hd)"/>
+        <rect x="190" y="430" width="150" height="70" fill="url(#hd)"/>
+
+        <!-- browser dashboard -->
+        <g class="fl-slow">
+          <rect x="30" y="70" width="420" height="300" rx="18" fill="#fff" filter="url(#hs)"/>
+          <path d="M48 70h384a18 18 0 0 1 18 18v22H30V88a18 18 0 0 1 18-18z" fill="#f6f4fb"/>
+          <circle cx="54" cy="90" r="5" fill="#ff5f57"/><circle cx="70" cy="90" r="5" fill="#febc2e"/><circle cx="86" cy="90" r="5" fill="#28c840"/>
+          <rect x="110" y="81" width="200" height="18" rx="9" fill="#fff"/>
+          <rect x="46" y="126" width="80" height="228" rx="10" fill="#f6f4fb"/>
+          <rect x="58" y="142" width="56" height="9" rx="4.5" fill="url(#hg)"/>
+          <rect x="58" y="164" width="48" height="8" rx="4" fill="#dcd6ef"/>
+          <rect x="58" y="184" width="52" height="8" rx="4" fill="#dcd6ef"/>
+          <rect x="58" y="204" width="40" height="8" rx="4" fill="#dcd6ef"/>
+          <rect x="58" y="224" width="46" height="8" rx="4" fill="#dcd6ef"/>
+          <rect x="142" y="126" width="92" height="56" rx="10" fill="#fff" stroke="#ececf4"/>
+          <rect x="154" y="140" width="38" height="6" rx="3" fill="#dcd6ef"/>
+          <rect x="154" y="154" width="58" height="13" rx="5" fill="url(#hg)"/>
+          <rect x="244" y="126" width="92" height="56" rx="10" fill="#fff" stroke="#ececf4"/>
+          <rect x="256" y="140" width="44" height="6" rx="3" fill="#dcd6ef"/>
+          <rect x="256" y="154" width="48" height="13" rx="5" fill="#161326" opacity=".85"/>
+          <rect x="346" y="126" width="88" height="56" rx="10" fill="#fff" stroke="#ececf4"/>
+          <rect x="358" y="140" width="34" height="6" rx="3" fill="#dcd6ef"/>
+          <rect x="358" y="154" width="54" height="13" rx="5" fill="#161326" opacity=".85"/>
+          <rect x="142" y="194" width="292" height="160" rx="12" fill="#fff" stroke="#ececf4"/>
+          <path d="M156 236H420M156 271H420M156 306H420" stroke="#f1eff8"/>
+          <path class="areaf" d="M156 320L190 300L224 310L258 274L292 286L326 248L360 258L394 224L420 232V340H156Z" fill="url(#ha)"/>
+          <path class="draw" d="M156 320L190 300L224 310L258 274L292 286L326 248L360 258L394 224L420 232" fill="none" stroke="url(#hg)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="areaf" cx="394" cy="224" r="5.5" fill="#fff" stroke="#F72585" stroke-width="3"/>
+        </g>
+
+        <!-- phone app -->
+        <g class="fl-a">
+          <rect x="420" y="170" width="150" height="290" rx="26" fill="#161326" filter="url(#hs)"/>
+          <g clip-path="url(#hscr)">
+            <rect x="428" y="178" width="134" height="274" fill="#fff"/>
+            <rect x="428" y="178" width="134" height="74" fill="url(#hg)"/>
+            <rect x="442" y="208" width="62" height="8" rx="4" fill="#fff" opacity=".95"/>
+            <rect x="442" y="224" width="40" height="6" rx="3" fill="#fff" opacity=".65"/>
+            <rect x="440" y="264" width="110" height="44" rx="10" fill="#f6f4fb"/>
+            <circle cx="458" cy="286" r="10" fill="url(#hg)"/>
+            <rect x="474" y="278" width="62" height="6" rx="3" fill="#cfc8e8"/><rect x="474" y="290" width="40" height="5" rx="2.5" fill="#e2ddf2"/>
+            <rect x="440" y="316" width="110" height="44" rx="10" fill="#f6f4fb"/>
+            <circle cx="458" cy="338" r="10" fill="#FF7A18" opacity=".85"/>
+            <rect x="474" y="330" width="56" height="6" rx="3" fill="#cfc8e8"/><rect x="474" y="342" width="44" height="5" rx="2.5" fill="#e2ddf2"/>
+            <rect x="440" y="368" width="110" height="44" rx="10" fill="#f6f4fb"/>
+            <circle cx="458" cy="390" r="10" fill="#7B2FF7" opacity=".8"/>
+            <rect x="474" y="382" width="60" height="6" rx="3" fill="#cfc8e8"/><rect x="474" y="394" width="36" height="5" rx="2.5" fill="#e2ddf2"/>
+            <rect x="428" y="422" width="134" height="30" fill="#fff"/><path d="M428 422H562" stroke="#ececf4"/>
+            <circle cx="452" cy="437" r="4" fill="#F72585"/><circle cx="482" cy="437" r="4" fill="#dcd6ef"/>
+            <circle cx="510" cy="437" r="4" fill="#dcd6ef"/><circle cx="538" cy="437" r="4" fill="#dcd6ef"/>
+          </g>
+          <rect x="476" y="184" width="38" height="8" rx="4" fill="#161326"/>
+        </g>
+
+        <!-- code card -->
+        <g class="fl-b"><g transform="translate(-14 150)">
+          <rect x="0" y="28" width="124" height="64" rx="14" fill="#fff" filter="url(#hs)"/>
+          <rect x="12" y="40" width="40" height="40" rx="10" fill="url(#hg)"/>
+          <text x="32" y="65" text-anchor="middle" font-size="13" font-weight="800" fill="#fff" font-family="Poppins, sans-serif">&lt;/&gt;</text>
+          <rect x="62" y="48" width="48" height="6" rx="3" fill="#dcd6ef"/>
+          <rect x="62" y="60" width="34" height="6" rx="3" fill="#ece8f6"/>
+          <rect x="62" y="72" width="42" height="6" rx="3" fill="#ece8f6"/>
+        </g></g>
+
+        <!-- AI card -->
+        <g class="fl-b2">
+          <rect x="466" y="74" width="114" height="52" rx="14" fill="#fff" filter="url(#hs)"/>
+          <circle cx="492" cy="100" r="15" fill="url(#hg)"/>
+          <path d="M492 90l2.6 6.4 6.4 2.6-6.4 2.6-2.6 6.4-2.6-6.4-6.4-2.6 6.4-2.6z" fill="#fff"/>
+          <text x="514" y="105" font-size="13" font-weight="700" fill="#161326" font-family="Poppins, sans-serif">AI Ready</text>
+        </g>
+
+        <!-- deployed card -->
+        <g class="fl-c">
+          <rect x="10" y="394" width="178" height="62" rx="14" fill="#fff" filter="url(#hs)"/>
+          <circle cx="40" cy="425" r="15" fill="#22c55e" opacity=".15"/>
+          <path d="M33 425l5 5 10-10" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="64" y="420" font-size="13" font-weight="700" fill="#161326" font-family="Poppins, sans-serif">Deployed</text>
+          <rect x="64" y="430" width="108" height="6" rx="3" fill="#ececf4"/>
+          <rect class="prog" x="64" y="430" width="108" height="6" rx="3" fill="url(#hg)"/>
+        </g>
+      </svg>
     </div>
   </div>
 </section>
@@ -297,7 +410,7 @@
 </section>
 
 <!-- ======= GAMES ======= -->
-<section id="games" class="soft">
+<section id="games" class="soft" hidden><!-- temporarily hidden -->
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">On Google Play</span>
@@ -423,7 +536,7 @@
         <h4>Company</h4>
         <ul>
           <li><a href="#services">Services</a></li>
-          <li><a href="#games">Games</a></li>
+          <li hidden><a href="#games">Games</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
