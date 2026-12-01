@@ -111,8 +111,8 @@
     .mini { font-size: 1rem; }
 
     .post {
-      width: min(330px, 86vw); aspect-ratio: 4 / 5;
-      border-radius: 30px; padding: 16px;
+      width: min(340px, 86vw);
+      border-radius: 30px; padding: 14px 14px 0;
       background: var(--glass); border: 1px solid var(--glass-line);
       backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
       box-shadow: var(--shadow);
@@ -121,28 +121,16 @@
     }
     @keyframes tilt { 0%,100% { transform: rotate(3deg); } 50% { transform: rotate(1deg) translateY(-8px); } }
     .canvas {
-      height: 78%; border-radius: 20px; position: relative; overflow: hidden;
-      background: var(--fill, #7c5cf0);
-      transition: background .9s ease;
-      display: flex; flex-direction: column; justify-content: flex-end; padding: 22px;
-      color: #fff;
+      aspect-ratio: 1 / 1; border-radius: 20px; position: relative; overflow: hidden;
+      background: #e9e3f3;
     }
-    .canvas::before {
-      content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%;
-      background: rgba(255,255,255,.18); top: -40px; right: -50px;
+    .canvas img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+      opacity: 0; transform: scale(1.04);
+      transition: opacity .8s ease, transform 1.2s ease;
     }
-    .canvas::after {
-      content: ""; position: absolute; width: 110px; height: 110px; border-radius: 50%;
-      background: rgba(255,255,255,.12); top: 70px; right: 60px;
-    }
-    .tag {
-      position: absolute; top: 18px; right: 18px; z-index: 1;
-      background: rgba(255,255,255,.92); color: var(--ink);
-      font-size: .72rem; font-weight: 800; padding: 5px 11px; border-radius: 999px;
-    }
-    .canvas h3 { font-size: 1.7rem; line-height: 1.1; letter-spacing: -.5px; position: relative; z-index: 1; }
-    .canvas p { font-size: .85rem; opacity: .9; position: relative; z-index: 1; margin-top: 6px; }
-    .swatches { display: flex; gap: 10px; justify-content: center; align-items: center; height: 22%; }
+    .canvas img.on { opacity: 1; transform: scale(1); }
+    .swatches { display: flex; gap: 10px; justify-content: center; align-items: center; padding: 18px 0; }
     .sw {
       width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff;
       box-shadow: 0 4px 10px rgba(42, 34, 56, .15);
@@ -297,18 +285,20 @@
           <img class="app-icon" src="icon.png" alt="PostBoba app icon"
                onerror="this.outerHTML='<span class=&quot;app-icon fallback-icon&quot;>P</span>'">
         </a>
-        <div class="post" aria-hidden="true">
+        <div class="post">
           <div class="canvas" id="canvas">
-            <span class="tag">NEW DROP ✦</span>
-            <h3>Summer<br>Sale 40% off</h3>
-            <p>@yourbrand · this weekend only</p>
+            <img src="posts/post1.webp" alt="Purple new-arrival serum post made with PostBoba" class="on" width="900" height="900">
+            <img src="posts/post2.webp" alt="Green herbal serum post with features made with PostBoba" loading="lazy" width="900" height="900">
+            <img src="posts/post3.webp" alt="Peach cosmetics post made with PostBoba" loading="lazy" width="900" height="900">
+            <img src="posts/post4.webp" alt="Black split-layout product post made with PostBoba" loading="lazy" width="900" height="900">
+            <img src="posts/post5.webp" alt="Teal headphones product post made with PostBoba" loading="lazy" width="900" height="900">
           </div>
-          <div class="swatches" id="swatches">
-            <span class="sw on" style="background:#7c5cf0" data-c="#7c5cf0"></span>
-            <span class="sw" style="background:#ff8a65" data-c="#ff8a65"></span>
-            <span class="sw" style="background:#5fd3a8" data-c="#5fd3a8"></span>
-            <span class="sw" style="background:#f6b84b" data-c="#f6b84b"></span>
-            <span class="sw" style="background:#2a2238" data-c="#2a2238"></span>
+          <div class="swatches" id="swatches" aria-hidden="true">
+            <span class="sw on" style="background:#7a55b0"></span>
+            <span class="sw" style="background:#2f4a22"></span>
+            <span class="sw" style="background:#e9c7b0"></span>
+            <span class="sw" style="background:#111111"></span>
+            <span class="sw" style="background:#0e7490"></span>
           </div>
         </div>
       </div>
@@ -349,17 +339,17 @@
   </div>
 
   <script>
-    // Fill-with-colour demo: cycles colours, tap a swatch to pick
+    // Post showcase: cycles sample posts, tap a colour dot to pick one
     (function () {
-      var canvas = document.getElementById('canvas');
+      var imgs = Array.prototype.slice.call(document.querySelectorAll('#canvas img'));
       var sws = Array.prototype.slice.call(document.querySelectorAll('.sw'));
       var i = 0, timer;
       function pick(n) {
         i = n;
         sws.forEach(function (s, k) { s.classList.toggle('on', k === n); });
-        canvas.style.setProperty('--fill', sws[n].dataset.c);
+        imgs.forEach(function (im, k) { im.classList.toggle('on', k === n); });
       }
-      function auto() { timer = setInterval(function () { pick((i + 1) % sws.length); }, 2200); }
+      function auto() { timer = setInterval(function () { pick((i + 1) % sws.length); }, 2800); }
       sws.forEach(function (s, k) {
         s.addEventListener('click', function () { clearInterval(timer); pick(k); auto(); });
       });
