@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PostBoba — Social Post Maker</title>
+  <title>PostBoba: Social Media Professional Post Maker</title>
   <meta name="description" content="Make professional product ads and social media posts in seconds. No design skills needed. Free on Google Play.">
-  <meta property="og:title" content="PostBoba — Social Post Maker">
+  <meta property="og:title" content="PostBoba: Social Media Professional Post Maker">
   <meta property="og:description" content="Make professional product ads and social media posts in seconds. No design skills needed.">
   <meta property="og:image" content="https://rdprojects.store/postboba/feature.png">
   <meta name="theme-color" content="#7c5cf0">
@@ -95,21 +95,6 @@
     .lead { font-size: 1.12rem; color: var(--muted); max-width: 460px; }
 
     .cta { display: flex; align-items: center; gap: 18px; margin-top: 30px; flex-wrap: wrap; }
-    .play {
-      display: inline-flex; align-items: center; gap: 12px;
-      background: linear-gradient(135deg, var(--violet), var(--violet-deep));
-      color: #fff; text-decoration: none;
-      padding: 14px 26px 14px 20px; border-radius: 18px;
-      box-shadow: 0 12px 28px rgba(124, 92, 240, .38);
-      transition: transform .25s ease, box-shadow .25s ease;
-    }
-    .play:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(124, 92, 240, .45); }
-    .play:active { transform: translateY(0) scale(.98); }
-    .play svg { width: 26px; height: 26px; flex: none; }
-    .play small { display: block; font-size: .7rem; opacity: .85; font-weight: 500; letter-spacing: .3px; }
-    .play b { display: block; font-size: 1.08rem; font-weight: 700; line-height: 1.2; }
-    .free { font-size: .88rem; color: var(--muted); font-weight: 600; }
-    .free span { color: var(--mint); }
 
     /* ---------- hero visual ---------- */
     .visual { position: relative; display: flex; justify-content: center; }
@@ -178,25 +163,41 @@
     .section-title { text-align: center; margin-bottom: 36px; }
     .section-title h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); letter-spacing: -.8px; line-height: 1.15; }
     .section-title p { color: var(--muted); margin-top: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .card {
-      background: var(--glass); border: 1px solid var(--glass-line);
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border-radius: 24px; padding: 26px 22px;
-      box-shadow: 0 10px 30px rgba(80, 56, 196, .07);
-      transition: transform .3s ease, box-shadow .3s ease;
+
+
+    .bname b { font-weight: 800; }
+    .bname .sep, .bname .sub { font-weight: 600; color: var(--muted); }
+    .badge { display: inline-block; transition: transform .25s ease, filter .25s ease; }
+    .badge img { display: block; height: 56px; width: auto; border-radius: 9px;
+      box-shadow: 0 12px 26px rgba(42, 34, 56, .22); }
+    .badge:hover { transform: translateY(-3px); }
+    .badge:active { transform: scale(.97); }
+
+    /* ---------- stepper ---------- */
+    .stepper {
+      list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+      position: relative;
     }
-    .card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
-    .ic {
-      width: 48px; height: 48px; border-radius: 15px;
-      display: grid; place-items: center; margin-bottom: 16px;
+    .stepper::before {
+      content: ""; position: absolute; left: 12%; right: 12%; top: 22px; height: 2px;
+      background: linear-gradient(90deg, var(--violet), var(--coral), var(--mint));
+      opacity: .35; z-index: 0;
     }
-    .ic svg { width: 24px; height: 24px; }
-    .v { background: #ece6ff; color: var(--violet-deep); }
-    .c { background: #ffe9e1; color: #e0623c; }
-    .m { background: #dcf6ec; color: #2e8c6a; }
-    .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
-    .card p { font-size: .93rem; color: var(--muted); }
+    .step { position: relative; z-index: 1; text-align: center; padding: 0 6px; }
+    .num {
+      width: 46px; height: 46px; border-radius: 50%; margin: 0 auto 12px;
+      display: grid; place-items: center; font-weight: 800; color: #fff;
+      background: linear-gradient(135deg, var(--violet), var(--violet-deep));
+      box-shadow: 0 8px 20px rgba(124, 92, 240, .35), 0 0 0 6px var(--bg);
+    }
+    .step:nth-child(2) .num { background: linear-gradient(135deg, #ff9f80, var(--coral)); box-shadow: 0 8px 20px rgba(255,138,101,.35), 0 0 0 6px var(--bg); }
+    .step:nth-child(3) .num { background: linear-gradient(135deg, #8a6df5, var(--coral)); }
+    .step:nth-child(4) .num { background: linear-gradient(135deg, #72dbb4, #2e8c6a); box-shadow: 0 8px 20px rgba(95,211,168,.35), 0 0 0 6px var(--bg); }
+    .step h3 { font-size: 1rem; margin-bottom: 4px; }
+    .step p { font-size: .88rem; color: var(--muted); line-height: 1.5; }
+    .stepper .reveal:nth-child(2) { transition-delay: .1s; }
+    .stepper .reveal:nth-child(3) { transition-delay: .2s; }
+    .stepper .reveal:nth-child(4) { transition-delay: .3s; }
 
     /* ---------- feature graphic ---------- */
     .banner { margin: 72px 0 0; }
@@ -219,8 +220,7 @@
     .final::before { width: 260px; height: 260px; top: -110px; right: -60px; }
     .final::after  { width: 180px; height: 180px; bottom: -90px; left: -40px; background: rgba(255,138,101,.3); }
     .final h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); letter-spacing: -.6px; position: relative; z-index: 1; }
-    .final p { opacity: .88; margin: 8px 0 24px; position: relative; z-index: 1; }
-    .final .play { background: #fff; color: var(--violet-deep); position: relative; z-index: 1; box-shadow: 0 12px 28px rgba(0,0,0,.18); }
+    .final p { opacity: .88; margin: 8px 0 22px; position: relative; z-index: 1; }
 
     footer {
       text-align: center; padding: 10px 0 40px;
@@ -233,10 +233,6 @@
     /* ---------- scroll reveal ---------- */
     .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.in { opacity: 1; transform: none; }
-    .grid .reveal:nth-child(2) { transition-delay: .08s; }
-    .grid .reveal:nth-child(3) { transition-delay: .16s; }
-    .grid .reveal:nth-child(5) { transition-delay: .08s; }
-    .grid .reveal:nth-child(6) { transition-delay: .16s; }
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -248,11 +244,19 @@
       .hero { grid-template-columns: 1fr; text-align: center; gap: 56px; padding-top: 20px; }
       .lead { margin: 0 auto; }
       .cta { justify-content: center; }
-      .grid { grid-template-columns: 1fr 1fr; }
+      .bname { display: flex; flex-direction: column; line-height: 1.25; }
+      .bname .sep { display: none; }
+      .bname .sub { font-size: .72rem; }
     }
     @media (max-width: 560px) {
       .wrap { padding: 0 16px; }
-      .grid { grid-template-columns: 1fr; }
+      .by { display: none; }
+      .stepper { grid-template-columns: 1fr; gap: 0; max-width: 420px; margin: 0 auto; }
+      .stepper::before { left: 22px; right: auto; top: 22px; bottom: 22px; width: 2px; height: auto;
+        background: linear-gradient(180deg, var(--violet), var(--coral), var(--mint)); }
+      .step { display: flex; gap: 16px; text-align: left; padding: 0 0 18px; }
+      .num { flex: none; margin: 0; }
+      .step h3 { margin-top: 10px; }
       .icon-link { text-decoration: none; left: 0; }
       .app-icon { width: 80px; height: 80px; border-radius: 20px; }
       .final { padding: 40px 18px; }
@@ -268,7 +272,7 @@
     <header class="top">
       <a class="brand" href="#">
         <img src="icon.png" alt="" onerror="this.outerHTML='<span class=&quot;mini&quot;>P</span>'">
-        PostBoba
+        <span class="bname"><b>PostBoba</b><span class="sep">: </span><span class="sub">Social Media Professional Post Maker</span></span>
       </a>
       <a class="by" href="/">by RD Projects</a>
     </header>
@@ -277,19 +281,12 @@
     <section class="hero">
       <div>
         <span class="pill"><i></i> Free on Android</span>
-        <h1>Scroll-stopping posts, <span class="grad">in seconds.</span></h1>
+        <h1>Create social media posts &amp; product ads <span class="grad">on your phone</span></h1>
         <p class="lead">Make professional product ads and social media posts in seconds. No design skills needed.</p>
         <div class="cta">
-          <a class="play" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#34A853" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/>
-              <path fill="#FBBC04" d="m16.9 15.1-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/>
-              <path fill="#EA4335" d="M16.9 15.1 13.5 11.7 3.6 21.6c.4.4 1 .4 1.7.1l11.6-6.6"/>
-              <path fill="#4285F4" d="M16.9 8.3 5.3 1.7c-.7-.4-1.3-.3-1.7.1l9.9 9.9z"/>
-            </svg>
-            <span><small>GET IT ON</small><b>Google Play</b></span>
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
+            <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
           </a>
-          <span class="free"><span>●</span> No account · No sign-up</span>
         </div>
       </div>
 
@@ -315,44 +312,18 @@
       </div>
     </section>
 
-    <!-- FEATURES -->
+    <!-- HOW IT WORKS -->
     <section>
       <div class="section-title reveal">
-        <h2>Everything you need to post like a pro</h2>
-        <p>Pick a template, add your touch, share. That's it.</p>
+        <h2>Post like a pro in 4 easy steps</h2>
+        <p>No design skills needed.</p>
       </div>
-      <div class="grid">
-        <div class="card reveal">
-          <div class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg></div>
-          <h3>Ready-made templates</h3>
-          <p>Product ads, sales, quotes and announcements. Professionally designed and ready to edit.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 11-8-8-8.6 8.6a2 2 0 0 0 0 2.8l5.2 5.2c.8.8 2 .8 2.8 0L19 11Z"/><path d="m5 2 5 5"/><path d="M2 13h15"/><path d="M22 20a2 2 0 1 1-4 0c0-1.6 1.7-2.4 2-4 .3 1.6 2 2.4 2 4Z"/></svg></div>
-          <h3>Fill with colour</h3>
-          <p>Change a whole design's colours in one tap so every post matches your brand.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
-          <h3>Brand Kits</h3>
-          <p>Save your name, handle, website and logo once. They drop into every post automatically.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div>
-          <h3>Your own photos</h3>
-          <p>Add product shots straight from your gallery. Only the photos you pick are ever seen.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></div>
-          <h3>Save &amp; share fast</h3>
-          <p>Export high-quality images to your gallery and share to any app in one tap.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2Z"/></svg></div>
-          <h3>Daily post ideas</h3>
-          <p>Gentle reminders with fresh ideas, so you never run out of things to post.</p>
-        </div>
-      </div>
+      <ol class="stepper">
+        <li class="step reveal"><span class="num">1</span><div><h3>Pick a template</h3><p>Product ads, sales, quotes and announcements, ready to edit.</p></div></li>
+        <li class="step reveal"><span class="num">2</span><div><h3>Add your photo &amp; brand</h3><p>Your product shot, logo, handle and website, added by your Brand Kit.</p></div></li>
+        <li class="step reveal"><span class="num">3</span><div><h3>Fill with colour</h3><p>Recolour the whole design in one tap to match your brand.</p></div></li>
+        <li class="step reveal"><span class="num">4</span><div><h3>Save &amp; share</h3><p>Export a high-quality image to your gallery or any app.</p></div></li>
+      </ol>
     </section>
 
     <!-- PLAY STORE FEATURE GRAPHIC (hidden until feature.png is added) -->
@@ -363,15 +334,9 @@
     <!-- FINAL CTA -->
     <section class="final reveal">
       <h2>Your next post is 30 seconds away.</h2>
-      <p>Private by design: no account, and your work stays on your phone.</p>
-      <a class="play" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="#34A853" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/>
-          <path fill="#FBBC04" d="m16.9 15.1-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/>
-          <path fill="#EA4335" d="M16.9 15.1 13.5 11.7 3.6 21.6c.4.4 1 .4 1.7.1l11.6-6.6"/>
-          <path fill="#4285F4" d="M16.9 8.3 5.3 1.7c-.7-.4-1.3-.3-1.7.1l9.9 9.9z"/>
-        </svg>
-        <span><small>GET IT ON</small><b>Google Play</b></span>
+      <p>Free to download on Android.</p>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
+        <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
       </a>
     </section>
 
