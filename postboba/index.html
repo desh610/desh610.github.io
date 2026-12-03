@@ -276,26 +276,23 @@
     footer .contact { margin-bottom: 10px; }
     footer .tm { font-size: .72rem; color: var(--soft); max-width: 560px; margin: 14px auto 0; line-height: 1.5; }
 
-    .kicker.center { text-align: center; }
-
-    /* ---------- video ads ---------- */
-    .vrow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: center; }
-    .vtile { margin: 0; }
-    .vbox { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 9 / 16; background: #1d1828;
-      box-shadow: 0 16px 40px rgba(42, 34, 56, .18); border: 4px solid #fff; }
-    .vtile.sq .vbox { aspect-ratio: 1 / 1; }
-    .vbox video { width: 100%; height: 100%; object-fit: cover; display: block; cursor: pointer; }
-    .snd { position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 50%; border: 0;
+    /* ---------- hero video ---------- */
+    .visual { padding-right: 110px; }
+    .hero-video {
+      position: absolute; z-index: 2; right: 0; top: 14%; width: 158px; aspect-ratio: 9 / 16;
+      border-radius: 22px; overflow: hidden; border: 4px solid #fff; background: #1d1828;
+      box-shadow: 0 20px 44px rgba(42, 34, 56, .28);
+      transform: rotate(-4deg); animation: vfloat 6s ease-in-out infinite -2s;
+    }
+    @keyframes vfloat { 0%,100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(-3deg) translateY(-10px); } }
+    .hero-video video { width: 100%; height: 100%; object-fit: cover; display: block; cursor: pointer; }
+    .snd { position: absolute; right: 8px; bottom: 8px; width: 30px; height: 30px; border-radius: 50%; border: 0;
       display: grid; place-items: center; cursor: pointer; color: #fff; background: rgba(20,16,30,.55);
       backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-    .snd svg { width: 17px; height: 17px; }
+    .snd svg { width: 15px; height: 15px; }
     .snd.on .w { display: none; }
-    .vtile figcaption { text-align: center; margin-top: 12px; }
-    .vtile figcaption b { display: block; font-size: .95rem; }
-    .vtile figcaption span { font-size: .8rem; color: var(--muted); }
-    .vrow .reveal:nth-child(2) { transition-delay: .08s; }
-    .vrow .reveal:nth-child(3) { transition-delay: .16s; }
-    .vrow .reveal:nth-child(4) { transition-delay: .24s; }
+    .vtag { position: absolute; left: 8px; top: 8px; font-size: .62rem; font-weight: 800; color: #fff; letter-spacing: .3px;
+      padding: 3px 8px; border-radius: 999px; background: rgba(124, 92, 240, .9); }
 
     /* ---------- scroll reveal ---------- */
     .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
@@ -311,12 +308,11 @@
       .hero { grid-template-columns: 1fr; text-align: center; gap: 56px; padding-top: 20px; }
       .lead { margin: 0 auto; }
       .cta, .stats { justify-content: center; }
+      .visual { padding-right: 0; }
+      .hero-video { right: calc(50% - 250px); }
       .make-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
       .feat-grid { grid-template-columns: 1fr 1fr; }
       .block { margin-top: 80px; }
-      .vrow { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 4px 4px 12px; margin: 0 -4px; }
-      .vtile { flex: 0 0 46%; scroll-snap-align: center; }
-      .vtile.sq { flex-basis: 70%; }
       .stepper { grid-template-columns: 1fr; gap: 0; max-width: 420px; margin: 0 auto; }
       .stepper::before { display: none; }
       .step::after { content: ""; position: absolute; left: 22px; top: 52px; bottom: 6px; width: 2px;
@@ -335,11 +331,12 @@
       .top { gap: 12px; }
       .bname .sub { font-size: .68rem; }
       .icon-link { text-decoration: none; left: 0; }
+      .visual { padding-right: 0; }
+      .post { width: min(300px, 78vw); margin-right: 40px; }
+      .hero-video { width: 112px; right: -2px; top: 16%; border-radius: 16px; border-width: 3px; }
       .app-icon { width: 80px; height: 80px; border-radius: 20px; }
       .final { padding: 40px 18px; }
       .feat-grid, .price-grid { grid-template-columns: 1fr; }
-      .vtile { flex-basis: 62%; }
-      .vtile.sq { flex-basis: 84%; }
       .stats { gap: 22px; }
       .stats b { font-size: 1.25rem; }
       .chips.big .chip { font-size: .8rem; padding: 8px 13px; }
@@ -404,6 +401,11 @@
             <span class="sw" style="background:#8b5e3c"></span>
           </div>
         </div>
+        <div class="hero-video">
+          <video src="videos/v4.mp4" poster="videos/v4.jpg" autoplay muted loop playsinline aria-label="Campaign pack video ad made with PostBoba"></video>
+          <button class="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="m23 9-6 6M17 9l6 6"/></svg></button>
+          <span class="vtag">▶ Video ad</span>
+        </div>
       </div>
     </section>
 
@@ -449,37 +451,6 @@
           <h3>Turn any post into a video</h3>
           <ul class="ticks"><li>Ready designs for products, sales, fashion, food, real estate, events and hiring</li><li>14 motion styles for campaigns and posts</li><li>Add music, your own song or your voice</li><li>Reels, TikTok, Shorts, stories, feeds and YouTube</li><li>8 to 24 seconds for ready designs</li></ul>
         </div>
-      </div>
-    </section>
-
-    <!-- VIDEO ADS -->
-    <section class="block">
-      <div class="section-title reveal">
-        <span class="kicker center">Video ads</span>
-        <h2>Posts that move</h2>
-        <p>Ready-made video ads for Reels, TikTok, Shorts and stories. Tap a video for sound.</p>
-      </div>
-      <div class="vrow">
-        <figure class="vtile reveal">
-          <div class="vbox"><video src="videos/v1.mp4" poster="videos/v1.jpg" muted loop playsinline preload="none" aria-label="Flash sale video ad made with PostBoba"></video>
-            <button class="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="m23 9-6 6M17 9l6 6"/></svg></button></div>
-          <figcaption><b>Flash sale</b><span>9:16 story</span></figcaption>
-        </figure>
-        <figure class="vtile reveal">
-          <div class="vbox"><video src="videos/v2.mp4" poster="videos/v2.jpg" muted loop playsinline preload="none" aria-label="Product promo video ad made with PostBoba"></video>
-            <button class="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="m23 9-6 6M17 9l6 6"/></svg></button></div>
-          <figcaption><b>Product promo</b><span>9:16 reel</span></figcaption>
-        </figure>
-        <figure class="vtile sq reveal">
-          <div class="vbox"><video src="videos/v3.mp4" poster="videos/v3.jpg" muted loop playsinline preload="none" aria-label="New arrival video ad made with PostBoba"></video>
-            <button class="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="m23 9-6 6M17 9l6 6"/></svg></button></div>
-          <figcaption><b>New arrival</b><span>1:1 feed</span></figcaption>
-        </figure>
-        <figure class="vtile reveal">
-          <div class="vbox"><video src="videos/v4.mp4" poster="videos/v4.jpg" muted loop playsinline preload="none" aria-label="Campaign pack video video ad made with PostBoba"></video>
-            <button class="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="m23 9-6 6M17 9l6 6"/></svg></button></div>
-          <figcaption><b>Campaign pack video</b><span>9:16 · 21 sec</span></figcaption>
-        </figure>
       </div>
     </section>
 
@@ -572,30 +543,17 @@
       });
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) auto();
 
-      // video ads: play while visible, tap to toggle sound
-      var vids = Array.prototype.slice.call(document.querySelectorAll('.vbox video'));
-      function setSnd(v, on) {
-        v.muted = !on;
-        var b = v.parentNode.querySelector('.snd');
-        b.classList.toggle('on', on); b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on');
-      }
-      vids.forEach(function (v) {
-        function toggle() {
-          var on = v.muted;
-          vids.forEach(function (o) { if (o !== v) setSnd(o, false); });
-          setSnd(v, on); if (v.paused) v.play();
-        }
-        v.addEventListener('click', toggle);
-        v.parentNode.querySelector('.snd').addEventListener('click', toggle);
-      });
-      if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        var vo = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { var pr = e.target.play(); if (pr && pr.catch) pr.catch(function () {}); }
-            else e.target.pause();
-          });
-        }, { threshold: 0.4 });
-        vids.forEach(function (v) { vo.observe(v); });
+      // hero video: tap to toggle sound
+      var hv = document.querySelector('.hero-video video');
+      if (hv) {
+        var sb = document.querySelector('.hero-video .snd');
+        var tog = function () {
+          hv.muted = !hv.muted; sb.classList.toggle('on', !hv.muted);
+          sb.setAttribute('aria-label', hv.muted ? 'Turn sound on' : 'Turn sound off');
+          if (hv.paused) hv.play();
+        };
+        hv.addEventListener('click', tog); sb.addEventListener('click', tog);
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { hv.removeAttribute('autoplay'); hv.pause(); }
       }
 
       // scroll reveal
