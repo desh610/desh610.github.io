@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PostBoba: Social Media Professional Post Maker</title>
-  <meta name="description" content="Make professional product ads and social media posts in seconds. No design skills needed. Free on Google Play.">
-  <meta property="og:title" content="PostBoba: Social Media Professional Post Maker">
-  <meta property="og:description" content="Make professional product ads and social media posts in seconds. No design skills needed.">
+  <title>PostBoba: Digital Ads Maker</title>
+  <meta name="description" content="Turn one product photo into ads, campaigns and videos. The easy post and ad maker for online sellers, small businesses and creators. Free on Google Play.">
+  <meta property="og:title" content="PostBoba: Digital Ads Maker">
+  <meta property="og:description" content="Turn one product photo into ads, campaigns and videos. No design skills needed.">
   <meta property="og:image" content="https://rdprojects.store/postboba/feature.png">
   <meta name="theme-color" content="#7c5cf0">
   <link rel="icon" href="icon.png">
@@ -217,6 +217,65 @@
     footer a:hover { text-decoration: underline; }
     footer .dot { margin: 0 8px; color: var(--soft); }
 
+    /* ---------- stats ---------- */
+    .stats { display: flex; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+    .stats b { display: block; font-size: 1.5rem; font-weight: 800; line-height: 1.1; letter-spacing: -.5px; }
+    .stats span { font-size: .8rem; color: var(--muted); font-weight: 600; }
+
+    /* ---------- content blocks ---------- */
+    .block { margin-top: 96px; }
+    .make-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
+    .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 820px; margin: 0 auto; }
+    .gcard, .fcard {
+      background: var(--glass); border: 1px solid var(--glass-line);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-radius: 26px; padding: 26px 24px;
+      box-shadow: 0 10px 30px rgba(80, 56, 196, .07);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .gcard:hover, .fcard:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .gcard.hl {
+      background: linear-gradient(160deg, #7c5cf0, #5038c4); color: #fff; border-color: transparent;
+      box-shadow: 0 20px 50px rgba(80, 56, 196, .3);
+    }
+    .kicker { display: block; font-size: .72rem; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--violet); margin-bottom: 4px; }
+    .hl .kicker { color: #ffd2c2; }
+    .gcard h3 { font-size: 1.25rem; letter-spacing: -.3px; line-height: 1.25; margin-bottom: 12px; }
+    .gcard p { font-size: .92rem; color: var(--muted); margin-bottom: 12px; }
+    .hl p { color: rgba(255,255,255,.85); }
+    .gcard .note { font-size: .82rem; margin: 14px 0 0; }
+    .ic { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 16px; flex: none; }
+    .ic svg { width: 22px; height: 22px; }
+    .ic.v { background: #ece6ff; color: var(--violet-deep); }
+    .ic.c { background: #ffe9e1; color: #e0623c; }
+    .ic.m { background: #dcf6ec; color: #2e8c6a; }
+    .ic.w { background: rgba(255,255,255,.18); color: #fff; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chips.center { justify-content: center; max-width: 820px; margin: 0 auto; }
+    .chip {
+      font-size: .8rem; font-weight: 600; padding: 6px 12px; border-radius: 999px;
+      background: rgba(255,255,255,.85); border: 1px solid #ece8f2; color: var(--ink);
+    }
+    .hl .chip { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.25); color: #fff; }
+    .chips.big .chip { font-size: .92rem; padding: 10px 18px; }
+    .ticks { list-style: none; display: grid; gap: 9px; }
+    .ticks li { position: relative; padding-left: 26px; font-size: .92rem; color: var(--muted); line-height: 1.45; }
+    .ticks li::before {
+      content: ""; position: absolute; left: 0; top: 2px; width: 17px; height: 17px; border-radius: 50%;
+      background: #dcf6ec url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232e8c6a' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / 11px no-repeat;
+    }
+    .hl .ticks li { color: rgba(255,255,255,.9); }
+    .hl .ticks li::before { background-color: rgba(255,255,255,.95); }
+    .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .fcard { display: flex; gap: 16px; padding: 22px 20px; border-radius: 22px; }
+    .fcard .ic { margin: 0; }
+    .fcard h3 { font-size: 1rem; margin-bottom: 4px; }
+    .fcard p { font-size: .88rem; color: var(--muted); line-height: 1.5; }
+    .make-grid .reveal:nth-child(2), .feat-grid .reveal:nth-child(3n+2), .price-grid .reveal:nth-child(2) { transition-delay: .1s; }
+    .make-grid .reveal:nth-child(3), .feat-grid .reveal:nth-child(3n) { transition-delay: .2s; }
+    footer .contact { margin-bottom: 10px; }
+    footer .tm { font-size: .72rem; color: var(--soft); max-width: 560px; margin: 14px auto 0; line-height: 1.5; }
+
     /* ---------- scroll reveal ---------- */
     .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.in { opacity: 1; transform: none; }
@@ -230,7 +289,10 @@
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; text-align: center; gap: 56px; padding-top: 20px; }
       .lead { margin: 0 auto; }
-      .cta { justify-content: center; }
+      .cta, .stats { justify-content: center; }
+      .make-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+      .feat-grid { grid-template-columns: 1fr 1fr; }
+      .block { margin-top: 80px; }
       .stepper { grid-template-columns: 1fr; gap: 0; max-width: 420px; margin: 0 auto; }
       .stepper::before { display: none; }
       .step::after { content: ""; position: absolute; left: 22px; top: 52px; bottom: 6px; width: 2px;
@@ -251,6 +313,10 @@
       .icon-link { text-decoration: none; left: 0; }
       .app-icon { width: 80px; height: 80px; border-radius: 20px; }
       .final { padding: 40px 18px; }
+      .feat-grid, .price-grid { grid-template-columns: 1fr; }
+      .stats { gap: 22px; }
+      .stats b { font-size: 1.25rem; }
+      .chips.big .chip { font-size: .8rem; padding: 8px 13px; }
     }
   </style>
 </head>
@@ -263,7 +329,7 @@
     <header class="top">
       <a class="brand" href="#">
         <img src="icon.png" alt="" onerror="this.outerHTML='<span class=&quot;mini&quot;>P</span>'">
-        <span class="bname"><b>PostBoba</b><span class="sep">: </span><span class="sub">Social Media Professional Post Maker</span></span>
+        <span class="bname"><b>PostBoba</b><span class="sep">: </span><span class="sub">Digital Ads Maker</span></span>
       </a>
       <a class="by" href="/">by RD Projects</a>
     </header>
@@ -271,12 +337,17 @@
     <!-- HERO -->
     <section class="hero">
       <div>
-        <h1>Create social media posts &amp; product ads <span class="grad">in seconds</span></h1>
-        <p class="lead">Make professional product ads and social media posts in seconds. No design skills needed.</p>
+        <h1>Turn one product photo into <span class="grad">ads, campaigns &amp; videos</span></h1>
+        <p class="lead">The easy post and ad maker for online sellers, small businesses and creators. Pick a template, type a few words and you're done. No design skills needed.</p>
         <div class="cta">
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
             <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
           </a>
+        </div>
+        <div class="stats">
+          <div><b>150,000+</b><span>Designs</span></div>
+          <div><b>5,000+</b><span>Templates</span></div>
+          <div><b>35+</b><span>Categories</span></div>
         </div>
       </div>
 
@@ -308,33 +379,116 @@
     <section>
       <div class="section-title reveal">
         <h2>Post like a pro in 4 easy steps</h2>
-        <p>No design skills needed.</p>
+        <p>PostBoba handles the layout, fonts and colours.</p>
       </div>
       <ol class="stepper">
-        <li class="step reveal"><span class="num">1</span><div><h3>Pick a template</h3><p>Choose from 100,000+ professionally designed templates.</p></div></li>
-        <li class="step reveal"><span class="num">2</span><div><h3>Add photos &amp; set up your Brand Kit</h3><p>Fill in your details once and reuse them anytime.</p></div></li>
-        <li class="step reveal"><span class="num">3</span><div><h3>Change colours &amp; theme</h3><p>Recolour the whole design in one tap to match your brand.</p></div></li>
-        <li class="step reveal"><span class="num">4</span><div><h3>Export in high quality</h3><p>Save crisp, high-quality images to your gallery or share to any app.</p></div></li>
+        <li class="step reveal"><span class="num">1</span><div><h3>Choose a post, campaign or video</h3><p>Image posts, 7-ad campaign packs or video ads.</p></div></li>
+        <li class="step reveal"><span class="num">2</span><div><h3>Pick a template you like</h3><p>5,000+ templates across 35+ categories.</p></div></li>
+        <li class="step reveal"><span class="num">3</span><div><h3>Type your text &amp; add photos</h3><p>Live preview as you type. Your Brand Kit fills in the rest.</p></div></li>
+        <li class="step reveal"><span class="num">4</span><div><h3>Download &amp; share</h3><p>The right size for Instagram, TikTok, WhatsApp and more.</p></div></li>
         <li class="step reveal"><span class="num boost" aria-label="Bonus"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><div><h3>Get more sales &amp; a bigger audience</h3><p>Eye-catching posts that reach more people and turn followers into customers.</p></div></li>
       </ol>
     </section>
 
+    <!-- WHAT YOU CAN MAKE -->
+    <section class="block">
+      <div class="section-title reveal">
+        <h2>Posts, campaigns &amp; video ads in one app</h2>
+        <p>Design and colour combinations for images, campaigns and videos.</p>
+      </div>
+      <div class="make-grid">
+        <div class="gcard reveal">
+          <div class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div>
+          <span class="kicker">Image posts</span>
+          <h3>A ready design for every post</h3>
+          <div class="chips"><span class="chip">Product selling</span><span class="chip">Product launch</span><span class="chip">App &amp; website mockups</span><span class="chip">Sales &amp; coupons</span><span class="chip">Quotes &amp; news</span><span class="chip">Tips &amp; events</span><span class="chip">We're hiring</span><span class="chip">Reviews &amp; polls</span><span class="chip">Festival greetings</span></div>
+        </div>
+        <div class="gcard hl reveal">
+          <div class="ic w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="14" height="14" rx="3"/><path d="M3 15V6a3 3 0 0 1 3-3h9"/></svg></div>
+          <span class="kicker">Campaign packs</span>
+          <h3>1 photo, 7 matching ads</h3>
+          <p>Start with one product post and get a full matching set:</p>
+          <div class="chips"><span class="chip">Product ad</span><span class="chip">Special offer</span><span class="chip">New arrival</span><span class="chip">Customer favourite</span><span class="chip">Features</span><span class="chip">Story</span><span class="chip">Weekend promotion</span></div>
+          <p class="note">14 layouts. Change the colours, edit every image, then turn the whole pack into a video.</p>
+        </div>
+        <div class="gcard reveal">
+          <div class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="m22 8-5 4 5 4z"/></svg></div>
+          <span class="kicker">Video ads</span>
+          <h3>Turn any post into a video</h3>
+          <ul class="ticks"><li>Ready designs for products, sales, fashion, food, real estate, events and hiring</li><li>14 motion styles for campaigns and posts</li><li>Add music, your own song or your voice</li><li>Reels, TikTok, Shorts, stories, feeds and YouTube</li><li>8 to 24 seconds for ready designs</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="block">
+      <div class="section-title reveal">
+        <h2>Everything you need to sell more</h2>
+        <p>Made for social media and marketplaces.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="fcard reveal"><div class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div><h3>Sell on social &amp; marketplaces</h3><p>Show the price, cross out the old one, add an offer badge, key features and your WhatsApp number. Show several products in one post.</p></div></div>
+        <div class="fcard reveal"><div class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><div><h3>Remove background</h3><p>Cut your product out of a photo right on your phone and save it as a transparent PNG.</p></div></div>
+        <div class="fcard reveal"><div class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="8" height="12" rx="2"/><rect x="12" y="4" width="10" height="10" rx="2"/></svg></div><div><h3>The right size for every platform</h3><p>Square 1:1, portrait 4:5, 9:16 stories and status, and landscape link posts for Instagram, LinkedIn, Facebook, X and WhatsApp.</p></div></div>
+        <div class="fcard reveal"><div class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><div><h3>Your brand on everything</h3><p>Save your name, handle, website and logo once in a Brand Kit. Keep a kit for each brand.</p></div></div>
+        <div class="fcard reveal"><div class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><div><h3>Easy editing</h3><p>Live preview, one-tap design, colour and size changes, 50+ colour palettes and ready captions with hashtags.</p></div></div>
+        <div class="fcard reveal"><div class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div><div><h3>Mockups &amp; decor themes</h3><p>Laptop, phone, box, bag, mug and T-shirt mockups, plus leaves, florals, Ayurveda, coffee and festive themes.</p></div></div>
+      </div>
+    </section>
+
+    <!-- GREAT FOR -->
+    <section class="block reveal">
+      <div class="section-title">
+        <h2>Great for</h2>
+      </div>
+      <div class="chips center big">
+        <span class="chip">Online &amp; marketplace sellers</span>
+        <span class="chip">Shops, cafés &amp; home businesses</span>
+        <span class="chip">Beauty, Ayurveda, food &amp; fashion brands</span>
+        <span class="chip">Freelancers, agencies &amp; social media managers</span>
+        <span class="chip">Creators, coaches &amp; startups</span>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="block">
+      <div class="section-title reveal">
+        <h2>Free to start, Pro when you grow</h2>
+      </div>
+      <div class="price-grid">
+        <div class="gcard reveal">
+          <span class="kicker">Free</span>
+          <h3>Free to download &amp; create</h3>
+          <ul class="ticks"><li>Free to download and create with</li><li>Free coins to start</li><li>Earn more coins by watching short videos</li><li>Or buy a coin pack anytime</li></ul>
+          <p class="note">The free version shows ads. Downloading finished work uses coins.</p>
+        </div>
+        <div class="gcard hl reveal">
+          <span class="kicker">PostBoba Pro</span>
+          <h3>For brands that post every day</h3>
+          <ul class="ticks"><li>Downloads every month</li><li>Higher quality exports</li><li>No watermark</li><li>More Brand Kits</li><li>No full-screen ads</li></ul>
+          <p class="note">Yearly plans may offer a free trial. Subscriptions renew automatically unless cancelled in Google Play.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- PLAY STORE FEATURE GRAPHIC (hidden until feature.png is added) -->
     <section class="banner reveal">
-      <img src="feature.png" alt="PostBoba - Social Post Maker" onerror="this.closest('section').remove()">
+      <img src="feature.png" alt="PostBoba: Digital Ads Maker" onerror="this.closest('section').remove()">
     </section>
 
     <!-- FINAL CTA -->
     <section class="final reveal">
       <h2>Your next design is one tap away.</h2>
-      <p>Free to download on Android.</p>
+      <p>Your digital ad maker, social media post maker and video ad maker in one simple app.</p>
       <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
         <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
       </a>
     </section>
 
     <footer>
+      <p class="contact">Questions or ideas? Contact us from the app. We read every message.</p>
       © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/postboba-privacy/">Privacy Policy</a>
+      <p class="tm">Instagram, LinkedIn, Facebook, X, WhatsApp, TikTok and YouTube are trademarks of their respective owners. PostBoba is not affiliated with or endorsed by them.</p>
     </footer>
   </div>
 
