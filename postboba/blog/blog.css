@@ -79,7 +79,7 @@ article strong { color: var(--ink); }
 
 /* more + footer */
 .more { max-width: 1040px; margin: 30px auto 0; }
-.more h2 { font-size: 1.4rem; margin-bottom: 16px; text-align: center; }
+.more > h2 { font-size: 1.4rem; margin-bottom: 16px; text-align: center; }
 footer { text-align: center; padding: 50px 0 40px; font-size: .85rem; color: var(--muted); }
 footer a { color: var(--violet-deep); text-decoration: none; font-weight: 600; }
 footer .dot { margin: 0 8px; color: var(--soft); }
