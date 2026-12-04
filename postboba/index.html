@@ -66,6 +66,9 @@
     .brand img, .brand .mini { width: 34px; height: 34px; border-radius: 10px; }
     .by { font-size: .85rem; color: var(--muted); text-decoration: none; font-weight: 600; }
     .by:hover { color: var(--violet); }
+    .topnav { display: flex; align-items: center; gap: 18px; }
+    .blog-link { font-size: .85rem; font-weight: 700; color: var(--violet-deep); text-decoration: none; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.7); border: 1px solid #ece8f2; }
+    .blog-link:hover { background: #fff; }
 
     /* ---------- hero ---------- */
     .hero {
@@ -329,6 +332,8 @@
     @media (max-width: 560px) {
       .wrap { padding: 0 16px; }
       .by { font-size: .72rem; white-space: nowrap; }
+      .topnav { gap: 8px; flex-direction: column; align-items: flex-end; }
+      .blog-link { font-size: .72rem; padding: 3px 10px; }
       .top { gap: 12px; }
       .bname .sub { font-size: .68rem; }
       .icon-link { text-decoration: none; left: 0; }
@@ -355,7 +360,7 @@
         <img src="icon.png" alt="" onerror="this.outerHTML='<span class=&quot;mini&quot;>P</span>'">
         <span class="bname"><b>PostBoba</b><span class="sep">: </span><span class="sub">Digital Ads Maker</span></span>
       </a>
-      <a class="by" href="/">by RD Projects</a>
+      <nav class="topnav"><a class="blog-link" href="/postboba/blog/">Blog</a><a class="by" href="/">by RD Projects</a></nav>
     </header>
 
     <!-- HERO -->
@@ -522,7 +527,7 @@
 
     <footer>
       <p class="contact">Questions or ideas? Contact us from the app. We read every message.</p>
-      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/postboba-privacy/">Privacy Policy</a>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/postboba/blog/">Blog</a><span class="dot">•</span><a href="/postboba-privacy/">Privacy Policy</a>
       <p class="tm">Instagram, LinkedIn, Facebook, X, WhatsApp, TikTok and YouTube are trademarks of their respective owners. PostBoba is not affiliated with or endorsed by them.</p>
     </footer>
   </div>
