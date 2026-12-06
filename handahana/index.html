@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Handahana: Horoscope App | හඳහන - Sinhala Horoscope, Porondam &amp; Nekath</title>
-  <meta name="description" content="Handahana (හඳහන) is a Sri Lankan horoscope app in Sinhala, English and Tamil: full horoscope, daily lagna palapala, marriage porondam, event timing, auspicious nekath, baby name letters, Poya days and PDF reports.">
+  <meta name="description" content="හඳහන (Handahana) - ශ්‍රී ලාංකිකයින් සඳහා සිංහල, English හා Tamil ජ්‍යෝතිෂ app එක: සම්පූර්ණ හඳහන, දෛනික ලග්න පලාපල, විවාහ පොරොන්දම්, කාල නිර්ණය, සුබ නැකත්, නම් අකුරු, පොහොය දින හා PDF reports.">
   <link rel="canonical" href="https://rdprojects.store/handahana/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Handahana: Horoscope App | හඳහන">
@@ -15,7 +15,7 @@
   <link rel="icon" href="icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&family=Noto+Sans+Tamil:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Handahana: Horoscope App","alternateName":"හඳහන","operatingSystem":"Android","applicationCategory":"LifestyleApplication","inLanguage":["si","en","ta"],"description":"Sri Lankan astrology app: complete horoscope, daily, monthly and yearly readings, marriage porondam, life event timing, auspicious nekath, baby name letters, remedies plan, PDF reports, and the Poya and Sinhala New Year calendar.","url":"https://rdprojects.store/handahana/","installUrl":"https://play.google.com/store/apps/details?id=com.rdprojects.handahana","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"RD Projects","url":"https://rdprojects.store/"}}</script>
   <style>
     :root {
@@ -53,7 +53,17 @@
     /* hero */
     .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 34px 0 70px; }
     .langs { display: inline-flex; gap: 8px; flex-wrap: wrap; }
-    .lang { font-size: .8rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: var(--glass2); border: 1px solid var(--line); }
+    .lang { font: inherit; font-size: .82rem; font-weight: 700; padding: 7px 16px; border-radius: 999px; background: var(--glass2); border: 1px solid var(--line); color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
+    .lang:hover { border-color: rgba(255,194,61,.5); }
+    .lang.on { background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #1a1200; border-color: transparent; }
+    body.l-ta { font-family: "Noto Sans Tamil", "Plus Jakarta Sans", "Noto Sans Sinhala", sans-serif; }
+    body.l-en { font-family: "Plus Jakarta Sans", "Noto Sans Sinhala", "Noto Sans Tamil", sans-serif; }
+    [lang=si], .si { font-family: "Noto Sans Sinhala", sans-serif !important; }
+    [lang=ta], .ta { font-family: "Noto Sans Tamil", sans-serif !important; }
+    body.l-si { font-family: "Noto Sans Sinhala", "Plus Jakarta Sans", sans-serif; }
+    body.l-en h1 { letter-spacing: -2px; }
+    body.l-ta h1 { font-family: "Plus Jakarta Sans", sans-serif; letter-spacing: -2px; }
+    body.l-ta .st h2, body.l-ta .final h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
     h1 { font-size: clamp(3.2rem, 8vw, 5.2rem); line-height: 1.45; padding: 0 .06em .12em; font-weight: 800; margin: 10px 0 0;
       background: linear-gradient(100deg, #ffe08a, var(--gold) 40%, var(--gold2) 70%, #ffe08a); background-size: 200% auto;
       -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s linear infinite; }
@@ -94,7 +104,10 @@
     .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .f { background: var(--glass); border: 1px solid var(--line); border-radius: 22px; padding: 20px 18px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: transform .3s, background .3s, border-color .3s; }
     .f:hover { transform: translateY(-5px); background: var(--glass2); border-color: rgba(255,194,61,.35); }
-    .f .e { font-size: 1.6rem; width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; background: rgba(255,194,61,.12); margin-bottom: 12px; }
+    .f .e { width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; background: linear-gradient(135deg, rgba(255,194,61,.2), rgba(255,155,31,.08)); border: 1px solid rgba(255,194,61,.3); color: var(--gold); margin-bottom: 14px; }
+    .f .e svg { width: 24px; height: 24px; }
+    .f .e.sm { width: 42px; height: 42px; margin: 0; flex: none; }
+    .f .e.sm svg { width: 20px; height: 20px; }
     .f h3 { font-size: 1.05rem; line-height: 1.4; }
     .f p { font-size: .85rem; color: var(--muted); line-height: 1.5; margin-top: 4px; }
 
@@ -115,11 +128,11 @@
     .gal figure { flex: 0 0 210px; scroll-snap-align: start; }
     .gal img { width: 100%; border-radius: 26px; border: 6px solid #050512; box-shadow: 0 20px 44px rgba(0,0,0,.45); display: block; }
     .gal figcaption { text-align: center; margin-top: 10px; font-weight: 700; font-size: .92rem; }
-    .gal figcaption span { display: block; font-weight: 500; font-size: .78rem; color: var(--muted); }
+    
 
     /* info */
     .info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .info .f h3 { display: flex; align-items: center; gap: 10px; }
+    .info .f h3 { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 
     .final { margin: 90px 0 30px; text-align: center; padding: 50px 24px; border-radius: 32px; background: radial-gradient(600px 300px at 50% 0, rgba(255,194,61,.25), transparent 70%), linear-gradient(135deg, #1d1660, #120f40); border: 1px solid rgba(255,194,61,.25); }
     .final img.ic { width: 96px; height: 96px; border-radius: 26px; box-shadow: 0 0 0 3px rgba(255,194,61,.5), 0 20px 40px rgba(0,0,0,.5); }
@@ -163,25 +176,26 @@
     }
   </style>
 </head>
-<body>
+<body class="l-si">
   <div id="stars" aria-hidden="true"></div>
   <div class="wrap">
     <header class="top">
-      <a class="brand" href="#"><img src="icon-192.png" alt="Handahana app icon"><span><span class="si">හඳහන</span><small>Handahana: Horoscope App</small></span></a>
+      <a class="brand" href="#"><img src="icon-192.png" alt="Handahana app icon"><span><span data-i="appname">හඳහන</span><small>Handahana: Horoscope App</small></span></a>
       <nav style="display:flex;gap:14px;align-items:center"><a class="by" href="/handahana/blog/" style="color:var(--gold)">Blog</a><a class="by" href="/">by RD Projects</a></nav>
     </header>
 
-    <!-- HERO -->
     <section class="hero">
       <div>
-        <div class="langs"><span class="lang si">සිංහල</span><span class="lang">English</span><span class="lang ta">தமிழ்</span></div>
-        <h1 class="si">හඳහන</h1>
-        <p class="tagline-en">Your horoscope, in your hand. 🌙</p>
-        <p class="lead si">ඔබේ ලග්නය, රාශිය, නැකත, දශාව හා ජීවිත පලාපල - සියල්ල එකම තැනින්.</p>
-        <p class="lead-en">A Sri Lankan astrology app: your complete horoscope, daily palapala, marriage porondam, auspicious nekath, life event timing and more. Enter your birth date, time and place to begin.</p>
+        <div class="langs" role="group" aria-label="Language">
+          <button class="lang on" data-l="si" lang="si" type="button">සිංහල</button><button class="lang" data-l="en" lang="en" type="button">English</button><button class="lang" data-l="ta" lang="ta" type="button">தமிழ்</button>
+        </div>
+        <h1 data-i="appname">හඳහන</h1>
+        <p class="tagline-en" data-i="tagline">ඔබේ හඳහන, ඔබේ අතේ.</p>
+        <p class="lead" data-i="lead">ඔබේ ලග්නය, රාශිය, නැකත, දශාව හා ජීවිත පලාපල - සියල්ල එකම තැනින්.</p>
+        <p class="lead-en" data-i="lead2">ශ්‍රී ලාංකිකයින් සඳහා නිර්මාණය කළ ජ්‍යෝතිෂ app එක. ඔබේ උපන් දිනය, වේලාව සහ ස්ථානය ඇතුළත් කර සම්පූර්ණ හඳහන, දෛනික පලාපල, විවාහ පොරොන්දම්, සුබ නැකත් සහ තවත් බොහෝ දේ ලබාගන්න.</p>
         <div class="cta">
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
-          <span class="free"><b>Free</b> to download · No account needed</span>
+          <span class="free" data-i="free">නොමිලේ ඩවුන්ලෝඩ් කරන්න · Account එකක් අවශ්‍ය නැහැ</span>
         </div>
       </div>
       <div>
@@ -189,102 +203,93 @@
           <div class="glow"></div><div class="wheel"></div>
           <img class="hicon" src="icon.png" alt="Handahana zodiac icon">
           <div class="phone"><div class="screen" id="screen">
-            <img src="img/home-dark.webp" class="on" alt="Handahana home screen in Sinhala, dark theme">
+            <img src="img/home-dark.webp" class="on" alt="Handahana home screen, dark theme">
             <img src="img/home-si.webp" alt="Handahana home screen in Sinhala" loading="lazy">
             <img src="img/home-en.webp" alt="Handahana home screen in English" loading="lazy">
             <img src="img/home-ta.webp" alt="Handahana home screen in Tamil" loading="lazy">
           </div></div>
-          <div class="pchip"><b>26.5 / 36</b><span class="si">පොරොන්දම් ලකුණු</span></div>
+          <div class="pchip"><b>26.5 / 36</b><span data-i="pchip">පොරොන්දම් ලකුණු</span></div>
         </div>
         <div class="dots" id="dots">
-          <span class="dot on si">අඳුරු</span><span class="dot si">සිංහල</span><span class="dot">English</span><span class="dot ta">தமிழ்</span>
+          <span class="dot on" data-i="dark">අඳුරු</span><span class="dot si">සිංහල</span><span class="dot">English</span><span class="dot ta">தமிழ்</span>
         </div>
       </div>
     </section>
 
-    <!-- FEATURES -->
     <section class="block">
-      <div class="st reveal"><span class="k">Everything in one app</span><h2 class="si">ඇප් එකේ ඇති සියලු දේ</h2><p>Complete Sri Lankan astrology, calculated on your phone.</p></div>
+      <div class="st reveal"><span class="k" data-i="feat_k">සියල්ල එකම app එකක</span><h2 data-i="feat_h">ඇප් එකේ ඇති සියලු දේ</h2><p data-i="feat_p">ඔබේ phone එකේම ගණනය කරන සම්පූර්ණ ශ්‍රී ලාංකීය ජ්‍යෝතිෂය.</p></div>
       <div class="grid">
-        <div class="f reveal"><div class="e">🪐</div><h3 class="si">කේන්දරය</h3><p>Lagna, rashi, nakshatra, planets, rashi and navamsha charts, dasha and yogas.</p></div>
-        <div class="f reveal"><div class="e">☀️</div><h3 class="si">දෛනික පලාපල</h3><p>Today's horoscope for all 12 lagnas, with tithi, sunrise and your tara bala.</p></div>
-        <div class="f reveal"><div class="e">💍</div><h3 class="si">විවාහ පොරොන්දම්</h3><p>36-point matching, Rajju, Mahendra, Vedha, Kuja dosha and marriage timing.</p></div>
-        <div class="f reveal"><div class="e">🕉️</div><h3 class="si">සුබ නැකත්</h3><p>Auspicious days and times for weddings, housewarming, business, travel and more.</p></div>
-        <div class="f reveal"><div class="e">⏳</div><h3 class="si">කාල නිර්ණය</h3><p>When marriage, children, career, wealth, a home or travel abroad may come, using KP and Jaimini.</p></div>
-        <div class="f reveal"><div class="e">⏰</div><h3 class="si">රාහු කාලය</h3><p>Daily Rahu kalaya with morning reminders and a home screen widget.</p></div>
-        <div class="f reveal"><div class="e">🌕</div><h3 class="si">පොහොය දින</h3><p>Full Poya calendar with moon phases for the year.</p></div>
-        <div class="f reveal"><div class="e">🎉</div><h3 class="si">අවුරුදු නැකත්</h3><p>Sinhala and Tamil New Year auspicious times.</p></div>
-        <div class="f reveal"><div class="e">📈</div><h3 class="si">වාර්ෂික පලාපල</h3><p>Your year ahead by the transits of Jupiter, Saturn and Rahu, plus monthly good days.</p></div>
-        <div class="f reveal"><div class="e">📄</div><h3 class="si">PDF ජන්ම පත්‍රය</h3><p>PDF reports for horoscopes, porondam, name letters and nekath, easy to share on WhatsApp.</p></div>
-        <div class="f reveal"><div class="e">🔤</div><h3 class="si">නම් අකුරු</h3><p>Suitable baby name letters from the birth chart and pada, and a check for names you like.</p></div>
-        <div class="f reveal"><div class="e">👨‍👩‍👧</div><h3 class="si">පවුලේ හඳහන්</h3><p>Save horoscopes for everyone in your family and switch in one tap.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><h3 data-i="f0h">කේන්දරය</h3><p data-i="f0p">ලග්නය, රාශිය, නැකත, ග්‍රහ පිහිටීම්, රාශි හා නවාංශ කේන්දර, දශා සහ යෝග.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3 data-i="f1h">දෛනික පලාපල</h3><p data-i="f1p">ලග්න 12 සඳහාම අද පලාපල, තිථිය, හිරු උදාව සහ ඔබේ තාරා බලය.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M10 3h4l-2 3z"/></svg></div><h3 data-i="f2h">විවාහ පොරොන්දම්</h3><p data-i="f2p">ලකුණු 36 ගැළපීම, රජ්ජු, මහේන්ද්‍ර, වේධ, කුජ දෝෂය සහ විවාහ කාලය.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div><h3 data-i="f3h">සුබ නැකත්</h3><p data-i="f3p">විවාහ, ගෘහ ප්‍රවේශ, ව්‍යාපාර, ගමන් හා තවත් දේ සඳහා සුබ දින හා වේලාවන්.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2v4a5 5 0 0 0 10 0V2M7 22v-4a5 5 0 0 1 10 0v4"/></svg></div><h3 data-i="f4h">කාල නිර්ණය</h3><p data-i="f4p">විවාහය, දරුවන්, රැකියාව, ධනය, නිවසක් හෝ විදෙස් ගමන් සිදුවිය හැකි කාලය - KP හා ජෛමිනී ක්‍රම අනුව.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/></svg></div><h3 data-i="f5h">රාහු කාලය</h3><p data-i="f5p">උදේ reminder එකක් සහ home screen widget එකක් සමඟ දිනපතා රාහු කාලය.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none" opacity=".35"/></svg></div><h3 data-i="f6h">පොහොය දින</h3><p data-i="f6p">සඳේ අවධි සමඟ වසර පුරා පොහොය දින දර්ශනය.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 14l.8 2 2 .8-2 .8L19 20l-.8-2-2-.8 2-.8zM5 15l.6 1.4L7 17l-1.4.6L5 19l-.6-1.4L3 17l1.4-.6z"/></svg></div><h3 data-i="f7h">අවුරුදු නැකත්</h3><p data-i="f7p">සිංහල හා දෙමළ අලුත් අවුරුදු සුබ නැකත්.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3 data-i="f8h">වාර්ෂික පලාපල</h3><p data-i="f8p">ගුරු, ශනි හා රාහු ගමන් අනුව ඔබට මේ වසර, සහ මාසයේ සුබ දින.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3 data-i="f9h">PDF ජන්ම පත්‍රය</h3><p data-i="f9p">හඳහන්, පොරොන්දම්, නම් අකුරු හා නැකත් සඳහා PDF reports - WhatsApp හරහා පහසුවෙන් share කරන්න.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3 data-i="f10h">නම් අකුරු</h3><p data-i="f10p">උපන් හඳහන හා පාදය අනුව බබාට ගැළපෙන නම් අකුරු, සහ ඔබ කැමති නම ගැළපේදැයි බැලීම.</p></div>
+        <div class="f reveal"><div class="e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3 data-i="f11h">පවුලේ හඳහන්</h3><p data-i="f11p">පවුලේ සැමගේ හඳහන් save කර එක tap එකකින් මාරු වන්න.</p></div>
       </div>
     </section>
 
-    <!-- PORONDAM SPOTLIGHT -->
     <section class="block">
       <div class="spot reveal">
         <div class="pics">
-          <img class="couple" src="img/couple.webp" alt="Happy Sri Lankan couple" loading="lazy">
-          <img class="mini" src="img/porondam.webp" alt="Handahana marriage porondam result screen" loading="lazy">
+          <img class="couple" src="img/couple.webp" alt="Happy Sri Lankan wedding couple" loading="lazy">
+          <img class="mini" src="img/porondam.webp" alt="Handahana porondam result screen" loading="lazy">
         </div>
         <div>
-          <span class="k" style="color:#ff7fb0;font-weight:800;letter-spacing:1.5px;font-size:.78rem;text-transform:uppercase">Marriage porondam</span>
-          <h2 class="si">විවාහයට පෙර <em>පොරොන්දම්</em></h2>
-          <p style="color:var(--muted);margin-top:8px">Check compatibility from both horoscopes, with a clear score and every porondam explained one by one.</p>
+          <span style="color:#ff7fb0;font-weight:800;letter-spacing:1px;font-size:.8rem" data-i="sp_k">විවාහ පොරොන්දම්</span>
+          <h2 data-i="sp_h">විවාහයට පෙර <em>පොරොන්දම්</em></h2>
+          <p style="color:var(--muted);margin-top:8px" data-i="sp_p">දෙදෙනාගේ හඳහන් අනුව ගැළපීම බලන්න - පැහැදිලි ලකුණක් සහ සෑම පොරොන්දමක්ම එකින් එක පැහැදිලි කිරීමක් සමඟ.</p>
           <ul class="ticks">
-            <li><b>36-point ashtakoota</b> matching with an easy result</li>
-            <li><b>Rajju, Mahendra, Vedha</b> and <b>Kuja dosha</b> checks</li>
-            <li><b>7th house and navamsha</b> comparison</li>
-            <li>Suitable <b>marriage time</b> for both</li>
-            <li>Share the result as a <b>PDF report</b></li>
+            <li data-i="t1"><b>අෂ්ටකූට ලකුණු 36</b> ගැළපීම, පහසු ප්‍රතිඵලයක් සමඟ</li><li data-i="t2"><b>රජ්ජු, මහේන්ද්‍ර, වේධ</b> සහ <b>කුජ දෝෂය</b></li><li data-i="t3"><b>7 වැනි භාවය හා නවාංශය</b> සැසඳීම</li><li data-i="t4">දෙදෙනාටම ගැළපෙන <b>විවාහ කාලය</b></li><li data-i="t5">ප්‍රතිඵලය <b>PDF report</b> එකක් ලෙස share කරන්න</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- GALLERY -->
     <section class="block">
-      <div class="st reveal"><span class="k">Inside the app</span><h2>Clear, beautiful and easy to read</h2><p>Swipe to see more screens.</p></div>
+      <div class="st reveal"><span class="k" data-i="gal_k">App එක ඇතුළත</span><h2 data-i="gal_h">පැහැදිලි, ලස්සන, කියවීමට පහසුයි</h2><p data-i="gal_p">තවත් තිර බලන්න swipe කරන්න.</p></div>
       <div class="gal reveal">
-        <figure><img src="img/chart.webp" alt="Rashi chart and yogas" loading="lazy"><figcaption class="si">කේන්දරය<span>Chart &amp; yogas</span></figcaption></figure>
-        <figure><img src="img/lagna.webp" alt="Today's lagna palapala and panchanga" loading="lazy"><figcaption class="si">අද දවසේ ලග්න පලාපල<span>Today &amp; Rahu kalaya</span></figcaption></figure>
-        <figure><img src="img/timing.webp" alt="Event timing for marriage and more" loading="lazy"><figcaption class="si">කාල නිර්ණය<span>Event timing</span></figcaption></figure>
-        <figure><img src="img/nekath.webp" alt="Find auspicious days" loading="lazy"><figcaption class="si">සුබ නැකත් සොයන්න<span>Auspicious days</span></figcaption></figure>
-        <figure><img src="img/year.webp" alt="Year ahead horoscope" loading="lazy"><figcaption class="si">මේ වසර ඔබට<span>Year ahead</span></figcaption></figure>
-        <figure><img src="img/poya.webp" alt="Poya days calendar" loading="lazy"><figcaption class="si">පොහොය හා අවුරුදු නැකත්<span>Poya &amp; New Year</span></figcaption></figure>
-        <figure><img src="img/dasha.webp" alt="Dasha periods" loading="lazy"><figcaption class="si">දශාව<span>Dasha periods</span></figcaption></figure>
+        <figure><img src="img/chart.webp" alt="Birth chart" loading="lazy"><figcaption data-i="g_chart">කේන්දරය</figcaption></figure>
+        <figure><img src="img/lagna.webp" alt="Today&#x27;s lagna reading" loading="lazy"><figcaption data-i="g_lagna">අද දවසේ ලග්න පලාපල</figcaption></figure>
+        <figure><img src="img/timing.webp" alt="Event timing" loading="lazy"><figcaption data-i="g_timing">කාල නිර්ණය</figcaption></figure>
+        <figure><img src="img/nekath.webp" alt="Auspicious days" loading="lazy"><figcaption data-i="g_nekath">සුබ නැකත්</figcaption></figure>
+        <figure><img src="img/year.webp" alt="Year ahead" loading="lazy"><figcaption data-i="g_year">මේ වසර ඔබට</figcaption></figure>
+        <figure><img src="img/poya.webp" alt="Poya &amp; New Year" loading="lazy"><figcaption data-i="g_poya">පොහොය හා අවුරුදු නැකත්</figcaption></figure>
+        <figure><img src="img/dasha.webp" alt="Dasha periods" loading="lazy"><figcaption data-i="g_dasha">දශාව</figcaption></figure>
       </div>
     </section>
 
-    <!-- INFO -->
     <section class="block">
       <div class="info">
-        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🔒</span>Private by design</h3><p>No account needed. Calculations run on your phone and your birth details are not sent to our server.</p></div>
-        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🇱🇰</span>Made for Sri Lanka</h3><p>Sri Lankan methods and Sri Lanka's historical time zone changes are taken into account automatically.</p></div>
-        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🪙</span>Free with coins</h3><p>Free to download, with ads. Special sections use coins or a short ad. Earn coins from daily gifts and ads, or buy a pack.</p></div>
+        <div class="f reveal"><h3><span class="e sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span data-i="i0h">පෞද්ගලිකත්වය ආරක්ෂිතයි</span></h3><p data-i="i0p">Account එකක් අවශ්‍ය නැහැ. ගණනය කිරීම් සිදුවන්නේ ඔබේ phone එකේ. ඔබේ උපන් විස්තර අපගේ server එකට යවන්නේ නැහැ.</p></div>
+        <div class="f reveal"><h3><span class="e sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span data-i="i1h">ශ්‍රී ලංකාව සඳහාම</span></h3><p data-i="i1p">ශ්‍රී ලාංකීය ක්‍රම සහ ලංකාවේ අතීත වේලා කලාප වෙනස්කම් ස්වයංක්‍රීයව සලකා බලයි.</p></div>
+        <div class="f reveal"><h3><span class="e sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.4-1.3-2-3-2s-3 .8-3 2 1.3 1.8 3 2.2 3 1 3 2.3-1.3 2-3 2-3-.7-3-2"/></svg></span><span data-i="i2h">Coins සමඟ නොමිලේ</span></h3><p data-i="i2p">නොමිලේ download කළ හැකි අතර දැන්වීම් පෙන්වයි. විශේෂ කොටස් සඳහා Coins හෝ කෙටි දැන්වීමක් අවශ්‍යයි. දිනපතා තෑගි හා දැන්වීම්වලින් Coins ලබාගන්න, නැත්නම් පැකේජයක් මිලදී ගන්න.</p></div>
       </div>
     </section>
 
-    <!-- FINAL -->
     <section class="final reveal">
       <img class="ic" src="icon.png" alt="Handahana app icon">
-      <h2 class="si">නොමිලේ ඩවුන්ලෝඩ් කරන්න</h2>
-      <p>Your horoscope, in your hand. Available in Sinhala, English and Tamil.</p>
+      <h2 data-i="fin_h">නොමිලේ ඩවුන්ලෝඩ් කරන්න</h2>
+      <p data-i="fin_p">ඔබේ හඳහන, ඔබේ අතේ. සිංහල, English හා தமிழ் භාෂාවලින්.</p>
       <div class="cta">
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
       </div>
     </section>
 
     <footer>
-      © 2026 <a href="/">RD Projects</a><span class="dot2">•</span><a href="/handahana/blog/">Blog</a><span class="dot2">•</span><a href="/handahana-privacy-policy/">Privacy Policy</a>
-      <p class="disc">Astrology readings are a traditional guide, not medical, legal or financial advice. Made with love in Sri Lanka ❤️ 🇱🇰</p>
+      © 2026 <a href="/">RD Projects</a><span class="dot2">•</span><a href="/handahana/blog/">Blog</a><span class="dot2">•</span><a href="/handahana-privacy-policy/" data-i="privacy">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>
+      <p class="disc" data-i="disc">ජ්‍යෝතිෂ පලාපල සාම්ප්‍රදායික මඟපෙන්වීමක් පමණි. වෛද්‍ය, නීතිමය හෝ මූල්‍ය උපදෙසක් නොවේ. ශ්‍රී ලංකාවේ ආදරයෙන් නිර්මාණය කළා.</p>
     </footer>
   </div>
 
   <script>
+    var I18N = {"appname": ["හඳහන", "Handahana", "Handahana"], "tagline": ["ඔබේ හඳහන, ඔබේ අතේ.", "Your horoscope, in your hand.", "உங்கள் ஜாதகம், உங்கள் கையில்."], "lead": ["ඔබේ ලග්නය, රාශිය, නැකත, දශාව හා ජීවිත පලාපල - සියල්ල එකම තැනින්.", "Your lagna, rashi, nakshatra, dasha and life readings - all in one place.", "உங்கள் லக்னம், ராசி, நட்சத்திரம், தசை, வாழ்க்கைப் பலன்கள் - அனைத்தும் ஒரே இடத்தில்."], "lead2": ["ශ්‍රී ලාංකිකයින් සඳහා නිර්මාණය කළ ජ්‍යෝතිෂ app එක. ඔබේ උපන් දිනය, වේලාව සහ ස්ථානය ඇතුළත් කර සම්පූර්ණ හඳහන, දෛනික පලාපල, විවාහ පොරොන්දම්, සුබ නැකත් සහ තවත් බොහෝ දේ ලබාගන්න.", "A Sri Lankan astrology app. Enter your birth date, time and place to get your complete horoscope, daily palapala, marriage porondam, auspicious nekath and much more.", "இலங்கையர்களுக்கான ஜோதிட app. உங்கள் பிறந்த தேதி, நேரம், இடத்தை உள்ளிட்டு முழு ஜாதகம், தினசரி பலன், திருமணப் பொருத்தம், சுப நேரங்கள் மற்றும் பலவற்றைப் பெறுங்கள்."], "free": ["නොමිලේ ඩවුන්ලෝඩ් කරන්න · Account එකක් අවශ්‍ය නැහැ", "Free to download · No account needed", "இலவசமாக பதிவிறக்கலாம் · கணக்கு தேவையில்லை"], "pchip": ["පොරොන්දම් ලකුණු", "Porondam score", "பொருத்த மதிப்பெண்"], "dark": ["අඳුරු", "Dark", "இருண்ட"], "feat_k": ["සියල්ල එකම app එකක", "Everything in one app", "அனைத்தும் ஒரே app-இல்"], "feat_h": ["ඇප් එකේ ඇති සියලු දේ", "Everything inside the app", "app-இல் உள்ள அனைத்தும்"], "feat_p": ["ඔබේ phone එකේම ගණනය කරන සම්පූර්ණ ශ්‍රී ලාංකීය ජ්‍යෝතිෂය.", "Complete Sri Lankan astrology, calculated on your phone.", "உங்கள் phone-இலேயே கணக்கிடப்படும் முழுமையான இலங்கை ஜோதிடம்."], "sp_k": ["විවාහ පොරොන්දම්", "Marriage porondam", "திருமணப் பொருத்தம்"], "sp_h": ["විවාහයට පෙර <em>පොරොන්දම්</em>", "Check <em>porondam</em> before the wedding", "திருமணத்திற்கு முன் <em>பொருத்தம்</em>"], "sp_p": ["දෙදෙනාගේ හඳහන් අනුව ගැළපීම බලන්න - පැහැදිලි ලකුණක් සහ සෑම පොරොන්දමක්ම එකින් එක පැහැදිලි කිරීමක් සමඟ.", "Check compatibility from both horoscopes, with a clear score and every porondam explained one by one.", "இருவரின் ஜாதகத்தின்படி பொருத்தத்தைப் பாருங்கள் - தெளிவான மதிப்பெண்ணுடன், ஒவ்வொரு பொருத்தமும் விளக்கப்படும்."], "t1": ["<b>අෂ්ටකූට ලකුණු 36</b> ගැළපීම, පහසු ප්‍රතිඵලයක් සමඟ", "<b>36-point ashtakoota</b> matching with an easy result", "<b>36 புள்ளி அஷ்டகூட</b> பொருத்தம், எளிய முடிவுடன்"], "t2": ["<b>රජ්ජු, මහේන්ද්‍ර, වේධ</b> සහ <b>කුජ දෝෂය</b>", "<b>Rajju, Mahendra, Vedha</b> and <b>Kuja dosha</b> checks", "<b>ரஜ்ஜு, மகேந்திரம், வேதை</b> மற்றும் <b>செவ்வாய் தோஷம்</b>"], "t3": ["<b>7 වැනි භාවය හා නවාංශය</b> සැසඳීම", "<b>7th house and navamsha</b> comparison", "<b>7ஆம் வீடு மற்றும் நவாம்சம்</b> ஒப்பீடு"], "t4": ["දෙදෙනාටම ගැළපෙන <b>විවාහ කාලය</b>", "Suitable <b>marriage time</b> for both", "இருவருக்கும் ஏற்ற <b>திருமண காலம்</b>"], "t5": ["ප්‍රතිඵලය <b>PDF report</b> එකක් ලෙස share කරන්න", "Share the result as a <b>PDF report</b>", "முடிவை <b>PDF அறிக்கையாக</b> பகிரலாம்"], "gal_k": ["App එක ඇතුළත", "Inside the app", "app-இன் உள்ளே"], "gal_h": ["පැහැදිලි, ලස්සන, කියවීමට පහසුයි", "Clear, beautiful and easy to read", "தெளிவான, அழகான, எளிதில் படிக்கக்கூடிய"], "gal_p": ["තවත් තිර බලන්න swipe කරන්න.", "Swipe to see more screens.", "மேலும் திரைகளைப் பார்க்க swipe செய்யுங்கள்."], "fin_h": ["නොමිලේ ඩවුන්ලෝඩ් කරන්න", "Download free", "இலவசமாக பதிவிறக்குங்கள்"], "fin_p": ["ඔබේ හඳහන, ඔබේ අතේ. සිංහල, English හා தமிழ் භාෂාවලින්.", "Your horoscope, in your hand. In Sinhala, English and Tamil.", "உங்கள் ஜாதகம், உங்கள் கையில். சிங்களம், ஆங்கிலம், தமிழ் மொழிகளில்."], "privacy": ["පෞද්ගලිකත්ව ප්‍රතිපත්තිය", "Privacy Policy", "தனியுரிமைக் கொள்கை"], "disc": ["ජ්‍යෝතිෂ පලාපල සාම්ප්‍රදායික මඟපෙන්වීමක් පමණි. වෛද්‍ය, නීතිමය හෝ මූල්‍ය උපදෙසක් නොවේ. ශ්‍රී ලංකාවේ ආදරයෙන් නිර්මාණය කළා.", "Astrology readings are a traditional guide, not medical, legal or financial advice. Made with love in Sri Lanka.", "ஜோதிடப் பலன்கள் ஒரு பாரம்பரிய வழிகாட்டி மட்டுமே, மருத்துவ, சட்ட அல்லது நிதி ஆலோசனை அல்ல. இலங்கையில் அன்புடன் உருவாக்கப்பட்டது."], "f0h": ["කේන්දරය", "Birth chart", "ஜாதகக் கட்டம்"], "f0p": ["ලග්නය, රාශිය, නැකත, ග්‍රහ පිහිටීම්, රාශි හා නවාංශ කේන්දර, දශා සහ යෝග.", "Lagna, rashi, nakshatra, planets, rashi and navamsha charts, dasha and yogas.", "லக்னம், ராசி, நட்சத்திரம், கிரக நிலைகள், ராசி மற்றும் நவாம்ச கட்டங்கள், தசை மற்றும் யோகங்கள்."], "f1h": ["දෛනික පලාපල", "Daily horoscope", "தினசரி பலன்"], "f1p": ["ලග්න 12 සඳහාම අද පලාපල, තිථිය, හිරු උදාව සහ ඔබේ තාරා බලය.", "Today's reading for all 12 lagnas, with tithi, sunrise and your tara bala.", "12 லக்னங்களுக்கும் இன்றைய பலன், திதி, சூரிய உதயம் மற்றும் உங்கள் தாரா பலம்."], "f2h": ["විවාහ පොරොන්දම්", "Marriage porondam", "திருமணப் பொருத்தம்"], "f2p": ["ලකුණු 36 ගැළපීම, රජ්ජු, මහේන්ද්‍ර, වේධ, කුජ දෝෂය සහ විවාහ කාලය.", "36-point matching, Rajju, Mahendra, Vedha, Kuja dosha and marriage timing.", "36 புள்ளி பொருத்தம், ரஜ்ஜு, மகேந்திரம், வேதை, செவ்வாய் தோஷம் மற்றும் திருமண காலம்."], "f3h": ["සුබ නැකත්", "Auspicious nekath", "சுப நேரங்கள்"], "f3p": ["විවාහ, ගෘහ ප්‍රවේශ, ව්‍යාපාර, ගමන් හා තවත් දේ සඳහා සුබ දින හා වේලාවන්.", "Good days and times for weddings, housewarming, business, travel and more.", "திருமணம், புதுமனை புகுவிழா, வணிகம், பயணம் போன்றவற்றுக்கு சுப நாட்கள் மற்றும் நேரங்கள்."], "f4h": ["කාල නිර්ණය", "Event timing", "கால நிர்ணயம்"], "f4p": ["විවාහය, දරුවන්, රැකියාව, ධනය, නිවසක් හෝ විදෙස් ගමන් සිදුවිය හැකි කාලය - KP හා ජෛමිනී ක්‍රම අනුව.", "When marriage, children, career, wealth, a home or travel abroad may come, using KP and Jaimini.", "திருமணம், குழந்தைகள், தொழில், செல்வம், வீடு, வெளிநாட்டுப் பயணம் எப்போது - KP மற்றும் ஜைமினி முறைகளில்."], "f5h": ["රාහු කාලය", "Rahu kalaya", "ராகு காலம்"], "f5p": ["උදේ reminder එකක් සහ home screen widget එකක් සමඟ දිනපතා රාහු කාලය.", "Daily Rahu time with a morning reminder and a home screen widget.", "காலை நினைவூட்டல் மற்றும் home screen widget உடன் தினசரி ராகு காலம்."], "f6h": ["පොහොය දින", "Poya days", "போயா தினங்கள்"], "f6p": ["සඳේ අවධි සමඟ වසර පුරා පොහොය දින දර්ශනය.", "The full Poya calendar for the year, with moon phases.", "சந்திர கலைகளுடன் ஆண்டு முழுவதற்குமான போயா நாட்காட்டி."], "f7h": ["අවුරුදු නැකත්", "New Year nekath", "புத்தாண்டு சுப நேரங்கள்"], "f7p": ["සිංහල හා දෙමළ අලුත් අවුරුදු සුබ නැකත්.", "Sinhala and Tamil New Year auspicious times.", "சிங்கள மற்றும் தமிழ் புத்தாண்டு சுப நேரங்கள்."], "f8h": ["වාර්ෂික පලාපල", "Year ahead", "ஆண்டுப் பலன்"], "f8p": ["ගුරු, ශනි හා රාහු ගමන් අනුව ඔබට මේ වසර, සහ මාසයේ සුබ දින.", "Your year by the transits of Jupiter, Saturn and Rahu, plus good days each month.", "குரு, சனி, ராகு பெயர்ச்சிகளின்படி உங்கள் ஆண்டு, மாதத்தின் நல்ல நாட்களுடன்."], "f9h": ["PDF ජන්ම පත්‍රය", "PDF reports", "PDF அறிக்கைகள்"], "f9p": ["හඳහන්, පොරොන්දම්, නම් අකුරු හා නැකත් සඳහා PDF reports - WhatsApp හරහා පහසුවෙන් share කරන්න.", "PDF reports for horoscopes, porondam, name letters and nekath, easy to share on WhatsApp.", "ஜாதகம், பொருத்தம், பெயர் எழுத்துகள், சுப நேரங்களுக்கான PDF அறிக்கைகள் - WhatsApp-இல் எளிதாகப் பகிரலாம்."], "f10h": ["නම් අකුරු", "Name letters", "பெயர் எழுத்துகள்"], "f10p": ["උපන් හඳහන හා පාදය අනුව බබාට ගැළපෙන නම් අකුරු, සහ ඔබ කැමති නම ගැළපේදැයි බැලීම.", "Baby name letters from the birth chart and pada, and a check for names you like.", "ஜாதகம் மற்றும் பாதத்தின்படி குழந்தைக்கு ஏற்ற பெயர் எழுத்துகள், நீங்கள் விரும்பும் பெயரைச் சரிபார்க்கும் வசதியுடன்."], "f11h": ["පවුලේ හඳහන්", "Family charts", "குடும்ப ஜாதகங்கள்"], "f11p": ["පවුලේ සැමගේ හඳහන් save කර එක tap එකකින් මාරු වන්න.", "Save everyone's horoscope in your family and switch in one tap.", "குடும்பத்தினர் அனைவரின் ஜாதகங்களையும் சேமித்து ஒரே tap-இல் மாற்றலாம்."], "i0h": ["පෞද්ගලිකත්වය ආරක්ෂිතයි", "Private by design", "தனியுரிமை பாதுகாப்பு"], "i0p": ["Account එකක් අවශ්‍ය නැහැ. ගණනය කිරීම් සිදුවන්නේ ඔබේ phone එකේ. ඔබේ උපන් විස්තර අපගේ server එකට යවන්නේ නැහැ.", "No account needed. Calculations run on your phone and your birth details are not sent to our server.", "கணக்கு தேவையில்லை. கணக்கீடுகள் உங்கள் phone-இலேயே நடக்கின்றன. உங்கள் பிறப்பு விவரங்கள் எங்கள் server-க்கு அனுப்பப்படுவதில்லை."], "i1h": ["ශ්‍රී ලංකාව සඳහාම", "Made for Sri Lanka", "இலங்கைக்காக உருவாக்கப்பட்டது"], "i1p": ["ශ්‍රී ලාංකීය ක්‍රම සහ ලංකාවේ අතීත වේලා කලාප වෙනස්කම් ස්වයංක්‍රීයව සලකා බලයි.", "Sri Lankan methods and Sri Lanka's historical time zone changes are taken into account automatically.", "இலங்கை முறைகள் மற்றும் இலங்கையின் பழைய நேர மண்டல மாற்றங்கள் தானாகவே கணக்கில் எடுக்கப்படுகின்றன."], "i2h": ["Coins සමඟ නොමිලේ", "Free with coins", "Coins உடன் இலவசம்"], "i2p": ["නොමිලේ download කළ හැකි අතර දැන්වීම් පෙන්වයි. විශේෂ කොටස් සඳහා Coins හෝ කෙටි දැන්වීමක් අවශ්‍යයි. දිනපතා තෑගි හා දැන්වීම්වලින් Coins ලබාගන්න, නැත්නම් පැකේජයක් මිලදී ගන්න.", "Free to download, with ads. Special sections use coins or a short ad. Earn coins from daily gifts and ads, or buy a pack.", "இலவசமாக பதிவிறக்கலாம், விளம்பரங்கள் காட்டப்படும். சிறப்புப் பகுதிகளுக்கு Coins அல்லது ஒரு சிறிய விளம்பரம் தேவை. தினசரி பரிசுகள், விளம்பரங்கள் மூலம் Coins பெறலாம் அல்லது ஒரு தொகுப்பை வாங்கலாம்."], "g_chart": ["කේන්දරය", "Birth chart", "ஜாதகக் கட்டம்"], "g_lagna": ["අද දවසේ ලග්න පලාපල", "Today's lagna reading", "இன்றைய லக்னப் பலன்"], "g_timing": ["කාල නිර්ණය", "Event timing", "கால நிர்ணயம்"], "g_nekath": ["සුබ නැකත්", "Auspicious days", "சுப நேரங்கள்"], "g_year": ["මේ වසර ඔබට", "Year ahead", "வரும் ஆண்டு"], "g_poya": ["පොහොය හා අවුරුදු නැකත්", "Poya & New Year", "போயா & புத்தாண்டு"], "g_dasha": ["දශාව", "Dasha periods", "தசை"]};
     (function () {
-      // stars
       var st = document.getElementById('stars'), n = window.innerWidth < 600 ? 50 : 110;
       for (var i = 0; i < n; i++) {
         var s = document.createElement('span'), z = Math.random() * 2 + 1;
@@ -292,13 +297,28 @@
         s.style.cssText = 'left:' + Math.random() * 100 + '%;top:' + Math.random() * 100 + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:' + (-Math.random() * 4) + 's';
         st.appendChild(s);
       }
-      // screen switcher
-      var imgs = [].slice.call(document.querySelectorAll('#screen img')), dots = [].slice.call(document.querySelectorAll('#dots .dot')), i = 0, t;
-      function pick(k) { i = k; imgs.forEach(function (m, j) { m.classList.toggle('on', j === k); }); dots.forEach(function (d, j) { d.classList.toggle('on', j === k); }); }
-      function auto() { t = setInterval(function () { pick((i + 1) % imgs.length); }, 3000); }
-      dots.forEach(function (d, k) { d.addEventListener('click', function () { clearInterval(t); pick(k); auto(); }); });
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) auto();
-      // reveal
+      var imgs = [].slice.call(document.querySelectorAll('#screen img')), dots = [].slice.call(document.querySelectorAll('#dots .dot')), cur = 0, t;
+      function pick(k) { cur = k; imgs.forEach(function (m, j) { m.classList.toggle('on', j === k); }); dots.forEach(function (d, j) { d.classList.toggle('on', j === k); }); }
+      function auto() { clearInterval(t); t = setInterval(function () { pick((cur + 1) % imgs.length); }, 3000); }
+      dots.forEach(function (d, k) { d.addEventListener('click', function () { pick(k); auto(); }); });
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      var L = { si: 0, en: 1, ta: 2 }, SCREEN = { si: 1, en: 2, ta: 3 };
+      function setLang(l, first) {
+        var k = L[l]; if (k === undefined) return;
+        document.documentElement.lang = l;
+        document.body.className = 'l-' + l;
+        [].forEach.call(document.querySelectorAll('[data-i]'), function (e) { var v = I18N[e.getAttribute('data-i')]; if (v) e.innerHTML = v[k]; });
+        [].forEach.call(document.querySelectorAll('.lang'), function (b) { b.classList.toggle('on', b.getAttribute('data-l') === l); });
+        if (!first) { pick(SCREEN[l]); if (!still) auto(); }
+        try { localStorage.setItem('hd-lang', l); } catch (e) {}
+      }
+      [].forEach.call(document.querySelectorAll('.lang'), function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-l')); }); });
+      var saved = null; try { saved = localStorage.getItem('hd-lang'); } catch (e) {}
+      var q = (location.search.match(/[?&]lang=(si|en|ta)/) || [])[1];
+      if (q || saved) setLang(q || saved, true);
+      if (!still) auto();
+
       var els = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });

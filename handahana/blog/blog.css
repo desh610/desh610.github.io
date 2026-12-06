@@ -32,7 +32,7 @@ a { color: var(--violet-deep); }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .post-card { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 24px; overflow: hidden; box-shadow: 0 10px 30px rgba(80,56,196,.08); transition: transform .3s ease, box-shadow .3s ease; }
 .post-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
-.post-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; display: block; }
+.post-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; display: block; }
 .post-card .body { padding: 18px 20px 22px; }
 .post-card h2 { font-size: 1.12rem; line-height: 1.35; letter-spacing: -.2px; margin: 6px 0 8px; }
 .post-card p { font-size: .9rem; color: var(--muted); line-height: 1.55; }
