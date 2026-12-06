@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handahana: Horoscope App | හඳහන - Sinhala Horoscope, Porondam &amp; Nekath</title>
+  <meta name="description" content="Handahana (හඳහන) is a Sri Lankan horoscope app in Sinhala, English and Tamil: full horoscope, daily lagna palapala, marriage porondam, event timing, auspicious nekath, baby name letters, Poya days and PDF reports.">
+  <link rel="canonical" href="https://rdprojects.store/handahana/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Handahana: Horoscope App | හඳහන">
+  <meta property="og:description" content="ඔබේ ලග්නය, රාශිය, නැකත, දශාව හා ජීවිත පලාපල - සියල්ල එකම තැනින්. Your horoscope, in your hand.">
+  <meta property="og:url" content="https://rdprojects.store/handahana/">
+  <meta property="og:image" content="https://rdprojects.store/handahana/icon.png">
+  <meta name="theme-color" content="#0b0b2e">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&family=Noto+Sans+Tamil:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Handahana: Horoscope App","alternateName":"හඳහන","operatingSystem":"Android","applicationCategory":"LifestyleApplication","inLanguage":["si","en","ta"],"description":"Sri Lankan astrology app: complete horoscope, daily, monthly and yearly readings, marriage porondam, life event timing, auspicious nekath, baby name letters, remedies plan, PDF reports, and the Poya and Sinhala New Year calendar.","url":"https://rdprojects.store/handahana/","installUrl":"https://play.google.com/store/apps/details?id=com.rdprojects.handahana","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"RD Projects","url":"https://rdprojects.store/"}}</script>
+  <style>
+    :root {
+      --bg: #08081f; --bg2: #11113a; --ink: #f6f1ff; --muted: #b9b3d6; --soft: #7d77a3;
+      --gold: #ffc23d; --gold2: #ff9b1f; --line: rgba(255,255,255,.1);
+      --glass: rgba(255,255,255,.06); --glass2: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    .hero > div { min-width: 0; }
+    .visual { overflow: visible; max-width: 100%; }
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans Sinhala", system-ui, sans-serif;
+      background: radial-gradient(1000px 700px at 85% -10%, #2a1d6e 0, transparent 60%),
+                  radial-gradient(800px 600px at -10% 40%, #1b1450 0, transparent 60%),
+                  linear-gradient(180deg, var(--bg), #0b0b2e 60%, var(--bg));
+      color: var(--ink); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+    .si { font-family: "Noto Sans Sinhala", "Plus Jakarta Sans", sans-serif; }
+    .ta { font-family: "Noto Sans Tamil", sans-serif; }
+    #stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+    .star { position: absolute; border-radius: 50%; background: #fff; animation: tw 4s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+    .wrap { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    a { color: var(--gold); }
+
+    /* header */
+    .top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; }
+    .brand img { width: 38px; height: 38px; border-radius: 11px; }
+    .brand small { display: block; font-weight: 500; color: var(--muted); font-size: .75rem; }
+    .by { color: var(--muted); text-decoration: none; font-size: .85rem; font-weight: 600; white-space: nowrap; }
+    .by:hover { color: var(--gold); }
+
+    /* hero */
+    .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 34px 0 70px; }
+    .langs { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+    .lang { font-size: .8rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: var(--glass2); border: 1px solid var(--line); }
+    h1 { font-size: clamp(3.2rem, 8vw, 5.2rem); line-height: 1.1; font-weight: 800; margin: 18px 0 4px;
+      background: linear-gradient(100deg, #ffe08a, var(--gold) 40%, var(--gold2) 70%, #ffe08a); background-size: 200% auto;
+      -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s linear infinite; }
+    @keyframes shine { to { background-position: 200% center; } }
+    .tagline-en { font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+    .lead { font-size: 1.12rem; color: var(--muted); margin: 14px 0 8px; max-width: 520px; }
+    .lead-en { color: var(--soft); font-size: .98rem; max-width: 520px; }
+    .cta { display: flex; align-items: center; gap: 16px; margin-top: 26px; flex-wrap: wrap; }
+    .badge img { height: 58px; display: block; border-radius: 10px; box-shadow: 0 12px 30px rgba(0,0,0,.4); transition: transform .25s; }
+    .badge:hover img { transform: translateY(-3px); }
+    .free { font-size: .85rem; color: var(--muted); }
+    .free b { color: var(--gold); }
+
+    .visual { position: relative; display: flex; justify-content: center; }
+    .glow { position: absolute; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(255,170,40,.35), transparent 65%); top: 10%; filter: blur(10px); }
+    .wheel { position: absolute; width: 430px; height: 430px; border-radius: 50%; border: 1px dashed rgba(255,194,61,.35); top: 4%; animation: spin 60s linear infinite; }
+    .wheel::after { content: ""; position: absolute; inset: 40px; border-radius: 50%; border: 1px solid rgba(255,194,61,.18); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .phone { position: relative; width: 270px; border-radius: 40px; background: #050512; padding: 9px; box-shadow: 0 40px 90px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.08); animation: float 7s ease-in-out infinite; z-index: 2; }
+    @keyframes float { 0%,100% { transform: translateY(0) rotate(2deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+    .screen { position: relative; border-radius: 32px; overflow: hidden; aspect-ratio: 540 / 1150; background: #0b0b2e; }
+    .screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s ease; }
+    .screen img.on { opacity: 1; }
+    .hicon { position: absolute; z-index: 3; width: 92px; height: 92px; border-radius: 24px; left: 4%; top: 6%; box-shadow: 0 16px 40px rgba(0,0,0,.5), 0 0 0 3px rgba(255,194,61,.5); animation: float 6s ease-in-out infinite -2s; }
+    .pchip { position: absolute; z-index: 3; right: 0; bottom: 14%; background: rgba(20,18,55,.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 18px; padding: 10px 14px; animation: float 6.5s ease-in-out infinite -4s; }
+    .pchip b { display: block; font-size: 1.5rem; color: #3ddc84; line-height: 1.1; }
+    .pchip span { font-size: .78rem; color: var(--muted); }
+    .dots { display: flex; gap: 8px; justify-content: center; margin-top: 18px; position: relative; z-index: 2; }
+    .dot { padding: 5px 12px; border-radius: 999px; font-size: .75rem; font-weight: 700; color: var(--muted); background: var(--glass); border: 1px solid var(--line); cursor: pointer; }
+    .dot.on { background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #1a1200; border-color: transparent; }
+
+    /* sections */
+    section.block { margin-top: 90px; }
+    .st { text-align: center; margin-bottom: 34px; }
+    .st .k { display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
+    .st h2 { font-size: clamp(1.7rem, 3.8vw, 2.4rem); line-height: 1.3; margin-top: 6px; }
+    .st p { color: var(--muted); margin-top: 6px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .f { background: var(--glass); border: 1px solid var(--line); border-radius: 22px; padding: 20px 18px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: transform .3s, background .3s, border-color .3s; }
+    .f:hover { transform: translateY(-5px); background: var(--glass2); border-color: rgba(255,194,61,.35); }
+    .f .e { font-size: 1.6rem; width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; background: rgba(255,194,61,.12); margin-bottom: 12px; }
+    .f h3 { font-size: 1.05rem; line-height: 1.4; }
+    .f p { font-size: .85rem; color: var(--muted); line-height: 1.5; margin-top: 4px; }
+
+    /* porondam spotlight */
+    .spot { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; background: linear-gradient(135deg, rgba(255,120,170,.12), rgba(255,194,61,.08)); border: 1px solid var(--line); border-radius: 32px; padding: 36px; }
+    .spot .pics { position: relative; height: 420px; }
+    .spot .couple { position: absolute; left: 0; top: 0; width: 72%; border-radius: 26px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+    .spot .mini { position: absolute; right: 0; bottom: 0; width: 44%; border-radius: 26px; border: 6px solid #050512; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+    .spot h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.3; }
+    .spot h2 em { font-style: normal; color: #ff7fb0; }
+    .ticks { list-style: none; margin-top: 18px; display: grid; gap: 10px; }
+    .ticks li { padding-left: 30px; position: relative; color: var(--muted); }
+    .ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: rgba(61,220,132,.18); color: #3ddc84; font-size: .75rem; font-weight: 800; display: grid; place-items: center; margin-top: 3px; }
+    .ticks b { color: var(--ink); }
+
+    /* gallery */
+    .gal { display: flex; gap: 18px; overflow-x: auto; padding: 6px 4px 18px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+    .gal figure { flex: 0 0 210px; scroll-snap-align: start; }
+    .gal img { width: 100%; border-radius: 26px; border: 6px solid #050512; box-shadow: 0 20px 44px rgba(0,0,0,.45); display: block; }
+    .gal figcaption { text-align: center; margin-top: 10px; font-weight: 700; font-size: .92rem; }
+    .gal figcaption span { display: block; font-weight: 500; font-size: .78rem; color: var(--muted); }
+
+    /* info */
+    .info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .info .f h3 { display: flex; align-items: center; gap: 10px; }
+
+    .final { margin: 90px 0 30px; text-align: center; padding: 50px 24px; border-radius: 32px; background: radial-gradient(600px 300px at 50% 0, rgba(255,194,61,.25), transparent 70%), linear-gradient(135deg, #1d1660, #120f40); border: 1px solid rgba(255,194,61,.25); }
+    .final img.ic { width: 96px; height: 96px; border-radius: 26px; box-shadow: 0 0 0 3px rgba(255,194,61,.5), 0 20px 40px rgba(0,0,0,.5); }
+    .final h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 18px 0 6px; line-height: 1.3; }
+    .final p { color: var(--muted); margin-bottom: 22px; }
+    .final .cta { justify-content: center; }
+    .gbtn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #1a1200; font-weight: 800; padding: 15px 28px; border-radius: 999px; background: linear-gradient(135deg, var(--gold), var(--gold2)); box-shadow: 0 12px 30px rgba(255,155,31,.35); }
+
+    footer { text-align: center; padding: 10px 0 40px; font-size: .82rem; color: var(--soft); }
+    footer a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    footer a:hover { color: var(--gold); }
+    footer .dot2 { margin: 0 8px; }
+    footer .disc { max-width: 620px; margin: 12px auto 0; }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s, transform .7s; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; text-align: center; gap: 50px; padding-top: 16px; }
+      .lead, .lead-en { margin-left: auto; margin-right: auto; }
+      .cta, .langs { justify-content: center; }
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .spot { grid-template-columns: 1fr; padding: 24px; }
+      .spot .pics { height: 360px; max-width: 420px; width: 100%; margin: 0 auto; }
+      .info { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .wrap { padding: 0 16px; }
+      .phone { width: 230px; border-radius: 34px; }
+      .screen { border-radius: 27px; }
+      .wheel { width: 330px; height: 330px; }
+      .glow { width: 300px; height: 300px; }
+      .hicon { width: 70px; height: 70px; border-radius: 18px; left: 0; }
+      .pchip { right: 0; }
+      .wheel { width: 300px; height: 300px; }
+      .f { padding: 16px 14px; }
+      .f h3 { font-size: .95rem; }
+      .spot .pics { height: 300px; }
+      .brand small { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#"><img src="icon-192.png" alt="Handahana app icon"><span><span class="si">හඳහන</span><small>Handahana: Horoscope App</small></span></a>
+      <a class="by" href="/">by RD Projects</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="langs"><span class="lang si">සිංහල</span><span class="lang">English</span><span class="lang ta">தமிழ்</span></div>
+        <h1 class="si">හඳහන</h1>
+        <p class="tagline-en">Your horoscope, in your hand. 🌙</p>
+        <p class="lead si">ඔබේ ලග්නය, රාශිය, නැකත, දශාව හා ජීවිත පලාපල - සියල්ල එකම තැනින්.</p>
+        <p class="lead-en">A Sri Lankan astrology app: your complete horoscope, daily palapala, marriage porondam, auspicious nekath, life event timing and more. Enter your birth date, time and place to begin.</p>
+        <div class="cta">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
+          <span class="free"><b>Free</b> to download · No account needed</span>
+        </div>
+      </div>
+      <div>
+        <div class="visual">
+          <div class="glow"></div><div class="wheel"></div>
+          <img class="hicon" src="icon.png" alt="Handahana zodiac icon">
+          <div class="phone"><div class="screen" id="screen">
+            <img src="img/home-dark.webp" class="on" alt="Handahana home screen in Sinhala, dark theme">
+            <img src="img/home-si.webp" alt="Handahana home screen in Sinhala" loading="lazy">
+            <img src="img/home-en.webp" alt="Handahana home screen in English" loading="lazy">
+            <img src="img/home-ta.webp" alt="Handahana home screen in Tamil" loading="lazy">
+          </div></div>
+          <div class="pchip"><b>26.5 / 36</b><span class="si">පොරොන්දම් ලකුණු</span></div>
+        </div>
+        <div class="dots" id="dots">
+          <span class="dot on si">අඳුරු</span><span class="dot si">සිංහල</span><span class="dot">English</span><span class="dot ta">தமிழ்</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="block">
+      <div class="st reveal"><span class="k">Everything in one app</span><h2 class="si">ඇප් එකේ ඇති සියලු දේ</h2><p>Complete Sri Lankan astrology, calculated on your phone.</p></div>
+      <div class="grid">
+        <div class="f reveal"><div class="e">🪐</div><h3 class="si">කේන්ද්‍රය</h3><p>Lagna, rashi, nakshatra, planets, rashi and navamsha charts, dasha and yogas.</p></div>
+        <div class="f reveal"><div class="e">☀️</div><h3 class="si">දෛනික පලාපල</h3><p>Today's horoscope for all 12 lagnas, with tithi, sunrise and your tara bala.</p></div>
+        <div class="f reveal"><div class="e">💍</div><h3 class="si">විවාහ පොරොන්දම්</h3><p>36-point matching, Rajju, Mahendra, Vedha, Kuja dosha and marriage timing.</p></div>
+        <div class="f reveal"><div class="e">🕉️</div><h3 class="si">සුබ නැකත්</h3><p>Auspicious days and times for weddings, housewarming, business, travel and more.</p></div>
+        <div class="f reveal"><div class="e">⏳</div><h3 class="si">කාල නිර්ණය</h3><p>When marriage, children, career, wealth, a home or travel abroad may come, using KP and Jaimini.</p></div>
+        <div class="f reveal"><div class="e">⏰</div><h3 class="si">රාහු කාලය</h3><p>Daily Rahu kalaya with morning reminders and a home screen widget.</p></div>
+        <div class="f reveal"><div class="e">🌕</div><h3 class="si">පොහොය දින</h3><p>Full Poya calendar with moon phases for the year.</p></div>
+        <div class="f reveal"><div class="e">🎉</div><h3 class="si">අවුරුදු නැකත්</h3><p>Sinhala and Tamil New Year auspicious times.</p></div>
+        <div class="f reveal"><div class="e">📈</div><h3 class="si">වාර්ෂික පලාපල</h3><p>Your year ahead by the transits of Jupiter, Saturn and Rahu, plus monthly good days.</p></div>
+        <div class="f reveal"><div class="e">📄</div><h3 class="si">PDF ජන්ම පත්‍රය</h3><p>PDF reports for horoscopes, porondam, name letters and nekath, easy to share on WhatsApp.</p></div>
+        <div class="f reveal"><div class="e">🔤</div><h3 class="si">නම් අකුරු</h3><p>Suitable baby name letters from the birth chart and pada, and a check for names you like.</p></div>
+        <div class="f reveal"><div class="e">👨‍👩‍👧</div><h3 class="si">පවුලේ හඳහන්</h3><p>Save horoscopes for everyone in your family and switch in one tap.</p></div>
+      </div>
+    </section>
+
+    <!-- PORONDAM SPOTLIGHT -->
+    <section class="block">
+      <div class="spot reveal">
+        <div class="pics">
+          <img class="couple" src="img/couple.webp" alt="Happy Sri Lankan couple" loading="lazy">
+          <img class="mini" src="img/porondam.webp" alt="Handahana marriage porondam result screen" loading="lazy">
+        </div>
+        <div>
+          <span class="k" style="color:#ff7fb0;font-weight:800;letter-spacing:1.5px;font-size:.78rem;text-transform:uppercase">Marriage porondam</span>
+          <h2 class="si">විවාහයට පෙර <em>පොරොන්දම්</em></h2>
+          <p style="color:var(--muted);margin-top:8px">Check compatibility from both horoscopes, with a clear score and every porondam explained one by one.</p>
+          <ul class="ticks">
+            <li><b>36-point ashtakoota</b> matching with an easy result</li>
+            <li><b>Rajju, Mahendra, Vedha</b> and <b>Kuja dosha</b> checks</li>
+            <li><b>7th house and navamsha</b> comparison</li>
+            <li>Suitable <b>marriage time</b> for both</li>
+            <li>Share the result as a <b>PDF report</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="block">
+      <div class="st reveal"><span class="k">Inside the app</span><h2>Clear, beautiful and easy to read</h2><p>Swipe to see more screens.</p></div>
+      <div class="gal reveal">
+        <figure><img src="img/chart.webp" alt="Rashi chart and yogas" loading="lazy"><figcaption class="si">කේන්ද්‍රය<span>Chart &amp; yogas</span></figcaption></figure>
+        <figure><img src="img/lagna.webp" alt="Today's lagna palapala and panchanga" loading="lazy"><figcaption class="si">අද දවසේ ලග්න පලාපල<span>Today &amp; Rahu kalaya</span></figcaption></figure>
+        <figure><img src="img/timing.webp" alt="Event timing for marriage and more" loading="lazy"><figcaption class="si">කාල නිර්ණය<span>Event timing</span></figcaption></figure>
+        <figure><img src="img/nekath.webp" alt="Find auspicious days" loading="lazy"><figcaption class="si">සුබ නැකත් සොයන්න<span>Auspicious days</span></figcaption></figure>
+        <figure><img src="img/year.webp" alt="Year ahead horoscope" loading="lazy"><figcaption class="si">මේ වසර ඔබට<span>Year ahead</span></figcaption></figure>
+        <figure><img src="img/poya.webp" alt="Poya days calendar" loading="lazy"><figcaption class="si">පොහොය හා අවුරුදු නැකත්<span>Poya &amp; New Year</span></figcaption></figure>
+        <figure><img src="img/dasha.webp" alt="Dasha periods" loading="lazy"><figcaption class="si">දශාව<span>Dasha periods</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- INFO -->
+    <section class="block">
+      <div class="info">
+        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🔒</span>Private by design</h3><p>No account needed. Calculations run on your phone and your birth details are not sent to our server.</p></div>
+        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🇱🇰</span>Made for Sri Lanka</h3><p>Sri Lankan methods and Sri Lanka's historical time zone changes are taken into account automatically.</p></div>
+        <div class="f reveal"><h3><span class="e" style="margin:0;width:42px;height:42px;font-size:1.2rem">🪙</span>Free with coins</h3><p>Free to download, with ads. Special sections use coins or a short ad. Earn coins from daily gifts and ads, or buy a pack.</p></div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="final reveal">
+      <img class="ic" src="icon.png" alt="Handahana app icon">
+      <h2 class="si">නොමිලේ ඩවුන්ලෝඩ් කරන්න</h2>
+      <p>Your horoscope, in your hand. Available in Sinhala, English and Tamil.</p>
+      <div class="cta">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 <a href="/">RD Projects</a><span class="dot2">•</span><a href="/handahana-privacy-policy/">Privacy Policy</a>
+      <p class="disc">Astrology readings are a traditional guide, not medical, legal or financial advice. Made with love in Sri Lanka ❤️ 🇱🇰</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // stars
+      var st = document.getElementById('stars'), n = window.innerWidth < 600 ? 50 : 110;
+      for (var i = 0; i < n; i++) {
+        var s = document.createElement('span'), z = Math.random() * 2 + 1;
+        s.className = 'star';
+        s.style.cssText = 'left:' + Math.random() * 100 + '%;top:' + Math.random() * 100 + '%;width:' + z + 'px;height:' + z + 'px;animation-delay:' + (-Math.random() * 4) + 's';
+        st.appendChild(s);
+      }
+      // screen switcher
+      var imgs = [].slice.call(document.querySelectorAll('#screen img')), dots = [].slice.call(document.querySelectorAll('#dots .dot')), i = 0, t;
+      function pick(k) { i = k; imgs.forEach(function (m, j) { m.classList.toggle('on', j === k); }); dots.forEach(function (d, j) { d.classList.toggle('on', j === k); }); }
+      function auto() { t = setInterval(function () { pick((i + 1) % imgs.length); }, 3000); }
+      dots.forEach(function (d, k) { d.addEventListener('click', function () { clearInterval(t); pick(k); auto(); }); });
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) auto();
+      // reveal
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
+        els.forEach(function (e) { io.observe(e); });
+      } else els.forEach(function (e) { e.classList.add('in'); });
+    })();
+  </script>
+</body>
+</html>
