@@ -54,7 +54,7 @@
     .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 34px 0 70px; }
     .langs { display: inline-flex; gap: 8px; flex-wrap: wrap; }
     .lang { font-size: .8rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: var(--glass2); border: 1px solid var(--line); }
-    h1 { font-size: clamp(3.2rem, 8vw, 5.2rem); line-height: 1.1; font-weight: 800; margin: 18px 0 4px;
+    h1 { font-size: clamp(3.2rem, 8vw, 5.2rem); line-height: 1.45; padding: 0 .06em .12em; font-weight: 800; margin: 10px 0 0;
       background: linear-gradient(100deg, #ffe08a, var(--gold) 40%, var(--gold2) 70%, #ffe08a); background-size: 200% auto;
       -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s linear infinite; }
     @keyframes shine { to { background-position: 200% center; } }
@@ -168,7 +168,7 @@
   <div class="wrap">
     <header class="top">
       <a class="brand" href="#"><img src="icon-192.png" alt="Handahana app icon"><span><span class="si">හඳහන</span><small>Handahana: Horoscope App</small></span></a>
-      <a class="by" href="/">by RD Projects</a>
+      <nav style="display:flex;gap:14px;align-items:center"><a class="by" href="/handahana/blog/" style="color:var(--gold)">Blog</a><a class="by" href="/">by RD Projects</a></nav>
     </header>
 
     <!-- HERO -->
@@ -206,7 +206,7 @@
     <section class="block">
       <div class="st reveal"><span class="k">Everything in one app</span><h2 class="si">ඇප් එකේ ඇති සියලු දේ</h2><p>Complete Sri Lankan astrology, calculated on your phone.</p></div>
       <div class="grid">
-        <div class="f reveal"><div class="e">🪐</div><h3 class="si">කේන්ද්‍රය</h3><p>Lagna, rashi, nakshatra, planets, rashi and navamsha charts, dasha and yogas.</p></div>
+        <div class="f reveal"><div class="e">🪐</div><h3 class="si">කේන්දරය</h3><p>Lagna, rashi, nakshatra, planets, rashi and navamsha charts, dasha and yogas.</p></div>
         <div class="f reveal"><div class="e">☀️</div><h3 class="si">දෛනික පලාපල</h3><p>Today's horoscope for all 12 lagnas, with tithi, sunrise and your tara bala.</p></div>
         <div class="f reveal"><div class="e">💍</div><h3 class="si">විවාහ පොරොන්දම්</h3><p>36-point matching, Rajju, Mahendra, Vedha, Kuja dosha and marriage timing.</p></div>
         <div class="f reveal"><div class="e">🕉️</div><h3 class="si">සුබ නැකත්</h3><p>Auspicious days and times for weddings, housewarming, business, travel and more.</p></div>
@@ -247,7 +247,7 @@
     <section class="block">
       <div class="st reveal"><span class="k">Inside the app</span><h2>Clear, beautiful and easy to read</h2><p>Swipe to see more screens.</p></div>
       <div class="gal reveal">
-        <figure><img src="img/chart.webp" alt="Rashi chart and yogas" loading="lazy"><figcaption class="si">කේන්ද්‍රය<span>Chart &amp; yogas</span></figcaption></figure>
+        <figure><img src="img/chart.webp" alt="Rashi chart and yogas" loading="lazy"><figcaption class="si">කේන්දරය<span>Chart &amp; yogas</span></figcaption></figure>
         <figure><img src="img/lagna.webp" alt="Today's lagna palapala and panchanga" loading="lazy"><figcaption class="si">අද දවසේ ලග්න පලාපල<span>Today &amp; Rahu kalaya</span></figcaption></figure>
         <figure><img src="img/timing.webp" alt="Event timing for marriage and more" loading="lazy"><figcaption class="si">කාල නිර්ණය<span>Event timing</span></figcaption></figure>
         <figure><img src="img/nekath.webp" alt="Find auspicious days" loading="lazy"><figcaption class="si">සුබ නැකත් සොයන්න<span>Auspicious days</span></figcaption></figure>
@@ -277,7 +277,7 @@
     </section>
 
     <footer>
-      © 2026 <a href="/">RD Projects</a><span class="dot2">•</span><a href="/handahana-privacy-policy/">Privacy Policy</a>
+      © 2026 <a href="/">RD Projects</a><span class="dot2">•</span><a href="/handahana/blog/">Blog</a><span class="dot2">•</span><a href="/handahana-privacy-policy/">Privacy Policy</a>
       <p class="disc">Astrology readings are a traditional guide, not medical, legal or financial advice. Made with love in Sri Lanka ❤️ 🇱🇰</p>
     </footer>
   </div>
