@@ -360,6 +360,9 @@
         <a class="post reveal" href="/fillora/blog/how-to-write-a-cv/"><img src="/fillora/blog/img/cv.jpg" alt="How to Write a CV That Gets Interviews" loading="lazy"><div><h3>How to Write a CV That Gets Interviews</h3><p>What to include, how long it should be and common mistakes.</p></div></a>
         <a class="post reveal" href="/fillora/blog/how-to-write-a-cover-letter/"><img src="/fillora/blog/img/letter.jpg" alt="How to Write a Cover Letter" loading="lazy"><div><h3>How to Write a Cover Letter</h3><p>A simple four-part structure that works for almost any job.</p></div></a>
         <a class="post reveal" href="/fillora/blog/how-to-make-an-invoice/"><img src="/fillora/blog/img/invoice.jpg" alt="How to Make a Professional Invoice" loading="lazy"><div><h3>How to Make a Professional Invoice</h3><p>Everything an invoice should include to get paid on time.</p></div></a>
+        <a class="post reveal" href="/fillora/blog/business-card-design-tips/"><img src="/fillora/blog/img/cards.jpg" alt="Business Card Design Tips" loading="lazy"><div><h3>Business Card Design Tips</h3><p>What to put on a business card, plus front and back layout ideas.</p></div></a>
+        <a class="post reveal" href="/fillora/blog/european-cv-guide/"><img src="/fillora/blog/img/european.jpg" alt="European CV (Europass Style)" loading="lazy"><div><h3>European CV (Europass Style)</h3><p>When to use one and how A1 to C2 language levels work.</p></div></a>
+        <a class="post reveal" href="/fillora/blog/how-to-write-a-resignation-letter/"><img src="/fillora/blog/img/resignation.jpg" alt="How to Write a Resignation Letter" loading="lazy"><div><h3>How to Write a Resignation Letter</h3><p>A polite, professional letter that helps you leave on good terms.</p></div></a>
       </div>
       <p class="more"><a href="/fillora/blog/">See all articles →</a></p>
     </section>
@@ -391,6 +394,10 @@
       }
       rotator([].slice.call(document.querySelectorAll('#screen img')), [].slice.call(document.querySelectorAll('#sdots span')), 3000);
       rotator([].slice.call(document.querySelectorAll('#tpl img')), [].slice.call(document.querySelectorAll('#tnames button')), 2600);
+      // show 3 random blog posts
+      var ps = [].slice.call(document.querySelectorAll('#posts .post'));
+      for (var a = ps.length - 1; a > 0; a--) { var b = Math.floor(Math.random() * (a + 1)); var tmp = ps[a]; ps[a] = ps[b]; ps[b] = tmp; }
+      ps.forEach(function (el, k) { if (k < 3) el.parentNode.appendChild(el); else el.style.display = 'none'; });
       var els = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
