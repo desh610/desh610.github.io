@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fillora: CV Maker, Cover Letters, Invoices &amp; Business Cards</title>
+  <meta name="description" content="Fillora helps you create professional documents in minutes: CVs and resumes, European CVs, cover letters, invoices, quotations, business letters, business cards and portfolios. Just fill in the blanks and download a PDF.">
+  <link rel="canonical" href="https://rdprojects.store/fillora/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fillora: Create Professional Documents in Minutes">
+  <meta property="og:description" content="CVs, cover letters, invoices, business cards and portfolios. Just fill in the blanks. No design skills needed.">
+  <meta property="og:url" content="https://rdprojects.store/fillora/">
+  <meta property="og:image" content="https://rdprojects.store/fillora/img/fan-all.webp">
+  <meta name="theme-color" content="#5b5cf6">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Fillora","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"Create professional documents in minutes: CVs, European CVs, cover letters, invoices, quotations, business letters, business cards and portfolios.","url":"https://rdprojects.store/fillora/","installUrl":"https://play.google.com/store/apps/details?id=com.rdprojects.fillora","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"RD Projects","url":"https://rdprojects.store/"}}</script>
+  <style>
+    :root {
+      --ink: #1b1d4b; --body: #4a4d72; --muted: #6e7196; --soft: #a3a6c4;
+      --blue: #4d5bf6; --violet: #7b5cf7; --cyan: #24c3e6;
+      --grad: linear-gradient(90deg, var(--cyan), var(--blue) 55%, var(--violet));
+      --btn: linear-gradient(90deg, #4a5cf6, #7b5cf7);
+      --glass: rgba(255,255,255,.62); --glass-line: rgba(255,255,255,.9);
+      --shadow: 0 24px 60px rgba(60,60,160,.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+      background: radial-gradient(900px 600px at 100% 0, #d9e2fd 0, transparent 60%), radial-gradient(800px 600px at 0 30%, #e9e4f8 0, transparent 60%), radial-gradient(900px 700px at 20% 100%, #f6dcef 0, transparent 60%), linear-gradient(180deg, #eeedf8, #ecebf6);
+    }
+    .blob { position: fixed; border-radius: 50%; filter: blur(80px); opacity: .55; pointer-events: none; z-index: 0; animation: drift 18s ease-in-out infinite alternate; }
+    .b1 { width: 420px; height: 420px; background: #bfeaf6; top: 18%; left: -160px; }
+    .b2 { width: 380px; height: 380px; background: #c9c3fb; top: -120px; right: -120px; animation-delay: -6s; }
+    .b3 { width: 420px; height: 420px; background: #f7cdea; bottom: -180px; right: 10%; animation-delay: -12s; }
+    @keyframes drift { to { transform: translate(40px, 50px) scale(1.1); } }
+    .wrap { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    a { color: var(--blue); }
+    .gt { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    /* header */
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 44px; height: 44px; border-radius: 13px; box-shadow: 0 8px 20px rgba(60,60,160,.2); }
+    .brand b { display: block; font-size: 1.25rem; font-weight: 800; line-height: 1.1; }
+    .brand small { color: var(--muted); font-size: .76rem; font-weight: 600; }
+    .nav { display: flex; align-items: center; gap: 16px; }
+    .nav a { color: var(--body); text-decoration: none; font-weight: 700; font-size: .9rem; }
+    .nav a:hover { color: var(--blue); }
+    .nav .blog { color: var(--blue); }
+
+    /* hero */
+    .hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; padding: 30px 0 70px; }
+    .pill { display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px; border-radius: 999px; background: rgba(255,255,255,.75); border: 1px solid var(--glass-line); color: var(--blue); font-weight: 800; font-size: .82rem; letter-spacing: .5px; text-transform: uppercase; box-shadow: 0 6px 18px rgba(60,60,160,.08); }
+    .pill i { width: 9px; height: 9px; border-radius: 50%; background: var(--blue); }
+    h1 { font-size: clamp(2.5rem, 5.8vw, 4.3rem); line-height: 1.04; letter-spacing: -2px; font-weight: 800; margin: 20px 0 16px; }
+    .lead { font-size: 1.15rem; color: var(--body); max-width: 520px; }
+    .cta { display: flex; align-items: center; gap: 18px; margin-top: 28px; flex-wrap: wrap; }
+    .badge img { height: 58px; display: block; border-radius: 10px; box-shadow: 0 12px 28px rgba(20,20,60,.25); transition: transform .25s; }
+    .badge:hover img { transform: translateY(-3px); }
+    .btn { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; font-size: 1.05rem; padding: 16px 30px; border-radius: 999px; background: var(--btn); box-shadow: 0 14px 30px rgba(77,91,246,.35); transition: transform .25s, box-shadow .25s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(77,91,246,.45); }
+    .btn svg { width: 20px; height: 20px; }
+    .stats { display: flex; gap: 28px; margin-top: 30px; flex-wrap: wrap; }
+    .stats b { display: block; font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
+    .stats span { font-size: .8rem; color: var(--muted); font-weight: 600; }
+
+    .visual { position: relative; height: 560px; }
+    .panel { position: absolute; inset: 20px 0 0 30px; border-radius: 40px; background: linear-gradient(150deg, #b6ecf7, #9fb2fb 55%, #e3c5f2); border: 2px solid rgba(255,255,255,.8); box-shadow: var(--shadow); }
+    .phone { position: absolute; right: 30px; top: 0; width: 250px; border-radius: 38px; background: #16172e; padding: 8px; box-shadow: 0 30px 70px rgba(20,20,60,.35); z-index: 3; animation: float 7s ease-in-out infinite; }
+    .screen { position: relative; border-radius: 31px; overflow: hidden; aspect-ratio: 540 / 1146; background: #eef; }
+    .screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s; }
+    .screen img.on { opacity: 1; }
+    .doc { position: absolute; border-radius: 14px; border: 5px solid #fff; box-shadow: 0 20px 44px rgba(20,20,60,.22); background: #fff; }
+    .d1 { width: 190px; left: 10px; top: 80px; transform: rotate(-8deg); animation: float 8s ease-in-out infinite -2s; z-index: 2; }
+    .d2 { width: 170px; left: 120px; top: 300px; transform: rotate(5deg); animation: float 9s ease-in-out infinite -4s; z-index: 4; }
+    .d3 { width: 240px; left: 0; bottom: 20px; border-width: 4px; border-radius: 12px; animation: float 7.5s ease-in-out infinite -1s; z-index: 5; }
+    @keyframes float { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+    .sdots { position: absolute; right: 30px; width: 250px; bottom: -8px; display: flex; justify-content: center; gap: 8px; z-index: 6; }
+    .sdots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(77,91,246,.25); cursor: pointer; transition: width .3s, background .3s; }
+    .sdots span.on { width: 26px; border-radius: 9px; background: var(--blue); }
+
+    /* sections */
+    section.block { margin-top: 100px; }
+    .st { text-align: center; margin-bottom: 36px; }
+    .st .pill { margin-bottom: 14px; }
+    .st h2 { font-size: clamp(1.9rem, 4.2vw, 3rem); line-height: 1.1; letter-spacing: -1.2px; }
+    .st p { color: var(--muted); margin-top: 10px; font-size: 1.05rem; }
+
+    .types { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .type { position: relative; display: block; text-decoration: none; color: var(--ink); background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 24px; padding: 22px 20px; box-shadow: 0 10px 30px rgba(60,60,160,.08); transition: transform .3s, box-shadow .3s; }
+    .type:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+    .type .ic { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; color: #fff; margin-bottom: 14px; box-shadow: 0 10px 22px rgba(60,60,160,.2); }
+    .type .ic svg { width: 26px; height: 26px; }
+    .type h3 { font-size: 1.12rem; }
+    .type .n { display: block; font-weight: 800; font-size: .95rem; margin: 2px 0 6px; }
+    .type p { font-size: .88rem; color: var(--muted); line-height: 1.5; }
+    .type .go { position: absolute; top: 20px; right: 18px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: rgba(77,91,246,.1); color: var(--blue); transition: transform .25s, background .25s; }
+    .type .go svg { width: 16px; height: 16px; }
+    .type:hover .go { transform: translate(2px,-2px); background: rgba(77,91,246,.2); }
+    .g1 { background: linear-gradient(135deg, #4a7bf7, #5a4ef5); } .g2 { background: linear-gradient(135deg, #b45cf0, #ef5ca0); }
+    .g3 { background: linear-gradient(135deg, #22c3a6, #1aa1c9); } .g4 { background: linear-gradient(135deg, #3a3f8f, #5b5fd1); }
+    .g5 { background: linear-gradient(135deg, #5b5cf6, #8a6cf7); } .g6 { background: linear-gradient(135deg, #f2994a, #f2643c); }
+    .g7 { background: linear-gradient(135deg, #ec5d8f, #f08a5d); } .g8 { background: linear-gradient(135deg, #2bb0e6, #3a7bf7); }
+
+    /* steps */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+    .step { background: var(--glass); border: 1px solid var(--glass-line); border-radius: 26px; padding: 26px 24px; box-shadow: 0 10px 30px rgba(60,60,160,.08); }
+    .step .num { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; background: var(--btn); box-shadow: 0 10px 22px rgba(77,91,246,.3); margin-bottom: 14px; }
+    .step h3 { font-size: 1.15rem; margin-bottom: 4px; }
+    .step p { color: var(--muted); font-size: .95rem; }
+
+    /* feature rows */
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .row + .row { margin-top: 90px; }
+    .row.rev .art { order: 2; }
+    .art { position: relative; border-radius: 34px; padding: 22px; background: linear-gradient(150deg, #b6ecf7, #9fb2fb 55%, #e3c5f2); border: 2px solid rgba(255,255,255,.85); box-shadow: var(--shadow); overflow: hidden; }
+    .art img { width: 100%; display: block; border-radius: 18px; }
+    .txt .pill { margin-bottom: 14px; }
+    .txt h2 { font-size: clamp(1.8rem, 3.8vw, 2.7rem); line-height: 1.1; letter-spacing: -1px; }
+    .txt > p { color: var(--muted); margin-top: 10px; font-size: 1.05rem; }
+    .checks { list-style: none; margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+    .checks li { display: flex; gap: 12px; }
+    .ck { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--btn); display: grid; place-items: center; color: #fff; box-shadow: 0 8px 18px rgba(77,91,246,.3); }
+    .ck svg { width: 18px; height: 18px; }
+    .checks b { display: block; font-size: 1rem; }
+    .checks span { font-size: .88rem; color: var(--muted); }
+
+    /* template switcher */
+    .tpl { position: relative; aspect-ratio: 768 / 1086; max-width: 380px; margin: 0 auto; }
+    .tpl img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 16px; opacity: 0; transform: scale(.97); transition: opacity .7s, transform .9s; box-shadow: 0 20px 44px rgba(20,20,60,.25); }
+    .tpl img.on { opacity: 1; transform: none; }
+    .tnames { display: flex; justify-content: center; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
+    .tnames button { font: inherit; font-weight: 700; font-size: .85rem; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--glass-line); background: rgba(255,255,255,.7); color: var(--body); cursor: pointer; }
+    .tnames button.on { background: var(--btn); color: #fff; border-color: transparent; }
+
+    /* info + blog */
+    .info { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .info .c { background: var(--glass); border: 1px solid var(--glass-line); border-radius: 22px; padding: 20px; }
+    .info .ic2 { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: rgba(77,91,246,.1); color: var(--blue); margin-bottom: 12px; }
+    .info .ic2 svg { width: 22px; height: 22px; }
+    .info b { display: block; font-size: 1rem; }
+    .info span { font-size: .88rem; color: var(--muted); }
+    .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .post { display: block; text-decoration: none; color: var(--ink); background: var(--glass); border: 1px solid var(--glass-line); border-radius: 24px; overflow: hidden; box-shadow: 0 10px 30px rgba(60,60,160,.08); transition: transform .3s, box-shadow .3s; }
+    .post:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .post img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .post div { padding: 16px 18px 20px; }
+    .post h3 { font-size: 1.05rem; line-height: 1.35; }
+    .post p { font-size: .88rem; color: var(--muted); margin-top: 6px; }
+    .more { text-align: center; margin-top: 22px; }
+    .more a { font-weight: 800; text-decoration: none; }
+
+    .final { margin: 100px 0 30px; text-align: center; border-radius: 40px; padding: 56px 24px; background: linear-gradient(150deg, #b6ecf7, #9fb2fb 55%, #e3c5f2); border: 2px solid rgba(255,255,255,.85); box-shadow: var(--shadow); }
+    .final img.ic { width: 96px; height: 96px; border-radius: 26px; box-shadow: 0 16px 36px rgba(20,20,60,.25); }
+    .final h2 { font-size: clamp(1.9rem, 4.4vw, 3rem); letter-spacing: -1px; line-height: 1.1; margin: 18px 0 8px; }
+    .final p { color: var(--body); margin-bottom: 26px; font-size: 1.05rem; }
+    .final .cta { justify-content: center; }
+    footer { text-align: center; padding: 10px 0 40px; font-size: .85rem; color: var(--muted); }
+    footer a { color: var(--body); text-decoration: none; font-weight: 700; }
+    footer a:hover { color: var(--blue); }
+    footer .dot { margin: 0 8px; color: var(--soft); }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s, transform .7s; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+
+    @media (max-width: 960px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding-top: 10px; }
+      .lead { margin: 0 auto; }
+      .cta, .stats { justify-content: center; }
+      .visual { max-width: 560px; width: 100%; margin: 0 auto; }
+      .types { grid-template-columns: repeat(2, 1fr); }
+      .row, .row.rev { grid-template-columns: 1fr; gap: 30px; }
+      .row.rev .art { order: 0; }
+      .info { grid-template-columns: 1fr 1fr; }
+      .posts { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+      .steps { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    }
+    @media (max-width: 560px) {
+      .wrap { padding: 0 16px; }
+      .nav .hide { display: none; }
+      .brand small { display: none; }
+      .visual { height: 470px; }
+      .panel { inset: 20px 0 0 0; border-radius: 30px; }
+      .phone { width: 200px; right: 12px; border-radius: 32px; }
+      .screen { border-radius: 26px; }
+      .sdots { width: 200px; right: 12px; }
+      .d1 { width: 140px; left: 8px; top: 60px; }
+      .d2 { width: 120px; left: 70px; top: 250px; }
+      .d3 { width: 190px; left: 6px; bottom: 26px; }
+      .types { grid-template-columns: 1fr; }
+      .checks { grid-template-columns: 1fr; }
+      .info { grid-template-columns: 1fr; }
+      .art { padding: 14px; border-radius: 26px; }
+      .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 320px; margin-left: auto; margin-right: auto; }
+    }
+  </style>
+</head>
+<body>
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#"><img src="icon-192.png" alt="Fillora app icon"><span><b>Fillora</b><small>Create Professional Documents in Minutes</small></span></a>
+      <nav class="nav"><a class="blog" href="/fillora/blog/">Blog</a><a class="hide" href="/">by RD Projects</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill"><i></i>No design skills needed</span>
+        <h1>Professional documents, <span class="gt">ready in minutes</span></h1>
+        <p class="lead">CVs, cover letters, invoices, business cards and portfolios. Every design starts with sample details, so you simply fill in the blanks and download a polished PDF.</p>
+        <div class="cta">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Fillora on Google Play" width="195" height="58"></a>
+        </div>
+        <div class="stats">
+          <div><b>150+</b><span>CV templates</span></div>
+          <div><b>40+</b><span>Cover letters</span></div>
+          <div><b>40+</b><span>Business cards</span></div>
+          <div><b>25+</b><span>Invoices</span></div>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="panel"></div>
+        <img class="doc d1" src="img/cv-serene.webp" alt="Serene CV template">
+        <img class="doc d2" src="img/inv-crimson.webp" alt="Crimson invoice template">
+        <img class="doc d3" src="img/card-meadow.webp" alt="Meadow business card template">
+        <div class="phone"><div class="screen" id="screen">
+          <img class="on" src="img/s-home.webp" alt="Fillora home screen">
+          <img src="img/s-template.webp" alt="Choosing a CV template in Fillora" loading="lazy">
+          <img src="img/s-card.webp" alt="Choosing a business card design in Fillora" loading="lazy">
+          <img src="img/s-invoice.webp" alt="Choosing an invoice in Fillora" loading="lazy">
+          <img src="img/s-letter.webp" alt="Choosing a business letter in Fillora" loading="lazy">
+        </div></div>
+        <div class="sdots" id="sdots"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="pill"><i></i>All in one app</span><h2>What will you <span class="gt">create today?</span></h2><p>Every document you need, with ready-made designs for each one.</p></div>
+      <div class="types">
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><circle cx="10" cy="12" r="2"/><path d="M7 18a3 3 0 0 1 6 0M15 12h2M15 16h2"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>CV / Resume</h3><span class="n gt">150+ templates</span><p>Modern and classic designs, with or without a photo.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>European CV</h3><span class="n gt">Europass-style</span><p>With A1 to C2 language levels for jobs in Europe.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Cover Letter</h3><span class="n gt">40+ templates</span><p>Elegant letters that match your CV, with sample text.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Invoice &amp; Quotation</h3><span class="n gt">25+ templates</span><p>Bill your clients with your currency and tax.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16a3 3 0 0 1 6 0M14 10h5M14 14h3"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Business Card</h3><span class="n gt">40+ templates</span><p>Front and back designs with a QR code.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h3M8 11h8M8 15h8M8 18h5"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Business Letter</h3><span class="n gt">Formal &amp; polished</span><p>Offers, notices, resignations and recommendation letters.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m3 14 5-5 4 4 3-3 6 6M8 22h8M12 18v4"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Portfolio</h3><span class="n gt">Show your work</span><p>A one-page portfolio to show off your best projects.</p></a>
+        <a class="type reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><span class="ic g6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m9 14-2 8 5-3 5 3-2-8"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Proposal &amp; Certificate</h3><span class="n gt">And more</span><p>Business proposals and certificates in the same easy way.</p></a>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="pill"><i></i>How it works</span><h2>Just fill in <span class="gt">the blanks</span></h2><p>Every design starts with sample details, so you simply make them yours.</p></div>
+      <div class="steps">
+        <div class="step reveal"><span class="num">1</span><h3>Pick a design</h3><p>Choose a template and a colour you like. Swipe to see more.</p></div>
+        <div class="step reveal"><span class="num">2</span><h3>Fill in your details</h3><p>A simple guided form, one section at a time, with a live preview.</p></div>
+        <div class="step reveal"><span class="num">3</span><h3>Download &amp; share</h3><p>Save a print-ready PDF and share it by email or messaging apps.</p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="row reveal">
+        <div class="art"><img src="img/fan-cv.webp" alt="Fillora CV templates" loading="lazy"></div>
+        <div class="txt">
+          <span class="pill"><i></i>CV maker</span>
+          <h2>Stand out with a <span class="gt">professional CV</span></h2>
+          <p>Beautiful designs that recruiters love to read.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Modern &amp; classic</b><span>Styles for every career</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>European CV</b><span>Europass-style templates</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Photo or no photo</b><span>Layouts for both</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Sample text included</b><span>See exactly what to write</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row rev reveal">
+        <div class="art">
+          <div class="tpl" id="tpl">
+            <img class="on" src="img/cv-arch.webp" alt="Arch CV template" loading="lazy">
+            <img src="img/cv-serene.webp" alt="Serene CV template" loading="lazy">
+            <img src="img/cv-gilded.webp" alt="Gilded CV template" loading="lazy">
+            <img src="img/cv-classic.webp" alt="Classic CV template" loading="lazy">
+          </div>
+          <div class="tnames" id="tnames"><button class="on" type="button">Arch</button><button type="button">Serene</button><button type="button">Gilded</button><button type="button">Classic</button></div>
+        </div>
+        <div class="txt">
+          <span class="pill"><i></i>One-tap styling</span>
+          <h2>Your style, <span class="gt">one tap</span></h2>
+          <p>Switch designs and colours instantly and see your document update right away.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Change colours</b><span>Pick from a curated palette</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Live preview</b><span>See every change as you go</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Reuse your details</b><span>Fill new documents in a tap</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Print-ready layout</b><span>Sharp, clean and professional</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <div class="art"><img src="img/fan-letters.webp" alt="Fillora cover letter templates" loading="lazy"></div>
+        <div class="txt">
+          <span class="pill"><i></i>Cover letters</span>
+          <h2>Cover letters that <span class="gt">get you noticed</span></h2>
+          <p>Elegant letters that match your CV and impress recruiters.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Matches your CV</b><span>A consistent, polished look</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Sample letter text</b><span>Edit instead of starting blank</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row rev reveal">
+        <div class="art"><img src="img/fan-business.webp" alt="Fillora invoices and business letters" loading="lazy"></div>
+        <div class="txt">
+          <span class="pill"><i></i>Invoices &amp; letters</span>
+          <h2>Business documents <span class="gt">made easy</span></h2>
+          <p>Invoices, quotations and formal letters with a professional finish.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Invoices &amp; quotations</b><span>Look professional, get paid</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Your currency &amp; tax</b><span>Set up for your business</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Business letters</b><span>Offers, notices and more</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Recommendation letters</b><span>Polished and formal</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <div class="art"><img src="img/fan-cards.webp" alt="Fillora business card designs" loading="lazy"></div>
+        <div class="txt">
+          <span class="pill"><i></i>Business cards</span>
+          <h2>Business cards <span class="gt">that impress</span></h2>
+          <p>Make a great first impression with modern card designs.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Front &amp; back</b><span>Both sides designed for you</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Rounded or square</b><span>Choose your corner style</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>QR code</b><span>Link to your site or contact</span></div></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Print-ready</b><span>Sharp at any size</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="info">
+        <div class="c reveal"><span class="ic2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Private by design</b><span>No account or sign-up. Your documents are saved on your phone.</span></div>
+        <div class="c reveal"><span class="ic2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span><b>Save &amp; edit any time</b><span>Pick up where you left off.</span></div>
+        <div class="c reveal"><span class="ic2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span><b>Share in a tap</b><span>PDF, email or messaging apps.</span></div>
+        <div class="c reveal"><span class="ic2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.4-1.3-2-3-2s-3 .8-3 2 1.3 1.8 3 2.2 3 1 3 2.3-1.3 2-3 2-3-.7-3-2"/></svg></span><b>Free to download</b><span>Earn free coins by watching a short ad, or buy a coin pack.</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="pill"><i></i>Fillora Blog</span><h2>Guides to help you <span class="gt">get ahead</span></h2></div>
+      <div class="posts" id="posts">
+        <a class="post reveal" href="/fillora/blog/how-to-write-a-cv/"><img src="/fillora/blog/img/cv.jpg" alt="How to Write a CV That Gets Interviews" loading="lazy"><div><h3>How to Write a CV That Gets Interviews</h3><p>What to include, how long it should be and common mistakes.</p></div></a>
+        <a class="post reveal" href="/fillora/blog/how-to-write-a-cover-letter/"><img src="/fillora/blog/img/letter.jpg" alt="How to Write a Cover Letter" loading="lazy"><div><h3>How to Write a Cover Letter</h3><p>A simple four-part structure that works for almost any job.</p></div></a>
+        <a class="post reveal" href="/fillora/blog/how-to-make-an-invoice/"><img src="/fillora/blog/img/invoice.jpg" alt="How to Make a Professional Invoice" loading="lazy"><div><h3>How to Make a Professional Invoice</h3><p>Everything an invoice should include to get paid on time.</p></div></a>
+      </div>
+      <p class="more"><a href="/fillora/blog/">See all articles →</a></p>
+    </section>
+
+    <section class="final reveal">
+      <img class="ic" src="icon.png" alt="Fillora app icon">
+      <h2>Every document you need, <span class="gt">in one app</span></h2>
+      <p>Create your CV, cover letter, invoice or business card today. Free on Android.</p>
+      <div class="cta">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>Get started</a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Fillora on Google Play" width="195" height="58"></a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/fillora/blog/">Blog</a><span class="dot">•</span><a href="/fillora-legal/privacy-policy.html">Privacy Policy</a><span class="dot">•</span><a href="/fillora-legal/terms.html">Terms</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function rotator(imgs, ctrls, ms) {
+        var i = 0, t;
+        function pick(k) { i = k; imgs.forEach(function (m, j) { m.classList.toggle('on', j === k); }); ctrls.forEach(function (c, j) { c.classList.toggle('on', j === k); }); }
+        function go() { clearInterval(t); if (!still) t = setInterval(function () { pick((i + 1) % imgs.length); }, ms); }
+        ctrls.forEach(function (c, k) { c.addEventListener('click', function () { pick(k); go(); }); });
+        go();
+      }
+      rotator([].slice.call(document.querySelectorAll('#screen img')), [].slice.call(document.querySelectorAll('#sdots span')), 3000);
+      rotator([].slice.call(document.querySelectorAll('#tpl img')), [].slice.call(document.querySelectorAll('#tnames button')), 2600);
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
+        els.forEach(function (e) { io.observe(e); });
+      } else els.forEach(function (e) { e.classList.add('in'); });
+    })();
+  </script>
+</body>
+</html>
