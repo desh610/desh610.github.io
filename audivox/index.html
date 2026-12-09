@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audivox: Music &amp; Video Player | Equalizer, Lyrics &amp; Pop-up Player</title>
+  <meta name="description" content="Audivox brings your music and videos together in one beautiful player: songs, albums and playlists, a powerful video player with subtitles, sound studio with equalizer and bass boost, real-time lyrics and pop-up play. No account, no uploads.">
+  <link rel="canonical" href="https://rdprojects.store/audivox/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Audivox: Music &amp; Video Player">
+  <meta property="og:description" content="Hear it. See it. Live it. Music and movies, one player.">
+  <meta property="og:url" content="https://rdprojects.store/audivox/">
+  <meta property="og:image" content="https://rdprojects.store/audivox/img/hero-phone.webp">
+  <meta name="theme-color" content="#0d0820">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Audivox: Music & Video Player","operatingSystem":"Android","applicationCategory":"MultimediaApplication","description":"Music and video player with playlists, subtitles, sound studio equalizer, bass boost, 3D surround, real-time lyrics, pop-up player and background video.","url":"https://rdprojects.store/audivox/","installUrl":"https://play.google.com/store/apps/details?id=com.rdprojects.audivox","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"RD Projects","url":"https://rdprojects.store/"}}</script>
+  <style>
+    :root { --bg:#0b0720; --ink:#fff; --muted:#b8b0d6; --soft:#7d74a3; --pink:#ff2d87; --orange:#ff9a1f; --violet:#8b3dff; --cyan:#22d3ee;
+      --grad: linear-gradient(90deg, #ff2d87, #ff5a5a 50%, #ffa41f); --line: rgba(255,255,255,.1); --glass: rgba(255,255,255,.05); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; overflow-x:hidden; }
+    body { font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:var(--ink); line-height:1.6; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+      background: radial-gradient(900px 600px at 90% -10%, rgba(139,61,255,.45), transparent 60%), radial-gradient(800px 600px at -10% 35%, rgba(255,45,135,.22), transparent 60%), radial-gradient(900px 600px at 60% 100%, rgba(34,211,238,.14), transparent 60%), var(--bg); }
+    .wrap { position:relative; z-index:1; max-width:1120px; margin:0 auto; padding:0 20px; }
+    .gt { background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .bars { position:fixed; left:0; right:0; bottom:0; height:120px; display:flex; align-items:flex-end; gap:6px; justify-content:center; opacity:.18; pointer-events:none; z-index:0; }
+    .bars i { width:6px; border-radius:3px 3px 0 0; background:linear-gradient(180deg,var(--pink),var(--violet)); animation:eq 1.4s ease-in-out infinite alternate; }
+    @keyframes eq { from { height:12%; } to { height:100%; } }
+    .top { display:flex; align-items:center; justify-content:space-between; padding:18px 0; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font-weight:800; font-size:1.3rem; }
+    .brand img { width:42px; height:42px; border-radius:12px; }
+    .nav a { color:var(--muted); text-decoration:none; font-weight:700; font-size:.9rem; }
+    .nav a:hover { color:#fff; }
+    .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:30px 0 70px; }
+    .kick { display:inline-block; font-size:.8rem; font-weight:800; letter-spacing:.35em; color:var(--muted); text-transform:uppercase; }
+    h1 { font-size:clamp(2.6rem,6.4vw,4.6rem); line-height:1.02; font-weight:800; font-style:italic; letter-spacing:-1.5px; margin:16px 0 14px; }
+    .lead { font-size:1.15rem; color:var(--muted); max-width:520px; }
+    .cta { display:flex; align-items:center; gap:16px; margin-top:28px; flex-wrap:wrap; }
+    .badge img { height:58px; display:block; border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.5); transition:transform .25s; }
+    .badge:hover img { transform:translateY(-3px); }
+    .note { color:var(--muted); font-size:.88rem; }
+    .chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    .chip { display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:999px; background:var(--glass); border:1px solid var(--line); font-weight:700; font-size:.85rem; }
+    .chip svg { width:16px; height:16px; color:var(--pink); }
+    .visual { position:relative; }
+    .visual img { width:100%; height:auto; display:block; border-radius:32px; box-shadow:0 40px 90px rgba(139,61,255,.35), 0 0 0 1px rgba(255,255,255,.08); }
+    .visual::before { content:""; position:absolute; inset:10% 5%; border-radius:50%; background:radial-gradient(circle,rgba(255,45,135,.5),transparent 65%); filter:blur(40px); z-index:-1; animation:pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 50% { transform:scale(1.1); opacity:.7; } }
+    section.block { margin-top:100px; }
+    .st { text-align:center; margin-bottom:36px; }
+    .st h2 { font-size:clamp(1.9rem,4.4vw,3rem); line-height:1.1; font-weight:800; font-style:italic; letter-spacing:-1px; margin-top:8px; }
+    .st p { color:var(--muted); margin-top:8px; font-size:1.05rem; }
+    .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .f { position:relative; display:block; text-decoration:none; color:#fff; background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px 18px; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); transition:transform .3s, border-color .3s, background .3s; }
+    .f:hover { transform:translateY(-6px); border-color:rgba(255,45,135,.45); background:rgba(255,255,255,.08); }
+    .f .ic { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; margin-bottom:14px; box-shadow:0 10px 24px rgba(0,0,0,.35); }
+    .f .ic svg { width:25px; height:25px; }
+    .g1 { background:linear-gradient(135deg,#ff2d87,#ff7a45); } .g2 { background:linear-gradient(135deg,#ff7a45,#ffb21f); }
+    .g3 { background:linear-gradient(135deg,#8b3dff,#3d7bff); } .g4 { background:linear-gradient(135deg,#22d3ee,#3d7bff); }
+    .f .go { position:absolute; top:18px; right:16px; width:28px; height:28px; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.08); color:var(--muted); transition:transform .25s, color .25s; }
+    .f .go svg { width:15px; height:15px; }
+    .f:hover .go { transform:translate(2px,-2px); color:#fff; }
+    .f h3 { font-size:1.05rem; }
+    .f p { font-size:.87rem; color:var(--muted); line-height:1.5; margin-top:4px; }
+    .gal { display:flex; gap:18px; overflow-x:auto; padding:6px 4px 20px; scroll-snap-type:x mandatory; scrollbar-width:thin; }
+    .gal figure { flex:0 0 240px; scroll-snap-align:start; }
+    .gal img { width:100%; height:auto; display:block; border-radius:22px; box-shadow:0 20px 44px rgba(0,0,0,.5); }
+    .pro { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; border-radius:34px; padding:40px; background:linear-gradient(135deg,rgba(255,45,135,.16),rgba(139,61,255,.18)); border:1px solid rgba(255,45,135,.3); }
+    .pro h2 { font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; font-style:italic; line-height:1.1; }
+    .pro > div > p { color:var(--muted); margin-top:10px; }
+    .ticks { list-style:none; display:grid; gap:12px; }
+    .ticks li { display:flex; gap:12px; align-items:center; font-weight:600; }
+    .ck { flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:var(--grad); }
+    .ck svg { width:16px; height:16px; }
+    .small { font-size:.8rem; color:var(--soft); margin-top:14px; }
+    .how { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .how div { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px; }
+    .how b { display:block; font-size:1.05rem; margin:10px 0 4px; }
+    .how span { color:var(--muted); font-size:.92rem; }
+    .how .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--grad); font-weight:800; }
+    .final { margin:100px 0 30px; text-align:center; padding:56px 24px; border-radius:36px; background:radial-gradient(600px 300px at 50% 0,rgba(255,45,135,.3),transparent 70%), linear-gradient(135deg,#1c1040,#120a2c); border:1px solid rgba(255,45,135,.3); }
+    .final img.ic { width:110px; height:110px; border-radius:28px; box-shadow:0 20px 50px rgba(255,45,135,.35); }
+    .final h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; font-style:italic; margin:18px 0 6px; line-height:1.1; }
+    .final p { color:var(--muted); margin-bottom:24px; }
+    .final .cta { justify-content:center; }
+    footer { text-align:center; padding:10px 0 50px; font-size:.85rem; color:var(--soft); }
+    footer a { color:var(--muted); text-decoration:none; font-weight:700; }
+    footer a:hover { color:#fff; }
+    footer .dot { margin:0 8px; }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s, transform .7s; }
+    .reveal.in { opacity:1; transform:none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before { animation:none !important; transition:none !important; } .reveal { opacity:1; transform:none; } }
+    @media (max-width:960px) {
+      .hero { grid-template-columns:1fr; text-align:center; padding-top:10px; }
+      .lead { margin:0 auto; } .cta, .chips { justify-content:center; }
+      .visual { max-width:520px; margin:0 auto; }
+      .grid { grid-template-columns:repeat(2,1fr); }
+      .pro { grid-template-columns:1fr; padding:28px; }
+      .how { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+    }
+    @media (max-width:560px) {
+      .wrap { padding:0 16px; }
+      .grid { grid-template-columns:1fr; }
+      .gal figure { flex-basis:200px; }
+      .pro { padding:22px; border-radius:26px; }
+      .visual img { border-radius:22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bars" id="bars" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#"><img src="icon-192.png" alt="Audivox app icon">Audivox</a>
+      <nav class="nav"><a href="/apps/">Our apps</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="kick">Youth Entertainment Hub</span>
+        <h1>Hear it. See it. <span class="gt">Live it.</span></h1>
+        <p class="lead">Audivox brings your music and videos together in one beautiful, easy-to-use player. Everything plays straight from your phone: no account, no sign-up and no uploads.</p>
+        <div class="cta">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Audivox on Google Play" width="195" height="58"></a>
+          <span class="note">Free with ads · Optional Pro</span>
+        </div>
+        <div class="chips">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Music</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="m22 8-5 4 5 4z"/></svg>Videos</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Equalizer</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg>Lyrics</span>
+        </div>
+      </div>
+      <div class="visual"><img src="img/hero-phone.webp" alt="Audivox now playing screen with waveform and controls" width="900" height="1140"></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Features</span><h2>All your entertainment in <span class="gt">one player</span></h2><p>Music and movies, one player.</p></div>
+      <div class="grid"><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Music, organised</h3><p>Browse by songs, albums, artists and folders, with fast search across everything.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="m22 8-5 4 5 4z"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Powerful video player</h3><p>Swipe for brightness, volume and seeking. Aspect ratio, lock controls and resume where you left off.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Sound studio</h3><p>Multi-band equalizer with presets, bass boost and 3D surround.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Real-time lyrics</h3><p>Sing along with synchronised lyrics for your favourite songs.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13M3 12h9M3 18h7"/><circle cx="18" cy="17" r="3"/><path d="M21 17V7l-3 1"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Playlists & favourites</h3><p>Playlists for every mood, favourites and recently played music.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 10.5a2 2 0 1 0 0 3M17 10.5a2 2 0 1 0 0 3"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Subtitles</h3><p>Built-in subtitles, or load your own .srt, .vtt and .ass files.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="11" width="8" height="7" rx="1"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Pop-up & background play</h3><p>Keep watching in a pop-up player, or listen to any video with the screen off.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Sleep timer</h3><p>Stops the music when you drift off. Shuffle, repeat, queue and playback speed too.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.5-2 3.5-4 3.5h-2a2 2 0 0 0-1.5 3.3A1.8 1.8 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Themes, light & dark</h3><p>Colour themes including dark noir styles, with light and dark mode.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>6 languages</h3><p>English, Spanish, French, German, Hindi and Arabic.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Lock screen controls</h3><p>Control playback from the lock screen and notifications while you use other apps.</p></a><a class="f reveal" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Privacy first</h3><p>No account, no sign-up, no uploads. Your media never leaves your phone.</p></a></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Inside the app</span><h2>Made to <span class="gt">look &amp; sound</span> great</h2><p>Swipe to see more.</p></div>
+      <div class="gal reveal"><figure><img src="img/hero.webp" alt="Audivox: Hear it. See it. Live it." loading="lazy" width="470" height="835"></figure><figure><img src="img/one-player.webp" alt="Audivox: All your entertainment in one player" loading="lazy" width="470" height="835"></figure><figure><img src="img/video.webp" alt="Audivox: Watch videos & movies" loading="lazy" width="470" height="835"></figure><figure><img src="img/sound.webp" alt="Audivox: Powerful sound studio" loading="lazy" width="470" height="835"></figure><figure><img src="img/lyrics.webp" alt="Audivox: Real-time lyrics" loading="lazy" width="470" height="835"></figure><figure><img src="img/languages.webp" alt="Audivox: Lyrics in your language" loading="lazy" width="470" height="835"></figure><figure><img src="img/all-in-one.webp" alt="Audivox: All-in-one entertainment player" loading="lazy" width="470" height="835"></figure></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">How it works</span><h2>Just <span class="gt">press play</span></h2></div>
+      <div class="how">
+        <div class="reveal"><span class="n">1</span><b>Add your media</b><span>Put songs or videos on your phone, for example in the Music, Download or Movies folders.</span></div>
+        <div class="reveal"><span class="n">2</span><b>Found automatically</b><span>Audivox finds them and organises them for you by songs, albums, artists and folders.</span></div>
+        <div class="reveal"><span class="n">3</span><b>Enjoy</b><span>Play, create playlists, tune the sound and sing along with lyrics.</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="pro reveal">
+        <div>
+          <span class="kick">Optional upgrade</span>
+          <h2>Go further with <span class="gt">Audivox Pro</span></h2>
+          <p>Audivox is free to use with ads. Pro is available monthly, yearly or as a one-time lifetime purchase. You can also watch an optional ad to try Pro features for a limited time.</p>
+          <p class="small">Eligible new subscribers may get a free trial on the yearly plan. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period, and can be managed in Google Play.</p>
+        </div>
+        <ul class="ticks"><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>No ads</li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>Full sound studio: presets, bass boost &amp; 3D surround</li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>Pop-up player and background video</li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>Premium themes</li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>Unlimited playlists</li></ul>
+      </div>
+    </section>
+
+    <section class="final reveal">
+      <img class="ic" src="icon.png" alt="Audivox app icon">
+      <h2>Your music, your videos, <span class="gt">your vibe.</span></h2>
+      <p>Download Audivox free on Android.</p>
+      <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.audivox" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Audivox on Google Play" width="195" height="58"></a></div>
+    </section>
+
+    <footer>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/apps/">Our apps</a><span class="dot">•</span><a href="/audivox-privacy/">Privacy Policy</a><span class="dot">•</span><a href="mailto:rdprojects24@gmail.com">Contact</a>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var b = document.getElementById('bars'), n = window.innerWidth < 600 ? 30 : 70;
+      for (var i = 0; i < n; i++) { var e = document.createElement('i'); e.style.animationDelay = (-Math.random() * 1.4) + 's'; e.style.animationDuration = (0.8 + Math.random()) + 's'; b.appendChild(e); }
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .12 });
+        els.forEach(function (x) { io.observe(x); });
+      } else els.forEach(function (x) { x.classList.add('in'); });
+    })();
+  </script>
+</body>
+</html>
