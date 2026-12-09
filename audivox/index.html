@@ -81,6 +81,15 @@
     .how b { display:block; font-size:1.05rem; margin:10px 0 4px; }
     .how span { color:var(--muted); font-size:.92rem; }
     .how .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--grad); font-weight:800; }
+    .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .post { display:block; text-decoration:none; color:#fff; background:var(--glass); border:1px solid var(--line); border-radius:22px; overflow:hidden; transition:transform .3s, border-color .3s; }
+    .post:hover { transform:translateY(-5px); border-color:rgba(255,45,135,.45); }
+    .post img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+    .post div { padding:16px 18px 20px; }
+    .post h3 { font-size:1.05rem; line-height:1.35; }
+    .post p { font-size:.87rem; color:var(--muted); margin-top:6px; }
+    .more { text-align:center; margin-top:20px; }
+    .more a { color:#ff7ab0; font-weight:800; text-decoration:none; }
     .final { margin:100px 0 30px; text-align:center; padding:56px 24px; border-radius:36px; background:radial-gradient(600px 300px at 50% 0,rgba(255,45,135,.3),transparent 70%), linear-gradient(135deg,#1c1040,#120a2c); border:1px solid rgba(255,45,135,.3); }
     .final img.ic { width:110px; height:110px; border-radius:28px; box-shadow:0 20px 50px rgba(255,45,135,.35); }
     .final h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; font-style:italic; margin:18px 0 6px; line-height:1.1; }
@@ -100,6 +109,7 @@
       .grid { grid-template-columns:repeat(2,1fr); }
       .pro { grid-template-columns:1fr; padding:28px; }
       .how { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+      .posts { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
     }
     @media (max-width:560px) {
       .wrap { padding:0 16px; }
@@ -115,7 +125,7 @@
   <div class="wrap">
     <header class="top">
       <a class="brand" href="#"><img src="icon-192.png" alt="Audivox app icon">Audivox</a>
-      <nav class="nav"><a href="/apps/">Our apps</a></nav>
+      <nav class="nav"><a href="/audivox/blog/" style="color:#ff7ab0">Blog</a>&nbsp;&nbsp;&nbsp;<a href="/apps/">Our apps</a></nav>
     </header>
 
     <section class="hero">
@@ -165,6 +175,12 @@
       </div>
     </section>
 
+    <section class="block">
+      <div class="st reveal"><span class="kick">Audivox Blog</span><h2>Tips for <span class="gt">better sound</span></h2></div>
+      <div class="posts"><a class="post reveal" href="/audivox/blog/best-equalizer-settings/"><img src="/audivox/blog/img/eq.jpg" alt="Best Equalizer Settings for Music" loading="lazy"><div><h3>Best Equalizer Settings for Music</h3><p>What each band does and the best presets for every genre.</p></div></a><a class="post reveal" href="/audivox/blog/how-to-add-subtitles-to-videos-android/"><img src="/audivox/blog/img/subtitles.jpg" alt="How to Add Subtitles to Videos" loading="lazy"><div><h3>How to Add Subtitles to Videos</h3><p>SRT, VTT and ASS explained, and how to load them on your phone.</p></div></a><a class="post reveal" href="/audivox/blog/picture-in-picture-and-background-play/"><img src="/audivox/blog/img/pip.jpg" alt="Picture-in-Picture & Background Play" loading="lazy"><div><h3>Picture-in-Picture & Background Play</h3><p>Keep watching or listening while you use other apps.</p></div></a></div>
+      <p class="more"><a href="/audivox/blog/">See all articles →</a></p>
+    </section>
+
     <section class="final reveal">
       <img class="ic" src="icon.png" alt="Audivox app icon">
       <h2>Your music, your videos, <span class="gt">your vibe.</span></h2>
@@ -173,7 +189,7 @@
     </section>
 
     <footer>
-      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/apps/">Our apps</a><span class="dot">•</span><a href="/audivox-privacy/">Privacy Policy</a><span class="dot">•</span><a href="mailto:rdprojects24@gmail.com">Contact</a>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/apps/">Our apps</a><span class="dot">•</span><a href="/audivox/blog/">Blog</a><span class="dot">•</span><a href="/audivox-privacy/">Privacy Policy</a><span class="dot">•</span><a href="mailto:rdprojects24@gmail.com">Contact</a>
     </footer>
   </div>
   <script>
