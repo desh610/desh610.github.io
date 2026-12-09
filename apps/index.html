@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Apps | RD Projects</title>
+  <meta name="description" content="Android apps by RD Projects: PostBoba social media ads maker, Handahana Sri Lankan horoscope app and Fillora document maker for CVs, invoices and business cards.">
+  <link rel="canonical" href="https://rdprojects.store/apps/">
+  <meta property="og:title" content="Our Apps | RD Projects">
+  <meta property="og:description" content="PostBoba, Handahana and Fillora: simple, useful Android apps by RD Projects.">
+  <meta property="og:url" content="https://rdprojects.store/apps/">
+  <meta property="og:image" content="https://rdprojects.store/postboba/feature.png">
+  <link rel="icon" type="image/webp" href="/assets/img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --p1: #7B2FF7; --p2: #F72585; --p3: #FF7A18; --grad: linear-gradient(135deg, var(--p1) 0%, var(--p2) 55%, var(--p3) 100%);
+      --ink: #161326; --body: #4b475e; --muted: #7a7690; --line: #ececf4; --soft: #f6f4fb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Poppins', system-ui, sans-serif; color: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+      background: radial-gradient(700px 360px at 10% -10%, rgba(123,47,247,.14), transparent 60%), radial-gradient(700px 380px at 100% 0, rgba(255,122,24,.12), transparent 60%), var(--soft); min-height: 100vh; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; color: var(--ink); text-decoration: none; font-size: 1.15rem; }
+    .brand img { width: 40px; height: 40px; border-radius: 50%; }
+    header nav a { color: var(--ink); font-weight: 600; text-decoration: none; font-size: .92rem; }
+    header nav a:hover { color: var(--p2); }
+    .hero { text-align: center; padding: 30px 0 34px; }
+    .eyebrow { font-weight: 700; letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; color: var(--p2); }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; color: var(--ink); line-height: 1.15; margin: 8px 0 10px; }
+    .hero p { max-width: 540px; margin: 0 auto; }
+
+    .list { display: grid; gap: 14px; padding-bottom: 40px; }
+    .app { background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 10px 30px rgba(31,17,64,.06); overflow: hidden; transition: box-shadow .3s, border-color .3s; }
+    .app.open { box-shadow: 0 20px 50px rgba(31,17,64,.12); border-color: rgba(123,47,247,.25); }
+    .head { width: 100%; display: flex; align-items: center; gap: 16px; padding: 18px 20px; background: none; border: 0; font: inherit; text-align: left; cursor: pointer; color: inherit; }
+    .head img { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 8px 20px rgba(31,17,64,.15); }
+    .head .t { flex: 1; min-width: 0; }
+    .head b { display: block; color: var(--ink); font-size: 1.12rem; line-height: 1.3; }
+    .head span { display: block; font-size: .88rem; color: var(--muted); }
+    .chev { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--soft); color: var(--p1); transition: transform .35s, background .3s; }
+    .chev svg { width: 20px; height: 20px; }
+    .app.open .chev { transform: rotate(180deg); background: rgba(123,47,247,.1); }
+    .body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s ease; }
+    .app.open .body { grid-template-rows: 1fr; }
+    .inner { overflow: hidden; }
+    .content { padding: 0 20px 22px 100px; }
+    .content > p { margin-bottom: 12px; }
+    .feats { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; margin-bottom: 18px; }
+    .feats li { position: relative; padding-left: 26px; font-size: .92rem; }
+    .feats li::before { content: ""; position: absolute; left: 0; top: 4px; width: 17px; height: 17px; border-radius: 50%; background: var(--grad); }
+    .feats li::after { content: ""; position: absolute; left: 6px; top: 7px; width: 4px; height: 8px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .actions .badge img { height: 50px; display: block; border-radius: 8px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 20px; border-radius: 999px; font-weight: 700; font-size: .9rem; text-decoration: none; }
+    .btn.primary { background: var(--grad); color: #fff; box-shadow: 0 10px 22px rgba(247,37,133,.28); }
+    .btn.ghost { background: #fff; color: var(--ink); border: 1.5px solid var(--line); }
+    .btn.ghost:hover { border-color: var(--p1); color: var(--p1); }
+    footer { text-align: center; padding: 10px 0 36px; font-size: .85rem; color: var(--muted); }
+    footer a { color: var(--p1); text-decoration: none; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    @media (max-width: 600px) {
+      .wrap { padding: 0 16px; }
+      .head { padding: 16px; gap: 12px; }
+      .head img { width: 54px; height: 54px; border-radius: 14px; }
+      .content { padding: 0 16px 20px; }
+      .feats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="RD Projects logo">RD Projects</a>
+      <nav><a href="/">Home</a></nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">Our Apps</span>
+      <h1>Simple apps, <span class="grad-text">made with care</span></h1>
+      <p>Useful Android apps built by RD Projects. Tap an app to see what it can do.</p>
+    </section>
+
+    <div class="list" id="list">
+      <article class="app">
+        <button class="head" type="button" aria-expanded="false" aria-controls="b1"><img src="/postboba/icon.png" alt="PostBoba app icon"><span class="t"><b>PostBoba: Social Media Ads Maker</b><span>Posts, campaigns and video ads in seconds</span></span><span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="body" id="b1"><div class="inner"><div class="content">
+          <p>Turn one product photo into ads, campaigns and videos. The easy post and ad maker for online sellers, small businesses and creators.</p>
+          <ul class="feats">
+            <li>150,000+ designs, 5,000+ templates</li>
+            <li>Campaign packs: 1 photo, 7 matching ads</li>
+            <li>Video ads with music or your voice</li>
+            <li>Remove background on your phone</li>
+            <li>Brand Kit on every post</li>
+            <li>Sizes for every platform</li>
+          </ul>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener"><img src="/postboba/google-play-badge.png" alt="Get PostBoba on Google Play"></a>
+            <a class="btn ghost" href="/postboba/">Learn more</a>
+            <a class="btn ghost" href="/postboba/blog/">Blog</a>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="app">
+        <button class="head" type="button" aria-expanded="false" aria-controls="b2"><img src="/handahana/icon-192.png" alt="Handahana app icon"><span class="t"><b>Handahana: Horoscope App</b><span>Sri Lankan astrology in Sinhala, English and Tamil</span></span><span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="body" id="b2"><div class="inner"><div class="content">
+          <p>Your horoscope, in your hand. Your lagna, rashi, nakshatra, dasha and life readings, all in one place. No account needed.</p>
+          <ul class="feats">
+            <li>Complete horoscope and birth chart</li>
+            <li>Daily lagna palapala and Rahu kalaya</li>
+            <li>Marriage porondam matching</li>
+            <li>Auspicious nekath for 90 days</li>
+            <li>Event timing and yearly readings</li>
+            <li>Poya days, New Year nekath and PDF reports</li>
+          </ul>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="/postboba/google-play-badge.png" alt="Get Handahana on Google Play"></a>
+            <a class="btn ghost" href="/handahana/">Learn more</a>
+            <a class="btn ghost" href="/handahana/blog/">Blog</a>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="app">
+        <button class="head" type="button" aria-expanded="false" aria-controls="b3"><img src="/fillora/icon-192.png" alt="Fillora app icon"><span class="t"><b>Fillora</b><span>Create professional documents in minutes</span></span><span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="body" id="b3"><div class="inner"><div class="content">
+          <p>CVs, cover letters, invoices, business cards and portfolios. Every design starts with sample details, so you just fill in the blanks.</p>
+          <ul class="feats">
+            <li>150+ CV templates and European CV</li>
+            <li>40+ cover letter designs</li>
+            <li>Invoices and quotations</li>
+            <li>40+ business cards with QR code</li>
+            <li>Business and recommendation letters</li>
+            <li>Download and share as PDF</li>
+          </ul>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><img src="/postboba/google-play-badge.png" alt="Get Fillora on Google Play"></a>
+            <a class="btn ghost" href="/fillora/">Learn more</a>
+            <a class="btn ghost" href="/fillora/blog/">Blog</a>
+          </div>
+        </div></div></div>
+      </article>
+    </div>
+
+    <footer>© 2026 <a href="/">RD Projects</a></footer>
+  </div>
+  <script>
+    (function () {
+      var apps = [].slice.call(document.querySelectorAll('.app'));
+      apps.forEach(function (app) {
+        var btn = app.querySelector('.head');
+        btn.addEventListener('click', function () {
+          var open = !app.classList.contains('open');
+          apps.forEach(function (a) { a.classList.remove('open'); a.querySelector('.head').setAttribute('aria-expanded', 'false'); });
+          if (open) { app.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
