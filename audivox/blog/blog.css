@@ -119,3 +119,7 @@ body { background: radial-gradient(900px 600px at 90% -10%, rgba(139,61,255,.45)
 .tip { background: rgba(255,45,135,.1); border-left-color: #ff2d87; }
 table.t th { color: #ff7ab0; }
 .post-card img { aspect-ratio: 16 / 9; object-position: center; }
+
+article pre { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 14px 16px; overflow-x: auto; margin: 0 0 18px; font-size: .9rem; line-height: 1.6; }
+article code { font-family: ui-monospace, Consolas, monospace; }
+@media (max-width: 600px) { table.t { font-size: .88rem; } table.t th, table.t td { padding: 8px 6px; } }
