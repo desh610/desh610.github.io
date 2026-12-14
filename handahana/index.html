@@ -73,6 +73,13 @@
     .lead-en { color: var(--soft); font-size: .98rem; max-width: 520px; }
     .cta { display: flex; align-items: center; gap: 16px; margin-top: 26px; flex-wrap: wrap; }
     .badge img { height: 58px; display: block; border-radius: 10px; box-shadow: 0 12px 30px rgba(0,0,0,.4); transition: transform .25s; }
+    .dl { display: inline-flex; align-items: center; gap: 10px; height: 58px; padding: 0 30px; border-radius: 999px; font-weight: 800; font-size: 1.12rem; letter-spacing: .2px; text-decoration: none; color: #1d1240; background: linear-gradient(135deg, #ffd25e, #ff9b1f); position: relative; box-shadow: 0 12px 28px rgba(255,180,50,.35); transition: transform .25s; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; white-space: nowrap; }
+    .dl svg { width: 22px; height: 22px; flex: none; }
+    .dl:hover { transform: translateY(-3px); }
+    .dl:active { transform: scale(.97); }
+    .dl::after { content: ""; position: absolute; inset: 0; border-radius: inherit; animation: dlp 2.2s ease-out infinite; pointer-events: none; }
+    @keyframes dlp { 0% { box-shadow: 0 0 0 0 rgba(255,180,50,.55); } 75%, 100% { box-shadow: 0 0 0 16px rgba(255,180,50,0); } }
+    @media (prefers-reduced-motion: reduce) { .dl::after { animation: none; } }
     .badge:hover img { transform: translateY(-3px); }
     .free { font-size: .85rem; color: var(--muted); }
     .free b { color: var(--gold); }
@@ -201,6 +208,7 @@
         <p class="lead-en" data-i="lead2">ශ්‍රී ලාංකිකයින් සඳහා නිර්මාණය කළ ජ්‍යෝතිෂ app එක. ඔබේ උපන් දිනය, වේලාව සහ ස්ථානය ඇතුළත් කර සම්පූර්ණ හඳහන, දෛනික පලාපල, විවාහ පොරොන්දම්, සුබ නැකත් සහ තවත් බොහෝ දේ ලබාගන්න.</p>
         <div class="cta">
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
+          <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
           <span class="free" data-i="free">නොමිලේ ඩවුන්ලෝඩ් කරන්න · Account එකක් අවශ්‍ය නැහැ</span>
         </div>
       </div>
@@ -284,6 +292,7 @@
       <p data-i="fin_p">ඔබේ හඳහන, ඔබේ අතේ. සිංහල, English හා தமிழ் භාෂාවලින්.</p>
       <div class="cta">
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Handahana on Google Play" width="195" height="58"></a>
+          <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.handahana" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
       </div>
     </section>
 

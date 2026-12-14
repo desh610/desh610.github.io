@@ -160,6 +160,17 @@
     .badge { display: inline-block; transition: transform .25s ease, filter .25s ease; }
     .badge img { display: block; height: 56px; width: auto; border-radius: 9px;
       box-shadow: 0 12px 26px rgba(42, 34, 56, .22); }
+    .dl { display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 30px; border-radius: 999px; font-weight: 800; font-size: 1.12rem; letter-spacing: .2px; text-decoration: none; color: #fff; background: linear-gradient(135deg, #7c5cf0, #5038c4); position: relative; box-shadow: 0 12px 28px rgba(124,92,240,.35); transition: transform .25s; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; white-space: nowrap; }
+    .dl svg { width: 22px; height: 22px; flex: none; }
+    .dl:hover { transform: translateY(-3px); }
+    .dl:active { transform: scale(.97); }
+    .dl::after { content: ""; position: absolute; inset: 0; border-radius: inherit; animation: dlp 2.2s ease-out infinite; pointer-events: none; }
+    @keyframes dlp { 0% { box-shadow: 0 0 0 0 rgba(124,92,240,.55); } 75%, 100% { box-shadow: 0 0 0 16px rgba(124,92,240,0); } }
+    @media (prefers-reduced-motion: reduce) { .dl::after { animation: none; } }
+    .final .dl { background: #fff; color: #5038c4; box-shadow: 0 12px 28px rgba(20,10,60,.3); }
+    .final .dl::after { animation-name: dlpw; }
+    @keyframes dlpw { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.6); } 75%, 100% { box-shadow: 0 0 0 16px rgba(255,255,255,0); } }
+    .final .cta { justify-content: center; position: relative; z-index: 1; margin-top: 0; }
     .badge:hover { transform: translateY(-3px); }
     .badge:active { transform: scale(.97); }
 
@@ -381,6 +392,7 @@
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
             <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
           </a>
+          <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
         </div>
         <div class="stats">
           <div><b>150,000+</b><span>Designs</span></div>
@@ -529,9 +541,12 @@
     <section class="final reveal">
       <h2>Your next design is one tap away.</h2>
       <p>Your digital ad maker, social media post maker and video ad maker in one simple app.</p>
+      <div class="cta">
       <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener">
-        <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
-      </a>
+          <img src="google-play-badge.png" alt="Get it on Google Play" width="188" height="56">
+        </a>
+        <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.postboba" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
+      </div>
     </section>
 
     <footer>

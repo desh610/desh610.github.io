@@ -60,6 +60,13 @@
     .lead { font-size: 1.15rem; color: var(--body); max-width: 520px; }
     .cta { display: flex; align-items: center; gap: 18px; margin-top: 28px; flex-wrap: wrap; }
     .badge img { height: 58px; display: block; border-radius: 10px; box-shadow: 0 12px 28px rgba(20,20,60,.25); transition: transform .25s; }
+    .dl { display: inline-flex; align-items: center; gap: 10px; height: 58px; padding: 0 30px; border-radius: 999px; font-weight: 800; font-size: 1.12rem; letter-spacing: .2px; text-decoration: none; color: #fff; background: linear-gradient(90deg, #4a5cf6, #7b5cf7); position: relative; box-shadow: 0 12px 28px rgba(77,91,246,.35); transition: transform .25s; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; white-space: nowrap; }
+    .dl svg { width: 22px; height: 22px; flex: none; }
+    .dl:hover { transform: translateY(-3px); }
+    .dl:active { transform: scale(.97); }
+    .dl::after { content: ""; position: absolute; inset: 0; border-radius: inherit; animation: dlp 2.2s ease-out infinite; pointer-events: none; }
+    @keyframes dlp { 0% { box-shadow: 0 0 0 0 rgba(77,91,246,.55); } 75%, 100% { box-shadow: 0 0 0 16px rgba(77,91,246,0); } }
+    @media (prefers-reduced-motion: reduce) { .dl::after { animation: none; } }
     .badge:hover img { transform: translateY(-3px); }
     .btn { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; font-size: 1.05rem; padding: 16px 30px; border-radius: 999px; background: var(--btn); box-shadow: 0 14px 30px rgba(77,91,246,.35); transition: transform .25s, box-shadow .25s; }
     .btn:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(77,91,246,.45); }
@@ -215,6 +222,7 @@
         <p class="lead">CVs, cover letters, invoices, business cards and portfolios. Every design starts with sample details, so you simply fill in the blanks and download a polished PDF.</p>
         <div class="cta">
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Fillora on Google Play" width="195" height="58"></a>
+          <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
         </div>
         <div class="stats">
           <div><b>150+</b><span>CV templates</span></div>
@@ -372,8 +380,8 @@
       <h2>Every document you need, <span class="gt">in one app</span></h2>
       <p>Create your CV, cover letter, invoice or business card today. Free on Android.</p>
       <div class="cta">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>Get started</a>
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><img src="google-play-badge.png" alt="Get Fillora on Google Play" width="195" height="58"></a>
+          <a class="dl" href="https://play.google.com/store/apps/details?id=com.rdprojects.fillora" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10l5.5 5.5 5.5-5.5M5 20.5h14"/></svg>Download Now</a>
       </div>
     </section>
 
