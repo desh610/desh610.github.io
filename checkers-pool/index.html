@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkers Pool: Draughts Game | Classic Checkers on 8×8, 10×10 &amp; 12×12</title>
+  <meta name="description" content="Checkers Pool is the classic checkers (draughts) board game for Android: forced captures, multi-jumps and kings, six clans on 8×8, 10×10 and 12×12 boards, Hint and Undo, 3D disc skins and daily missions. Free to play.">
+  <link rel="canonical" href="https://rdprojects.store/checkers-pool/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Checkers Pool: Draughts Game">
+  <meta property="og:description" content="Jump, capture and crown your kings in the classic checkers board game.">
+  <meta property="og:url" content="https://rdprojects.store/checkers-pool/">
+  <meta property="og:image" content="https://rdprojects.store/checkers-pool/img/forced.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#080b22">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Checkers Pool: Draughts Game", "operatingSystem": "Android", "applicationCategory": "GameApplication", "description": "Checkers Pool is the classic checkers (draughts) board game for Android: forced captures, multi-jumps and kings, six clans on 8×8, 10×10 and 12×12 boards, Hint and Undo, 3D disc skins and daily missions. Free to play.", "url": "https://rdprojects.store/checkers-pool/", "installUrl": "https://play.google.com/store/apps/details?id=com.rdprojects.checkerspool", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "RD Projects", "url": "https://rdprojects.store/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my opponents real people?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your opponents are computer players at six skill levels, from Rookie to Immortal."}}, {"@type": "Question", "name": "Do I need the internet to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An internet connection is required to play Checkers Pool."}}, {"@type": "Question", "name": "Which rules does Checkers Pool use?", "acceptedAnswer": {"@type": "Answer", "text": "Standard American checkers rules: men move and capture forward, captures are forced, multi-jumps continue in one turn and kings move one square in any diagonal direction. The 10×10 and 12×12 boards use the same rules with more discs."}}, {"@type": "Question", "name": "Is Checkers Pool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Checkers Pool is free to download and play on Android."}}, {"@type": "Question", "name": "Can I get help during a match?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hint shows the strongest move, and on the Rookie and Novice clans you can Undo your last move."}}]}</script>
+  <style>
+    :root { --bg:#080b22; --ink:#fff; --muted:#aeb3dc; --soft:#7479a6; --a1:#ff4d6d; --a2:#ff8a3d; --a3:#ffc23d;
+      --grad: linear-gradient(90deg, #ff4d6d, #ff8a3d 55%, #ffc23d); --line: rgba(255,255,255,.1); --glass: rgba(255,255,255,.05); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; overflow-x:hidden; }
+    body { font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:var(--ink); line-height:1.6; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+      background: radial-gradient(900px 600px at 90% -10%, rgba(255,77,109,.32), transparent 60%), radial-gradient(800px 600px at -10% 35%, rgba(61,123,255,.2), transparent 60%), radial-gradient(900px 600px at 60% 100%, rgba(255,194,61,.1), transparent 60%), var(--bg); }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+    .gt { background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .top { display:flex; align-items:center; justify-content:space-between; padding:18px 0; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font-weight:800; font-size:1.3rem; }
+    .brand img { width:42px; height:42px; border-radius:12px; }
+    .nav { display:flex; gap:22px; }
+    .nav a { color:var(--muted); text-decoration:none; font-weight:700; font-size:.9rem; }
+    .nav a:hover, .nav a.hl { color:var(--a2); }
+    .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:30px 0 60px; }
+    .kick { display:inline-block; font-size:.8rem; font-weight:800; letter-spacing:.35em; color:var(--muted); text-transform:uppercase; }
+    h1 { font-size:clamp(2.5rem,6vw,4.3rem); line-height:1.04; font-weight:800; font-style:italic; letter-spacing:-1.5px; margin:16px 0 14px; }
+    .lead { font-size:1.12rem; color:var(--muted); max-width:530px; }
+    .cta { display:flex; align-items:center; gap:16px; margin-top:28px; flex-wrap:wrap; }
+    .badge img { height:58px; width:auto; display:block; border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.5); transition:transform .25s; }
+    .badge:hover img { transform:translateY(-3px); }
+    .note { color:var(--muted); font-size:.88rem; }
+    .chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    .chip { display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:999px; background:var(--glass); border:1px solid var(--line); font-weight:700; font-size:.85rem; }
+    .chip svg { width:16px; height:16px; color:var(--a2); }
+    .visual { position:relative; display:flex; justify-content:center; padding:10px 0 30px; }
+    .visual::before { content:""; position:absolute; inset:10% 8%; border-radius:50%; background:radial-gradient(circle,rgba(255,77,109,.45),transparent 65%); filter:blur(40px); z-index:0; }
+    .phone { position:relative; z-index:1; width:min(290px,70vw); padding:10px; border-radius:42px; background:#0b0b10; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.12); transform:rotate(-3deg); }
+    .phone img { width:100%; height:auto; display:block; border-radius:33px; }
+    .board-card { position:absolute; z-index:2; right:2%; bottom:4%; width:min(230px,48vw); padding:7px; border-radius:22px; background:rgba(255,255,255,.08); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.18); box-shadow:0 30px 60px rgba(0,0,0,.5); transform:rotate(5deg); }
+    .board-card img { width:100%; height:auto; display:block; border-radius:16px; }
+    .visual.wide { display:block; }
+    .visual.wide > img { position:relative; z-index:1; width:100%; height:auto; display:block; border-radius:28px; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.1); }
+    .visual.wide .inset { position:absolute; z-index:2; left:-6%; bottom:-4%; width:62%; padding:6px; border-radius:18px; background:rgba(255,255,255,.08); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.18); box-shadow:0 30px 60px rgba(0,0,0,.55); transform:rotate(-3deg); }
+    .visual.wide .inset img { width:100%; height:auto; display:block; border-radius:13px; }
+    section.block { margin-top:96px; }
+    .st { text-align:center; margin-bottom:36px; }
+    .st h2 { font-size:clamp(1.9rem,4.4vw,3rem); line-height:1.1; font-weight:800; font-style:italic; letter-spacing:-1px; margin-top:8px; }
+    .st p { color:var(--muted); margin-top:8px; font-size:1.05rem; }
+    .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .f { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px 18px; transition:transform .3s, border-color .3s, background .3s; }
+    .f:hover { transform:translateY(-6px); border-color:rgba(255,77,109,.45); background:rgba(255,255,255,.08); }
+    .f .ic { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; margin-bottom:14px; box-shadow:0 10px 24px rgba(0,0,0,.35); }
+    .f .ic svg { width:25px; height:25px; }
+    .g1 { background:linear-gradient(135deg,#ff4d6d,#ff8a3d); } .g2 { background:linear-gradient(135deg,#ff8a3d,#ffc23d); }
+    .g3 { background:linear-gradient(135deg,#ffc23d,#ff4d6d); } .g4 { background:linear-gradient(135deg,rgba(255,255,255,.25),rgba(255,255,255,.08)); }
+    .f h3 { font-size:1.05rem; }
+    .f p { font-size:.87rem; color:var(--muted); line-height:1.5; margin-top:4px; }
+    .gal { display:flex; gap:18px; overflow-x:auto; padding:6px 4px 20px; scroll-snap-type:x mandatory; scrollbar-width:thin; }
+    .gal figure { flex:0 0 260px; scroll-snap-align:start; }
+    .gal img { width:100%; height:auto; display:block; border-radius:20px; box-shadow:0 20px 44px rgba(0,0,0,.5); }
+    .gal figcaption { font-size:.82rem; color:var(--muted); margin-top:10px; text-align:center; }
+    .clans { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .clan { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:20px; }
+    .clan .lvl { display:inline-block; font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--a2); background:rgba(255,77,109,.12); padding:3px 10px; border-radius:999px; }
+    .clan b { display:block; font-size:1.12rem; margin:10px 0 2px; }
+    .clan > span:not(.lvl) { color:var(--muted); font-size:.9rem; }
+    .clan .bar { display:block; height:6px; border-radius:3px; background:rgba(255,255,255,.08); margin-top:14px; overflow:hidden; }
+    .clan .bar i { display:block; height:100%; background:var(--grad); border-radius:3px; }
+    .how { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .how div { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px; }
+    .how b { display:block; font-size:1.05rem; margin:10px 0 4px; }
+    .how span { color:var(--muted); font-size:.92rem; }
+    .how .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--grad); font-weight:800; color:#fff; }
+    .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .post { display:block; text-decoration:none; color:#fff; background:var(--glass); border:1px solid var(--line); border-radius:22px; overflow:hidden; transition:transform .3s, border-color .3s; }
+    .post:hover { transform:translateY(-5px); border-color:rgba(255,77,109,.45); }
+    .post img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+    .post div { padding:16px 18px 20px; }
+    .post h3 { font-size:1.05rem; line-height:1.35; }
+    .post p { font-size:.87rem; color:var(--muted); margin-top:6px; }
+    .more { text-align:center; margin-top:20px; }
+    .more a { color:var(--a2); font-weight:800; text-decoration:none; }
+    .faq { max-width:760px; margin:0 auto; display:grid; gap:10px; }
+    .faq details { background:var(--glass); border:1px solid var(--line); border-radius:16px; padding:16px 20px; }
+    .faq summary { font-weight:700; cursor:pointer; }
+    .faq details p { color:var(--muted); margin-top:8px; }
+    .final { margin:96px 0 30px; text-align:center; padding:56px 24px; border-radius:36px; background:radial-gradient(600px 300px at 50% 0,rgba(255,77,109,.3),transparent 70%), linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); border:1px solid rgba(255,77,109,.3); }
+    .final img.ic { width:110px; height:110px; border-radius:28px; box-shadow:0 20px 50px rgba(255,77,109,.35); }
+    .final h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; font-style:italic; margin:18px 0 6px; line-height:1.1; }
+    .final p { color:var(--muted); margin-bottom:24px; }
+    .final .cta { justify-content:center; }
+    footer { text-align:center; padding:10px 0 50px; font-size:.85rem; color:var(--soft); }
+    footer a { color:var(--muted); text-decoration:none; font-weight:700; }
+    footer a:hover { color:#fff; }
+    footer .dot { margin:0 8px; }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s, transform .7s; }
+    .reveal.in { opacity:1; transform:none; }
+    @media (prefers-reduced-motion: reduce) { * { transition:none !important; } .reveal { opacity:1; transform:none; } }
+    @media (max-width:960px) {
+      .hero { grid-template-columns:1fr; text-align:center; padding-top:10px; }
+      .lead { margin:0 auto; } .cta, .chips { justify-content:center; }
+      .visual { max-width:520px; margin:0 auto; }
+      .grid { grid-template-columns:repeat(2,1fr); }
+      .clans { grid-template-columns:repeat(2,1fr); }
+      .how, .posts { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+    }
+    @media (max-width:560px) {
+      .wrap { padding:0 16px; }
+      .grid, .clans { grid-template-columns:1fr; }
+      .gal figure { flex-basis:260px; max-width:82vw; }
+      .board-card { right:0; }
+      .visual.wide .inset { left:-2%; }
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/checkers-pool/"><img src="icon-192.png" alt="Checkers Pool app icon">Checkers Pool</a>
+      <nav class="nav"><a href="/checkers-pool/blog/" class="hl">Blog</a><a href="/apps/">Our apps</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="kick">Classic board game</span>
+        <h1>Jump. Capture. <span class="gt">Crown your kings.</span></h1>
+        <p class="lead">Checkers Pool is the classic checkers board game, also called draughts, rebuilt to be clean, fast and fun. It's easy to learn and hard to master, with six clans and three board sizes.</p>
+        <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.checkerspool" target="_blank" rel="noopener"><img src="/checkers-pool/google-play-badge.png" alt="Get Checkers Pool on Google Play" width="195" height="58"></a><span class="note">Free on Android</span></div>
+        <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>8×8 to 12×12</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>Kings</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>Hint &amp; Undo</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 2h4l2 5 2-5h4l-2.5 8"/></svg>75 medals</span></div>
+      </div>
+      <div class="visual"><div class="phone"><img src="img/onboarding.webp" alt="Checkers Pool welcome screen" width="900" height="2000"></div><div class="board-card"><img src="img/moves.webp" alt="Legal moves highlighted after selecting a disc" width="900" height="900"></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Features</span><h2>Classic checkers, <span class="gt">beautifully made</span></h2><p>Real rules, smart opponents and a 3D board.</p></div>
+      <div class="grid"><div class="f reveal"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><h3>Real checkers rules</h3><p>Diagonal moves, forced captures, double and triple jumps, and kings that move both ways.</p></div><div class="f reveal"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></span><h3>Six clans</h3><p>From a relaxed Rookie to the ruthless Immortal, each a step harder than the last.</p></div><div class="f reveal"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Three board sizes</h3><p>Classic 8×8, a 10×10 board with 20 discs each and a giant 12×12 with 30.</p></div><div class="f reveal"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span><h3>Hint and Undo</h3><p>Hint shows your best move. Undo takes back a mistake on the easier clans.</p></div><div class="f reveal"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></span><h3>Draws and timed turns</h3><p>Draws by repetition, Offer draw, Resign, and a move timer on stronger clans.</p></div><div class="f reveal"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.5-2 3.5-4 3.5h-2a2 2 0 0 0-1.5 3.3A1.8 1.8 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/></svg></span><h3>3D discs and boards</h3><p>Classic, Marble, Ruby &amp; Jade, Royal Metal, Crystal and Neon discs on 5 board themes.</p></div><div class="f reveal"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><h3>Replay and history</h3><p>A slow-motion replay of the last move and your Recent Matches.</p></div><div class="f reveal"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>6 languages</h3><p>English, Spanish, French, German, Hindi and Arabic, with right-to-left layout.</p></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Inside the game</span><h2>Made for <span class="gt">thinking players</span></h2><p>Real screenshots from the game. Swipe to see more.</p></div>
+      <div class="gal reveal"><figure><img src="img/board-start.webp" alt="The 8×8 checkers board at the start of a game" loading="lazy"><figcaption>The 8×8 checkers board at the start of a game</figcaption></figure><figure><img src="img/moves.webp" alt="Legal moves highlighted after selecting a disc" loading="lazy"><figcaption>Legal moves highlighted after selecting a disc</figcaption></figure><figure><img src="img/forced.webp" alt="A forced capture highlighted on the board" loading="lazy"><figcaption>A forced capture highlighted on the board</figcaption></figure><figure><img src="img/capture.webp" alt="A disc being captured" loading="lazy"><figcaption>A disc being captured</figcaption></figure><figure><img src="img/midgame.webp" alt="A checkers game in the middle game" loading="lazy"><figcaption>A checkers game in the middle game</figcaption></figure><figure><img src="img/board-12x12.webp" alt="The 12×12 board with 30 discs a side on the Ebony theme" loading="lazy"><figcaption>The 12×12 board with 30 discs a side on the Ebony theme</figcaption></figure></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Six clans</span><h2>Three boards, <span class="gt">six challenges</span></h2></div>
+      <div class="clans"><div class="clan reveal"><span class="lvl">8×8</span><b>Rookie Clan</b><span>Great for learning. Undo is available.</span><i class="bar"><i style="width:17%"></i></i></div><div class="clan reveal"><span class="lvl">8×8</span><b>Novice Clan</b><span>A gentle step up. Undo is available.</span><i class="bar"><i style="width:33%"></i></i></div><div class="clan reveal"><span class="lvl">8×8</span><b>Tactician Clan</b><span>Plans a few moves ahead and punishes mistakes.</span><i class="bar"><i style="width:50%"></i></i></div><div class="clan reveal"><span class="lvl">8×8</span><b>Grandmaster Clan</b><span>Near-perfect play on the classic board.</span><i class="bar"><i style="width:67%"></i></i></div><div class="clan reveal"><span class="lvl">10×10</span><b>Warlord Clan</b><span>20 discs a side and far more room for traps.</span><i class="bar"><i style="width:83%"></i></i></div><div class="clan reveal"><span class="lvl">12×12</span><b>Immortal Clan</b><span>30 discs a side. The final test.</span><i class="bar"><i style="width:100%"></i></i></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">How it works</span><h2>Ready in <span class="gt">three steps</span></h2></div>
+      <div class="how"><div class="reveal"><span class="n">1</span><b>Pick a clan</b><span>Choose your opponent's strength and board size, from Rookie to Immortal.</span></div><div class="reveal"><span class="n">2</span><b>Plan your jumps</b><span>Tap a disc to see its legal moves. Captures are forced, so plan ahead.</span></div><div class="reveal"><span class="n">3</span><b>Crown and win</b><span>Reach the far row to crown a king, then clear the board to win.</span></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Checkers Pool Blog</span><h2>Play <span class="gt">smarter checkers</span></h2></div>
+      <div class="posts" id="posts"><a class="post reveal" href="/checkers-pool/blog/how-to-play-checkers-rules/"><img src="/checkers-pool/blog/img/rules.jpg?v=20261218" alt="How to Play Checkers" loading="lazy"><div><h3>How to Play Checkers</h3><p>Setup, moves, jumps and kings in 5 minutes.</p></div></a><a class="post reveal" href="/checkers-pool/blog/checkers-strategy-tips/"><img src="/checkers-pool/blog/img/strategy.jpg?v=20261218" alt="10 Checkers Strategy Tips" loading="lazy"><div><h3>10 Checkers Strategy Tips</h3><p>Centre control, back row and smart trades.</p></div></a><a class="post reveal" href="/checkers-pool/blog/checkers-vs-draughts-board-sizes/"><img src="/checkers-pool/blog/img/variants.jpg?v=20261218" alt="Checkers vs Draughts" loading="lazy"><div><h3>Checkers vs Draughts</h3><p>8×8, 10×10 and 12×12 boards explained.</p></div></a><a class="post reveal" href="/checkers-pool/blog/checkers-openings-for-beginners/"><img src="/checkers-pool/blog/img/openings.jpg?v=20261218" alt="Checkers Openings for Beginners" loading="lazy"><div><h3>Checkers Openings for Beginners</h3><p>Good first moves and opening principles.</p></div></a><a class="post reveal" href="/checkers-pool/blog/checkers-endgame-kings/"><img src="/checkers-pool/blog/img/endgame.jpg?v=20261218" alt="Win Checkers Endgames" loading="lazy"><div><h3>Win Checkers Endgames</h3><p>Kings, opposition and trapping a lone king.</p></div></a></div>
+      <p class="more"><a href="/checkers-pool/blog/">See all articles →</a></p>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">FAQ</span><h2>Good to <span class="gt">know</span></h2></div>
+      <div class="faq"><details class="reveal"><summary>Are my opponents real people?</summary><p>No. Your opponents are computer players at six skill levels, from Rookie to Immortal.</p></details><details class="reveal"><summary>Do I need the internet to play?</summary><p>Yes. An internet connection is required to play Checkers Pool.</p></details><details class="reveal"><summary>Which rules does Checkers Pool use?</summary><p>Standard American checkers rules: men move and capture forward, captures are forced, multi-jumps continue in one turn and kings move one square in any diagonal direction. The 10×10 and 12×12 boards use the same rules with more discs.</p></details><details class="reveal"><summary>Is Checkers Pool free?</summary><p>Yes. Checkers Pool is free to download and play on Android.</p></details><details class="reveal"><summary>Can I get help during a match?</summary><p>Yes. Hint shows the strongest move, and on the Rookie and Novice clans you can Undo your last move.</p></details></div>
+    </section>
+
+    <section class="final reveal">
+      <img class="ic" src="icon.png" alt="Checkers Pool app icon" width="110" height="110">
+      <h2>Outsmart them. <span class="gt">Rule the board.</span></h2>
+      <p>Jump, capture and crown your kings. Free on Android.</p>
+      <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.checkerspool" target="_blank" rel="noopener"><img src="/checkers-pool/google-play-badge.png" alt="Get Checkers Pool on Google Play" width="195" height="58"></a></div>
+    </section>
+
+    <footer>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/apps/">Our apps</a><span class="dot">•</span><a href="/checkers-pool/">Checkers Pool</a><span class="dot">•</span><a href="/checkers-pool/blog/">Blog</a><span class="dot">•</span><a href="/privacy-policy-checkerspool/">Privacy Policy</a><span class="dot">•</span><a href="mailto:rdprojects24@gmail.com">Contact</a>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var ps = [].slice.call(document.querySelectorAll('#posts .post'));
+      for (var a = ps.length - 1; a > 0; a--) { var r = Math.floor(Math.random() * (a + 1)); var t = ps[a]; ps[a] = ps[r]; ps[r] = t; }
+      ps.forEach(function (el, k) { if (k < 3) el.parentNode.appendChild(el); else el.style.display = 'none'; });
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .12 });
+        els.forEach(function (x) { io.observe(x); });
+      } else els.forEach(function (x) { x.classList.add('in'); });
+    })();
+  </script>
+</body>
+</html>

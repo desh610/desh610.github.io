@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8 Ball Pool: Real Billiards | Real Pool Physics, Cues &amp; Tables</title>
+  <meta name="description" content="8 Ball Pool brings classic billiards to Android: realistic ball physics, pockets that tighten as you climb, an aiming guide, six clans from Downtown to Immortal League, cues, table themes, daily missions and 75 medals. Free to play.">
+  <link rel="canonical" href="https://rdprojects.store/8-ball-pool/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="8 Ball Pool: Real Billiards">
+  <meta property="og:description" content="Aim, break and sink the 8 ball in fast 1v1 pool matches.">
+  <meta property="og:url" content="https://rdprojects.store/8-ball-pool/">
+  <meta property="og:image" content="https://rdprojects.store/8-ball-pool/img/aim-guide.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#03121a">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "8 Ball Pool: Real Billiards", "operatingSystem": "Android", "applicationCategory": "GameApplication", "description": "8 Ball Pool brings classic billiards to Android: realistic ball physics, pockets that tighten as you climb, an aiming guide, six clans from Downtown to Immortal League, cues, table themes, daily missions and 75 medals. Free to play.", "url": "https://rdprojects.store/8-ball-pool/", "installUrl": "https://play.google.com/store/apps/details?id=com.rdprojects.eightballpool", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "RD Projects", "url": "https://rdprojects.store/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my opponents real people?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your opponents are computer players at six skill levels, from Downtown Clan to Immortal League."}}, {"@type": "Question", "name": "Do I need the internet to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An internet connection is required to play 8 Ball Pool."}}, {"@type": "Question", "name": "Do better cues hit harder?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cues and table themes change the look only. Every shot plays exactly the same."}}, {"@type": "Question", "name": "Is 8 Ball Pool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. 8 Ball Pool is free to download and play on Android."}}, {"@type": "Question", "name": "What happens after a foul?", "acceptedAnswer": {"@type": "Answer", "text": "Your opponent gets ball in hand and can place the cue ball anywhere on the table."}}]}</script>
+  <style>
+    :root { --bg:#03121a; --ink:#fff; --muted:#9cc3c9; --soft:#628b92; --a1:#34d399; --a2:#22d3ee; --a3:#60a5fa;
+      --grad: linear-gradient(90deg, #34d399, #22d3ee 55%, #60a5fa); --line: rgba(255,255,255,.1); --glass: rgba(255,255,255,.05); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; overflow-x:hidden; }
+    body { font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:var(--ink); line-height:1.6; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+      background: radial-gradient(900px 600px at 90% -10%, rgba(34,211,238,.32), transparent 60%), radial-gradient(800px 600px at -10% 35%, rgba(52,211,153,.2), transparent 60%), radial-gradient(900px 600px at 60% 100%, rgba(250,204,21,.1), transparent 60%), var(--bg); }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+    .gt { background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .top { display:flex; align-items:center; justify-content:space-between; padding:18px 0; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font-weight:800; font-size:1.3rem; }
+    .brand img { width:42px; height:42px; border-radius:12px; }
+    .nav { display:flex; gap:22px; }
+    .nav a { color:var(--muted); text-decoration:none; font-weight:700; font-size:.9rem; }
+    .nav a:hover, .nav a.hl { color:var(--a2); }
+    .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:30px 0 60px; }
+    .kick { display:inline-block; font-size:.8rem; font-weight:800; letter-spacing:.35em; color:var(--muted); text-transform:uppercase; }
+    h1 { font-size:clamp(2.5rem,6vw,4.3rem); line-height:1.04; font-weight:800; font-style:italic; letter-spacing:-1.5px; margin:16px 0 14px; }
+    .lead { font-size:1.12rem; color:var(--muted); max-width:530px; }
+    .cta { display:flex; align-items:center; gap:16px; margin-top:28px; flex-wrap:wrap; }
+    .badge img { height:58px; width:auto; display:block; border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,.5); transition:transform .25s; }
+    .badge:hover img { transform:translateY(-3px); }
+    .note { color:var(--muted); font-size:.88rem; }
+    .chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    .chip { display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:999px; background:var(--glass); border:1px solid var(--line); font-weight:700; font-size:.85rem; }
+    .chip svg { width:16px; height:16px; color:var(--a2); }
+    .visual { position:relative; display:flex; justify-content:center; padding:10px 0 30px; }
+    .visual::before { content:""; position:absolute; inset:10% 8%; border-radius:50%; background:radial-gradient(circle,rgba(34,211,238,.45),transparent 65%); filter:blur(40px); z-index:0; }
+    .phone { position:relative; z-index:1; width:min(290px,70vw); padding:10px; border-radius:42px; background:#0b0b10; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.12); transform:rotate(-3deg); }
+    .phone img { width:100%; height:auto; display:block; border-radius:33px; }
+    .board-card { position:absolute; z-index:2; right:2%; bottom:4%; width:min(230px,48vw); padding:7px; border-radius:22px; background:rgba(255,255,255,.08); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.18); box-shadow:0 30px 60px rgba(0,0,0,.5); transform:rotate(5deg); }
+    .board-card img { width:100%; height:auto; display:block; border-radius:16px; }
+    .visual.wide { display:block; }
+    .visual.wide > img { position:relative; z-index:1; width:100%; height:auto; display:block; border-radius:28px; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.1); }
+    .visual.wide .inset { position:absolute; z-index:2; left:-6%; bottom:-4%; width:62%; padding:6px; border-radius:18px; background:rgba(255,255,255,.08); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.18); box-shadow:0 30px 60px rgba(0,0,0,.55); transform:rotate(-3deg); }
+    .visual.wide .inset img { width:100%; height:auto; display:block; border-radius:13px; }
+    section.block { margin-top:96px; }
+    .st { text-align:center; margin-bottom:36px; }
+    .st h2 { font-size:clamp(1.9rem,4.4vw,3rem); line-height:1.1; font-weight:800; font-style:italic; letter-spacing:-1px; margin-top:8px; }
+    .st p { color:var(--muted); margin-top:8px; font-size:1.05rem; }
+    .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .f { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px 18px; transition:transform .3s, border-color .3s, background .3s; }
+    .f:hover { transform:translateY(-6px); border-color:rgba(34,211,238,.45); background:rgba(255,255,255,.08); }
+    .f .ic { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; margin-bottom:14px; box-shadow:0 10px 24px rgba(0,0,0,.35); }
+    .f .ic svg { width:25px; height:25px; }
+    .g1 { background:linear-gradient(135deg,#34d399,#22d3ee); } .g2 { background:linear-gradient(135deg,#22d3ee,#60a5fa); }
+    .g3 { background:linear-gradient(135deg,#60a5fa,#34d399); } .g4 { background:linear-gradient(135deg,rgba(255,255,255,.25),rgba(255,255,255,.08)); }
+    .f h3 { font-size:1.05rem; }
+    .f p { font-size:.87rem; color:var(--muted); line-height:1.5; margin-top:4px; }
+    .gal { display:flex; gap:18px; overflow-x:auto; padding:6px 4px 20px; scroll-snap-type:x mandatory; scrollbar-width:thin; }
+    .gal figure { flex:0 0 420px; scroll-snap-align:start; }
+    .gal img { width:100%; height:auto; display:block; border-radius:20px; box-shadow:0 20px 44px rgba(0,0,0,.5); }
+    .gal figcaption { font-size:.82rem; color:var(--muted); margin-top:10px; text-align:center; }
+    .clans { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .clan { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:20px; }
+    .clan .lvl { display:inline-block; font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--a2); background:rgba(34,211,238,.12); padding:3px 10px; border-radius:999px; }
+    .clan b { display:block; font-size:1.12rem; margin:10px 0 2px; }
+    .clan > span:not(.lvl) { color:var(--muted); font-size:.9rem; }
+    .clan .bar { display:block; height:6px; border-radius:3px; background:rgba(255,255,255,.08); margin-top:14px; overflow:hidden; }
+    .clan .bar i { display:block; height:100%; background:var(--grad); border-radius:3px; }
+    .how { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .how div { background:var(--glass); border:1px solid var(--line); border-radius:22px; padding:22px; }
+    .how b { display:block; font-size:1.05rem; margin:10px 0 4px; }
+    .how span { color:var(--muted); font-size:.92rem; }
+    .how .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--grad); font-weight:800; color:#fff; }
+    .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .post { display:block; text-decoration:none; color:#fff; background:var(--glass); border:1px solid var(--line); border-radius:22px; overflow:hidden; transition:transform .3s, border-color .3s; }
+    .post:hover { transform:translateY(-5px); border-color:rgba(34,211,238,.45); }
+    .post img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+    .post div { padding:16px 18px 20px; }
+    .post h3 { font-size:1.05rem; line-height:1.35; }
+    .post p { font-size:.87rem; color:var(--muted); margin-top:6px; }
+    .more { text-align:center; margin-top:20px; }
+    .more a { color:var(--a2); font-weight:800; text-decoration:none; }
+    .faq { max-width:760px; margin:0 auto; display:grid; gap:10px; }
+    .faq details { background:var(--glass); border:1px solid var(--line); border-radius:16px; padding:16px 20px; }
+    .faq summary { font-weight:700; cursor:pointer; }
+    .faq details p { color:var(--muted); margin-top:8px; }
+    .final { margin:96px 0 30px; text-align:center; padding:56px 24px; border-radius:36px; background:radial-gradient(600px 300px at 50% 0,rgba(34,211,238,.3),transparent 70%), linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); border:1px solid rgba(34,211,238,.3); }
+    .final img.ic { width:110px; height:110px; border-radius:28px; box-shadow:0 20px 50px rgba(34,211,238,.35); }
+    .final h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; font-style:italic; margin:18px 0 6px; line-height:1.1; }
+    .final p { color:var(--muted); margin-bottom:24px; }
+    .final .cta { justify-content:center; }
+    footer { text-align:center; padding:10px 0 50px; font-size:.85rem; color:var(--soft); }
+    footer a { color:var(--muted); text-decoration:none; font-weight:700; }
+    footer a:hover { color:#fff; }
+    footer .dot { margin:0 8px; }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s, transform .7s; }
+    .reveal.in { opacity:1; transform:none; }
+    @media (prefers-reduced-motion: reduce) { * { transition:none !important; } .reveal { opacity:1; transform:none; } }
+    @media (max-width:960px) {
+      .hero { grid-template-columns:1fr; text-align:center; padding-top:10px; }
+      .lead { margin:0 auto; } .cta, .chips { justify-content:center; }
+      .visual { max-width:520px; margin:0 auto; }
+      .grid { grid-template-columns:repeat(2,1fr); }
+      .clans { grid-template-columns:repeat(2,1fr); }
+      .how, .posts { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+    }
+    @media (max-width:560px) {
+      .wrap { padding:0 16px; }
+      .grid, .clans { grid-template-columns:1fr; }
+      .gal figure { flex-basis:420px; max-width:82vw; }
+      .board-card { right:0; }
+      .visual.wide .inset { left:-2%; }
+    }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/8-ball-pool/"><img src="icon-192.png" alt="8 Ball Pool app icon">8 Ball Pool</a>
+      <nav class="nav"><a href="/8-ball-pool/blog/" class="hl">Blog</a><a href="/apps/">Our apps</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="kick">Classic billiards</span>
+        <h1>Aim. Pot. <span class="gt">Win.</span></h1>
+        <p class="lead">8 Ball Pool brings classic billiards to your phone with realistic ball physics, regulation-style pockets and opponents at six skill levels. Line up your shot, clear your group and sink the 8 ball to win.</p>
+        <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.eightballpool" target="_blank" rel="noopener"><img src="/8-ball-pool/google-play-badge.png" alt="Get 8 Ball Pool on Google Play" width="195" height="58"></a><span class="note">Free on Android</span></div>
+        <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="16" r="4"/><circle cx="17" cy="8" r="4"/><path d="M10 13l4-3"/></svg>Real physics</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>Aiming guide</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>3 table types</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 2h4l2 5 2-5h4l-2.5 8"/></svg>75 medals</span></div>
+      </div>
+      <div class="visual wide"><img src="img/hero-art.webp" alt="A player lining up a shot on a pool table" width="642" height="378"><div class="inset"><img src="img/aim-guide.webp" alt="8 Ball Pool aiming guide in play" width="1100" height="514"></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Features</span><h2>Real pool, <span class="gt">right on your phone</span></h2><p>Every break, cut and bank behaves the way you expect.</p></div>
+      <div class="grid"><div class="f reveal"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="16" r="4"/><circle cx="17" cy="8" r="4"/><path d="M10 13l4-3"/></svg></span><h3>Real pool physics</h3><p>Balls roll, spin, rebound and follow through like on a real table.</p></div><div class="f reveal"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></span><h3>Aiming guide</h3><p>A ghost ball shows exactly where the cue ball will make contact.</p></div><div class="f reveal"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Pub, Pro and Tournament</h3><p>Pockets get tighter as you climb from pub tables to tournament tables.</p></div><div class="f reveal"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></span><h3>Six clans</h3><p>From the relaxed Downtown Clan to the Immortal League.</p></div><div class="f reveal"><span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><h3>Real 8-ball rules</h3><p>Solids or stripes, fouls with ball in hand, and the 8 ball last.</p></div><div class="f reveal"><span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.5-2 3.5-4 3.5h-2a2 2 0 0 0-1.5 3.3A1.8 1.8 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/></svg></span><h3>Cues and tables</h3><p>Ebony, Royal Blue, Champion Gold, Crystal and Neon cues, plus 6 table themes.</p></div><div class="f reveal"><span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><h3>Daily missions</h3><p>Pot balls, pot on the break, make double pots and more.</p></div><div class="f reveal"><span class="ic g4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 2h4l2 5 2-5h4l-2.5 8"/></svg></span><h3>75 medals</h3><p>From Chalk Rookie to The Untouchable, with a daily leaderboard.</p></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Inside the game</span><h2>Made to <span class="gt">play like the real thing</span></h2><p>Real screenshots from the game. Swipe to see more.</p></div>
+      <div class="gal reveal"><figure><img src="img/rack.webp" alt="The racked balls and cue ready for the break" loading="lazy"><figcaption>The racked balls and cue ready for the break</figcaption></figure><figure><img src="img/break.webp" alt="The balls spreading after the break" loading="lazy"><figcaption>The balls spreading after the break</figcaption></figure><figure><img src="img/aim-guide.webp" alt="The ghost-ball aiming guide lining up a shot" loading="lazy"><figcaption>The ghost-ball aiming guide lining up a shot</figcaption></figure></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">Six clans</span><h2>From pub table to <span class="gt">final table</span></h2></div>
+      <div class="clans"><div class="clan reveal"><span class="lvl">Pub table</span><b>Downtown Clan</b><span>A relaxed pub table for finding your stroke.</span><i class="bar"><i style="width:17%"></i></i></div><div class="clan reveal"><span class="lvl">Pub table</span><b>Riverside Club</b><span>Steadier opponents who make fewer misses.</span><i class="bar"><i style="width:33%"></i></i></div><div class="clan reveal"><span class="lvl">Pro table</span><b>City Pro Lounge</b><span>Tighter pockets. Opponents plan two shots ahead.</span><i class="bar"><i style="width:50%"></i></i></div><div class="clan reveal"><span class="lvl">Pro table</span><b>Champions Arena</b><span>Leave an opening and they clear the table.</span><i class="bar"><i style="width:67%"></i></i></div><div class="clan reveal"><span class="lvl">Tournament table</span><b>Warlord Circuit</b><span>Tournament pockets punish loose aim.</span><i class="bar"><i style="width:83%"></i></i></div><div class="clan reveal"><span class="lvl">Tournament table</span><b>Immortal League</b><span>The toughest room in the game.</span><i class="bar"><i style="width:100%"></i></i></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">How it works</span><h2>Ready in <span class="gt">three steps</span></h2></div>
+      <div class="how"><div class="reveal"><span class="n">1</span><b>Pick a clan</b><span>Choose your table, from the Downtown Clan to the Immortal League.</span></div><div class="reveal"><span class="n">2</span><b>Aim and set power</b><span>Drag to aim with the ghost-ball guide, then pull the power slider and release.</span></div><div class="reveal"><span class="n">3</span><b>Clear and sink the 8</b><span>Pot your group, then sink the 8 ball last to win.</span></div></div>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">8 Ball Pool Blog</span><h2>Shoot <span class="gt">better pool</span></h2></div>
+      <div class="posts" id="posts"><a class="post reveal" href="/8-ball-pool/blog/8-ball-pool-rules/"><img src="/8-ball-pool/blog/img/rules.jpg?v=20261218" alt="8 Ball Pool Rules Explained" loading="lazy"><div><h3>8 Ball Pool Rules Explained</h3><p>Racking, breaking, groups, fouls and the 8 ball.</p></div></a><a class="post reveal" href="/8-ball-pool/blog/how-to-aim-in-pool/"><img src="/8-ball-pool/blog/img/aim.jpg?v=20261218" alt="How to Aim in Pool" loading="lazy"><div><h3>How to Aim in Pool</h3><p>Ghost ball, contact points and cut angles.</p></div></a><a class="post reveal" href="/8-ball-pool/blog/pool-break-tips/"><img src="/8-ball-pool/blog/img/break.jpg?v=20261218" alt="How to Break in 8-Ball" loading="lazy"><div><h3>How to Break in 8-Ball</h3><p>Cue ball position, power and where to hit.</p></div></a><a class="post reveal" href="/8-ball-pool/blog/cue-ball-control-basics/"><img src="/8-ball-pool/blog/img/control.jpg?v=20261218" alt="Cue Ball Control Basics" loading="lazy"><div><h3>Cue Ball Control Basics</h3><p>Stun, follow, draw and where the cue ball goes.</p></div></a><a class="post reveal" href="/8-ball-pool/blog/8-ball-strategy-tips/"><img src="/8-ball-pool/blog/img/strategy.jpg?v=20261218" alt="10 Tips to Win at 8-Ball" loading="lazy"><div><h3>10 Tips to Win at 8-Ball</h3><p>Choose your group, plan your run, play safe.</p></div></a></div>
+      <p class="more"><a href="/8-ball-pool/blog/">See all articles →</a></p>
+    </section>
+
+    <section class="block">
+      <div class="st reveal"><span class="kick">FAQ</span><h2>Good to <span class="gt">know</span></h2></div>
+      <div class="faq"><details class="reveal"><summary>Are my opponents real people?</summary><p>No. Your opponents are computer players at six skill levels, from Downtown Clan to Immortal League.</p></details><details class="reveal"><summary>Do I need the internet to play?</summary><p>Yes. An internet connection is required to play 8 Ball Pool.</p></details><details class="reveal"><summary>Do better cues hit harder?</summary><p>No. Cues and table themes change the look only. Every shot plays exactly the same.</p></details><details class="reveal"><summary>Is 8 Ball Pool free?</summary><p>Yes. 8 Ball Pool is free to download and play on Android.</p></details><details class="reveal"><summary>What happens after a foul?</summary><p>Your opponent gets ball in hand and can place the cue ball anywhere on the table.</p></details></div>
+    </section>
+
+    <section class="final reveal">
+      <img class="ic" src="icon.png" alt="8 Ball Pool app icon" width="110" height="110">
+      <h2>Rack. Aim. <span class="gt">Win.</span></h2>
+      <p>Break your first rack today. Free on Android.</p>
+      <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.rdprojects.eightballpool" target="_blank" rel="noopener"><img src="/8-ball-pool/google-play-badge.png" alt="Get 8 Ball Pool on Google Play" width="195" height="58"></a></div>
+    </section>
+
+    <footer>
+      © 2026 <a href="/">RD Projects</a><span class="dot">•</span><a href="/apps/">Our apps</a><span class="dot">•</span><a href="/8-ball-pool/">8 Ball Pool</a><span class="dot">•</span><a href="/8-ball-pool/blog/">Blog</a><span class="dot">•</span><a href="/eight-ball-pool-privacy-policy/">Privacy Policy</a><span class="dot">•</span><a href="mailto:rdprojects24@gmail.com">Contact</a>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var ps = [].slice.call(document.querySelectorAll('#posts .post'));
+      for (var a = ps.length - 1; a > 0; a--) { var r = Math.floor(Math.random() * (a + 1)); var t = ps[a]; ps[a] = ps[r]; ps[r] = t; }
+      ps.forEach(function (el, k) { if (k < 3) el.parentNode.appendChild(el); else el.style.display = 'none'; });
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .12 });
+        els.forEach(function (x) { io.observe(x); });
+      } else els.forEach(function (x) { x.classList.add('in'); });
+    })();
+  </script>
+</body>
+</html>
