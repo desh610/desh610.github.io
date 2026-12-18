@@ -102,3 +102,7 @@ body { background: radial-gradient(900px 600px at 100% 0, #d9e2fd 0, transparent
 .get { background: linear-gradient(90deg, #4a5cf6, #7b5cf7); }
 .app-cta { background: linear-gradient(135deg, #4a5cf6, #7b5cf7); }
 .tip { background: rgba(77,91,246,.08); }
+table.t { width: 100%; border-collapse: collapse; margin: 10px 0 20px; font-size: .98rem; }
+table.t th, table.t td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e8f5; }
+table.t th { color: #4d5bf6; font-size: .85rem; letter-spacing: .5px; text-transform: uppercase; }
+@media (max-width: 600px) { table.t { font-size: .88rem; } table.t th, table.t td { padding: 8px 6px; } }
